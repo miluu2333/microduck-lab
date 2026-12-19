@@ -1,6 +1,6 @@
 # Micro Duck · MaixCAM Pro 装配训练
 
-**2026-12-12**：[6.3A 训练方案与回归结果](../../03_文档与链接/2026-12-12_步态与模仿学习架构6.3A.md)。WSL 下 `bash run_63a.sh check`，再分别选 `gait`、`posture`、`mimic`。这些是仿真候选，不替换默认权重。
+**2026-12-12**：[6.3A 训练方案与回归结果](https://github.com/miluu2333/engineering-knowledge-base/blob/main/MicroDuck/03_文档与链接/2026-12-12_步态与模仿学习架构6.3A.md)。WSL 下 `bash run_63a.sh check`，再分别选 `gait`、`posture`、`mimic`。这些是仿真候选，不替换默认权重。
 
 FreeCAD 来源为 `06_MaixCAM/hardware/背部装配-FreeCAD/MicroDuck-MaixCAM-Pro-Rear-Mount.FCStd`。`cad_geometry.json` 记录文件指纹和世界坐标包络。`scene_maixcam.xml` 可直接在 MuJoCo 中打开，引用同目录的机器人和网格文件。mjlab 用 `assembly_model.py` 构建同一机器人并接入 HD1910 执行器。
 

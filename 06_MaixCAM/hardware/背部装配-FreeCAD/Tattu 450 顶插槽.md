@@ -8,4 +8,4 @@
 
 供电按 2S LiHV 满充 8.7 V 核对。飞特 HD-1910-C001 工作范围上限 8.4 V。充满的电池经适当稳压后接舵机母线，MaixCAM Pro 与风扇使用 5 V 支路。电池按实物标签使用平衡充电器，小容量电池还需实测负载压降和续航。
 
-[FreeCAD 装配](MicroDuck-Rear-Tattu-450.FCStd) · [支架 STL](MicroDuck-Rear-Tattu-450-carrier.stl) · [装配检测](MicroDuck-Rear-Tattu-450-check.json) · [FreeCAD 构建脚本](build_tattu_tray.py)
+FreeCAD 装配（本机 `MicroDuck-Rear-Tattu-450.FCStd`） · 支架 STL（本机 `MicroDuck-Rear-Tattu-450-carrier.stl`） · [装配检测](MicroDuck-Rear-Tattu-450-check.json) · [FreeCAD 构建脚本](build_tattu_tray.py)

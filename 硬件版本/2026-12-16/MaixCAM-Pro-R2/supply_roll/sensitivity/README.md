@@ -2,15 +2,15 @@
 
 固定 7.40 V 开发出的前摆 0.180 rad、抬腿 0.170 rad，采用同一个开发种子 914。以下仅比较电压变化对原 FT/BAM 系统的影响。各档各一圈，本表保留全部试验结果，均不计入 7.40 V 的独立留出。
 
-[参数与文件指纹](protocol.json) · [7.40 V 匹配复现](reproduction.json) · [逐组数据](summary.csv) · [机读结果](summary.json) · [上级留出](../README.md)
+参数与文件指纹（本机 `protocol.json`） · 7.40 V 匹配复现（本机 `reproduction.json`） · [逐组数据](summary.csv) · 机读结果（本机 `summary.json`） · [上级留出](../README.md)
 
 | 电压 V | 物理点数 | 首次过线 s | 全程绝对峰值 mm | 全程 RMS mm | 超限点 | 过线后半径峰值 mm | 终点半径 mm | 末 4 s 峰速 mm/s | 结果 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| [7.02](matched/702/queue_mean_mix6_914_fusion_jpeg_roll.json) | 67521 | 333.060 | 4.739 | 1.159 | 0 | 1.144 | 1.144 | 0.944 | 通过 |
-| [7.25](matched/725/queue_mean_mix6_914_fusion_jpeg_roll.json) | 61425 | 302.665 | 3.491 | 1.216 | 0 | 0.936 | 0.788 | 0.681 | 通过 |
-| [7.40](matched/740/queue_mean_mix6_914_fusion_jpeg_roll.json) | 57093 | 280.945 | 3.833 | 1.193 | 0 | 1.979 | 1.947 | 0.918 | 通过 |
-| [7.55](matched/755/queue_mean_mix6_914_fusion_jpeg_roll.json) | 51809 | 254.575 | 3.805 | 1.188 | 0 | 1.839 | 1.839 | 0.362 | 通过 |
-| [7.65](matched/765/queue_mean_mix6_914_fusion_jpeg_roll.json) | 48553 | 238.235 | 3.975 | 1.148 | 0 | 2.191 | 2.191 | 1.045 | 通过 |
+| 7.02（本机 `matched/702/queue_mean_mix6_914_fusion_jpeg_roll.json`） | 67521 | 333.060 | 4.739 | 1.159 | 0 | 1.144 | 1.144 | 0.944 | 通过 |
+| 7.25（本机 `matched/725/queue_mean_mix6_914_fusion_jpeg_roll.json`） | 61425 | 302.665 | 3.491 | 1.216 | 0 | 0.936 | 0.788 | 0.681 | 通过 |
+| 7.40（本机 `matched/740/queue_mean_mix6_914_fusion_jpeg_roll.json`） | 57093 | 280.945 | 3.833 | 1.193 | 0 | 1.979 | 1.947 | 0.918 | 通过 |
+| 7.55（本机 `matched/755/queue_mean_mix6_914_fusion_jpeg_roll.json`） | 51809 | 254.575 | 3.805 | 1.188 | 0 | 1.839 | 1.839 | 0.362 | 通过 |
+| 7.65（本机 `matched/765/queue_mean_mix6_914_fusion_jpeg_roll.json`） | 48553 | 238.235 | 3.975 | 1.148 | 0 | 2.191 | 2.191 | 1.045 | 通过 |
 
 一共 5 / 5 个测试点在本次固定扰动下通过。最差全程横偏 4.738867 mm，首次满足整圈条件的正向越线后最远半径 2.190813 mm。未完成一圈或未通过原计分的试验一律不算通过。
 

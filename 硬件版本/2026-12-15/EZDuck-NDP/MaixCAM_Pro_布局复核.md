@@ -1,6 +1,6 @@
 # EasyDuck · MaixCAM Pro 扩展板布局复核
 
-[双面布局图](MaixCAM_Pro_双面布局.png) · [工程副本](EasyDuck_MaixCAM_Pro_已布局未布线.epro2) · [三路原理图](MaixCAM_Pro_三路可调电源.pdf) · [修改前的工程](PCB-layout/baseline.epro2)
+双面布局图（本机 `MaixCAM_Pro_双面布局.png`） · 工程副本（本机 `EasyDuck_MaixCAM_Pro_已布局未布线.epro2`） · 三路原理图（本机 `MaixCAM_Pro_三路可调电源.pdf`） · 修改前的工程（本机 `PCB-layout/baseline.epro2`）
 
 本次在 PCB_1 上同步了三路 NDP23A5QB 电源并完成器件摆放。顶面 48 件，底面 41 件。图中两面采用同一顶视投影。板上保留飞线，尚未布线，不能直接投板。
 
@@ -36,4 +36,4 @@
 
 两轮保存并重载后，PCB 数据一致。89 个器件、296 个实体焊盘与原理图网表相符。两块其他 PCB 和其他原理图均未改变。未新增走线、过孔或铺铜。最终 DRC 仅报告 259 项未连接，尚未通过完整电气检查。
 
-[编辑器最终视口](PCB-layout/proof/final/snapshot.png) · [网表与修改范围核对](PCB-layout/finish-checks.json) · [未布线 DRC 明细](PCB-layout/finish-drc.json) · [NDP23A5QB Rev 2.2 手册](refs/NDP23A5QB_Rev2.2.pdf)
+编辑器最终视口（本机 `PCB-layout/proof/final/snapshot.png`） · 网表与修改范围核对（本机 `PCB-layout/finish-checks.json`） · 未布线 DRC 明细（本机 `PCB-layout/finish-drc.json`） · NDP23A5QB Rev 2.2 手册（本机 `refs/NDP23A5QB_Rev2.2.pdf`）

@@ -1,6 +1,6 @@
 # MaixCAM Pro 背装 MicroDuck 的 SuperMimic 实验
 
-**2026-12-12**：[6.3A 世界系轨迹奖励与评估](../../../03_文档与链接/2026-12-12_步态与模仿学习架构6.3A.md)。从上级训练目录执行 `bash run_63a.sh mimic`。不带 `--architecture 6.3A` 的训练沿用旧实现。旧主检查点仍为 `residual_908/00400`。
+**2026-12-12**：[6.3A 世界系轨迹奖励与评估](https://github.com/miluu2333/engineering-knowledge-base/blob/main/MicroDuck/03_文档与链接/2026-12-12_步态与模仿学习架构6.3A.md)。从上级训练目录执行 `bash run_63a.sh mimic`。不带 `--architecture 6.3A` 的训练沿用旧实现。旧主检查点仍为 `residual_908/00400`。
 
 ## 带扰动的残差训练
 

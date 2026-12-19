@@ -5,13 +5,13 @@
 ## 权重和旧工程
 
 - `../../../04_预训练策略/roller.onnx` 的 ONNX 元数据：`Mjlab-Velocity-Swizzle-MicroDuck`，`pollen-robotics/mjlab_microduck/598l1d3r`，checkpoint 6000，export_commit `bae39f590`。`roller_crouch.onnx` 是 3.5 s 阶段动作，不是通用制动器。没有在本机 MicroDuck、WSL 训练目录中找到背装专用轮滑 checkpoint。ONNX 不是完整 PPO 断点，后续需匹配的训练包或采用教师蒸馏。
-- 旧 [Unity 赛道](../unity_track/README.md) 从 PLA 脚掌行走训练，位姿真值给 `vx,wz`。此前不是轮滑视觉闭环。对照 [Swizzle 配置](../../../01_官方仓库/microduck_rl/src/mjlab_microduck/tasks/microduck_velocity_swizzle_env_cfg.py) 与 [相对航向实现](../../../01_官方仓库/microduck_rl/src/mjlab_microduck/tasks/mdp.py)：基础 Rollers 禁用了航向，Swizzle 重新打开；参考实际 `_update_command`、本次正负阶跃而非旧注释。当前源码不是已核对过的原权重训练快照。
+- 旧 [Unity 赛道](../unity_track/README.md) 从 PLA 脚掌行走训练，位姿真值给 `vx,wz`。此前不是轮滑视觉闭环。对照 Swizzle 配置（本机 `../../../01_官方仓库/microduck_rl/src/mjlab_microduck/tasks/microduck_velocity_swizzle_env_cfg.py`） 与 相对航向实现（本机 `../../../01_官方仓库/microduck_rl/src/mjlab_microduck/tasks/mdp.py`）：基础 Rollers 禁用了航向，Swizzle 重新打开；参考实际 `_update_command`、本次正负阶跃而非旧注释。当前源码不是已核对过的原权重训练快照。
 
 ## 本轮复现实验
 
 MuJoCo 4.0.1、5 ms 物理步、20 ms 策略周期，14 驱动关节、4 被动轮。官方轮滑几何 + `assembly_model.py` 背装惯量（新增 62 g，减去头部 20 g），估算 778.83 g；不是飞特版轮架实测几何，没补新电池及托架。HD 组用复刻库 `1910_m6.json`、6 V、Kp 5、5.4 V 下限、20 ms 目标延时、PyPI BAM 压降电阻 0.1 Ω。不是实际舵机标定。对照组用 XL330。轮轴摩擦损失单位 N·m，不是地面摩擦系数。发布清单动作缩放 0.8，ONNX 元数据为 1.0，两档分开测。每个条件单次 6 s，不代表统计通过率。
 
-![阶跃、纠偏与滑行](response.png)
+阶跃、纠偏与滑行（本机 `response.png`）
 
 - `baseline.json`：30 组。0.003 N·m、背装 HD、缩放 0.8，默认站姿保持 6 s 未倒，不是倒地起身。推进量 0.35 时几乎不移，不能凭站稳或原地偏航判断能滑。
 - `sweep.json`：32 组。0.003 N·m、背装 HD、缩放 0.8，推进量 0.50 → 6 s 前进 0.732 m，0.60 → 0.761 m。不能把推进量当成实测 m/s。

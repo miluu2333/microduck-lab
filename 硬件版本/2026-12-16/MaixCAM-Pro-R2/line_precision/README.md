@@ -11,11 +11,11 @@
 | 独立低速步行，无噪声 | 362.68 | 72,537 | 3.351 | 1.075 | 2.029 |
 | 独立低速轮滑，无噪声 | 178.46 | 35,693 | 3.730 | 1.267 | 3.450 |
 
-![四组全圈原始偏差](测量闭环全圈.png)
+四组全圈原始偏差（本机 `测量闭环全圈.png`）
 
 无噪声步行最大值出现在 105.885 s，轮滑在 43.095 s。两者从起步到收步结束分别有 73,457、36,593 个物理样本，计时 367.28、182.96 s，收步没有抬高全程最大横偏。末 4 秒平面峰速 1.065 和 0.697 mm/s。步行姿态横滚、俯仰绝对峰值 2.000°、3.273°，轮滑 1.726°、2.951°。过线平均速度约 20.2 和 41.0 mm/s，明显慢于原相机基准。单独的低速巡线测试不使用原综合任务的 260 秒总计时器。
 
-[逐组结果](tests/results.md) · [完整指标与测量条件](tests/results.csv) · [步行逐步轨迹](tests/standard_walk_exact.csv) · [轮滑逐步轨迹](tests/standard_roll_exact.csv) · [步行输入复放](tests/standard_walk_exact_replay.txt) · [轮滑输入复放](tests/standard_roll_exact_replay.txt)
+[逐组结果](tests/results.md) · [完整指标与测量条件](tests/results.csv) · 步行逐步轨迹（本机 `tests/standard_walk_exact.csv`） · 轮滑逐步轨迹（本机 `tests/standard_roll_exact.csv`） · 步行输入复放（本机 `tests/standard_walk_exact_replay.txt`） · 轮滑输入复放（本机 `tests/standard_roll_exact_replay.txt`）
 
 ## 审计与动作生成
 
@@ -100,7 +100,6 @@ foreach ($form in @('walk','roll')) {
 ## 失败记录和适用边界
 
 - 第一批 [实测表](实测表.md) 与 [precision_lap.py](precision_lap.py) 只用于对照。初版以真值过线触发收步，轮滑在 medium / challenge 场景的停车半径峰值 8.767 / 7.100 mm，超过 5 mm。新版用预测的测量位置触发，固定相同种子后降到 2.669 / 2.921 mm。旧 `repeat.py` 和 `validate.py` 对应第一批实验。
-- [早期收步实验](tests/approach_v1/results.md) 中 biasD 步行在离起点 0.266 mm 处停住，末端 x 为 −0.138 mm，未过线。此次严格判失败。保留原轨迹、代码和判定，新阈值只改变刹车时机。更改后同一工况于 365.40 s 正向过线，过线后半径峰值 1.346 mm。
-- [过度降低步幅试验](tests/ablation) 中，步行、轮滑无噪声最大横偏分别升至 8.971 / 26.227 mm。[转向增益试验](tests/gain_test) 中，轮滑在 challenge 下升至 5.698 mm。这些探索版均保留。最终稳健备选保持标准档主体，主要放慢末段步幅，避免全程过度降幅。
+- 早期收步实验（本机 `tests/approach_v1/results.md`） 中 biasD 步行在离起点 0.266 mm 处停住，末端 x 为 −0.138 mm，未过线。此次严格判失败。保留原轨迹、代码和判定，新阈值只改变刹车时机。更改后同一工况于 365.40 s 正向过线，过线后半径峰值 1.346 mm。
+- 过度降低步幅试验（本机 `tests/ablation`） 中，步行、轮滑无噪声最大横偏分别升至 8.971 / 26.227 mm。转向增益试验（本机 `tests/gain_test`） 中，轮滑在 challenge 下升至 5.698 mm。这些探索版均保留。最终稳健备选保持标准档主体，主要放慢末段步幅，避免全程过度降幅。
 - 固定场地与近似定位下的多场景回归提供了边界证据。不同传感器标定、真实地面、负载、转弯半径或通信延迟的结果仍需另测。仅适用于原项目的离线 FT 物理仿真。
-

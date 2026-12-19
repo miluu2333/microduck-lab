@@ -1,6 +1,6 @@
 # 本地 MuJoCo 仿真环境
 
-使用 MaixCAM Pro 背装版时，从 [背装训练](maixcam_training/README.md) 读取模型、策略和测试数据，按 [实验流程](../03_文档与链接/前沿技术实验流程.md) 选择下一项。
+使用 MaixCAM Pro 背装版时，从 [背装训练](maixcam_training/README.md) 读取模型、策略和测试数据，按 [实验流程](https://github.com/miluu2333/engineering-knowledge-base/blob/main/MicroDuck/03_文档与链接/前沿技术实验流程.md) 选择下一项。
 
 用途：在没有真机的情况下，验证策略、验证"云端动作块 → 50 Hz 执行"的时序、
 以及做 sim2real 对照。环境已经配好，开箱即用。

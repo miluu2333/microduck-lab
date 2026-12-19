@@ -1,0 +1,15 @@
+[
+  {
+    "description": "容值:22uF;精度:±10%;额定电压:25V;温度系数:X7R;",
+    "footprintName": "C1210",
+    "lcsc": "C21397",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "muRata(村田)",
+    "manufacturerId": "GRM32ER71E226KE15L",
+    "name": "GRM32ER71E226KE15L",
+    "score": 3,
+    "symbolName": "GRM32ER71E226KE15L",
+    "uuid": "c469f6d370424dcc93e93079d1eecf2f",
+    "value": "22uF"
+  }
+]

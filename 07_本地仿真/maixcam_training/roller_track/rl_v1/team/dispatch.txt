@@ -1,0 +1,6 @@
+gait 35164
+domain 39088
+vision 12672
+unity 38968
+judge 4140
+speed 26984

@@ -1,0 +1,54 @@
+{
+  "id": "req_3339",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-05T15:25:15.7164231Z",
+  "ok": true,
+  "result": {
+    "count": 1,
+    "regions": [
+      {
+        "bbox": {
+          "maxX": 1673.3283000000001,
+          "maxY": 1399.7062999999998,
+          "minX": 688.8763999999999,
+          "minY": 415.25430000000006
+        },
+        "geometryAvailable": true,
+        "layer": 1,
+        "lineWidth": 0.2,
+        "locked": true,
+        "primitiveId": "e181da218ffb762d",
+        "regionName": null,
+        "ruleType": [
+          2
+        ],
+        "ruleTypeNames": [
+          "no-components"
+        ],
+        "source": [
+          688.9764,
+          415.3543,
+          "L",
+          688.9764,
+          1399.6063,
+          1673.2283,
+          1399.6063,
+          1673.2283,
+          415.3543,
+          688.9764,
+          415.3543
+        ]
+      }
+    ]
+  },
+  "context": {
+    "projectUuid": "a4b16487bf9f45ee9432eb75375280d4",
+    "projectName": "微型双足机器人 - EasyDuck",
+    "documentUuid": "23c5256d99aa8861",
+    "documentType": "pcb",
+    "tabId": "23c5256d99aa8861@a4b16487bf9f45ee9432eb75375280d4"
+  },
+  "seq": 184,
+  "seqAbandoned": 0
+}

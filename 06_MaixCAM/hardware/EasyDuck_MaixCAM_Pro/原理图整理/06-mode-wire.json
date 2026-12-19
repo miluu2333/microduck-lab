@@ -1,0 +1,22 @@
+{
+  "id": "req_2166",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-07T07:48:48.148593Z",
+  "ok": false,
+  "error": {
+    "code": "EDA_CALL_FAILED",
+    "message": "Failed to create wire.",
+    "detail": "create failed!"
+  },
+  "seq": 1872,
+  "seqAbandoned": 6,
+  "abandonedIds": [
+    "req_1406",
+    "req_1469",
+    "req_2048",
+    "req_2060",
+    "req_2070",
+    "req_2075"
+  ]
+}

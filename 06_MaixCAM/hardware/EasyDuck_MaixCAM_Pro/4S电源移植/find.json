@@ -1,0 +1,31 @@
+{
+  "id": "req_1089",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-10T17:52:42.496949Z",
+  "ok": true,
+  "result": {
+    "enumeration": {
+      "complete": false,
+      "readableCount": 0,
+      "reason": "empty_uuid_list",
+      "scope": "unscoped",
+      "unreadableUuids": [],
+      "uuidCount": 0
+    },
+    "friendlyName": "踏雪无忌正式",
+    "matches": [],
+    "presence": "unknown",
+    "teamUuid": null
+  },
+  "context": {
+    "projectUuid": "a4b16487bf9f45ee9432eb75375280d4",
+    "projectName": "微型双足机器人 - EasyDuck"
+  },
+  "seq": 180,
+  "seqAbandoned": 2,
+  "abandonedIds": [
+    "req_929",
+    "req_987"
+  ]
+}

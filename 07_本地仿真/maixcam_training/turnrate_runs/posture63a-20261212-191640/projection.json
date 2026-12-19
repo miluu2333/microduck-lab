@@ -1,0 +1,8 @@
+{
+  "parent": "logs/rsl_rl/microduck_maixcam_posture/2026-12-11_02-53-48_balance3-20261211-025254/model_337.pt",
+  "source": "logs/rsl_rl/microduck_maixcam_posture/2026-12-12_19-17-26_posture63a-20261212-191640/model_346.pt",
+  "samples": 4096,
+  "zero_yaw_max_error": 3.5762786865234375e-07,
+  "turn_max_change": 0.001034557819366455,
+  "hardware_approved": false
+}

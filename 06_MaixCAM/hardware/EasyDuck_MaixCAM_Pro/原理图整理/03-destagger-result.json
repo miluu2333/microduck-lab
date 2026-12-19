@@ -1,0 +1,334 @@
+  清扫:删除 4 个旧桩线/旗/残段(整树,回读证实)
+  重连:1 只 pin 按移动前桩线几何原样重建(刚体平移不改桩长)
+✓ destagger 对账:恢复段全页补连后网表逐引脚一致、无新增 bridge
+  清扫:删除 23 个旧桩线/旗/残段(整树,回读证实)
+  重连:10 只 pin 按移动前桩线几何原样重建(刚体平移不改桩长)
+✓ destagger 对账:恢复段全页补连后网表逐引脚一致、无新增 bridge
+  清扫:删除 24 个旧桩线/旗/残段(整树,回读证实)
+  重连:11 只 pin 按移动前桩线几何原样重建(刚体平移不改桩长)
+✓ destagger 对账:恢复段全页补连后网表逐引脚一致、无新增 bridge
+  清扫:删除 4 个旧桩线/旗/残段(整树,回读证实)
+  重连:1 只 pin 按移动前桩线几何原样重建(刚体平移不改桩长)
+✓ destagger 对账:恢复段全页补连后网表逐引脚一致、无新增 bridge
+  清扫:删除 4 个旧桩线/旗/残段(整树,回读证实)
+  重连:1 只 pin 按移动前桩线几何原样重建(刚体平移不改桩长)
+✓ destagger 对账:恢复段全页补连后网表逐引脚一致、无新增 bridge
+  清扫:删除 4 个旧桩线/旗/残段(整树,回读证实)
+  重连:1 只 pin 按移动前桩线几何原样重建(刚体平移不改桩长)
+{
+  "applied": true,
+  "rounds": 6,
+  "plan": {
+    "moves": [
+      {
+        "flagId": "2441b3a46e445149",
+        "net": "GND",
+        "componentType": "netport",
+        "kind": "net_port_bi",
+        "hostX": 190,
+        "hostY": 90,
+        "fromDir": "right",
+        "fromOffset": 20,
+        "toDir": "up",
+        "toOffset": 80,
+        "clearedWith": [
+          "2e66064cceb6ba8a"
+        ],
+        "newBBox": {
+          "minX": 184.5,
+          "minY": 170,
+          "maxX": 195.5,
+          "maxY": 227
+        }
+      },
+      {
+        "flagId": "29669bbaf77a8dcf",
+        "net": "H3_PIN12",
+        "componentType": "netport",
+        "kind": "net_port_bi",
+        "hostX": 355,
+        "hostY": 575,
+        "fromDir": "right",
+        "fromOffset": 20,
+        "toDir": "up",
+        "toOffset": 140,
+        "clearedWith": [
+          "36de98ce01e56428"
+        ],
+        "newBBox": {
+          "minX": 349.5,
+          "minY": 715,
+          "maxX": 360.5,
+          "maxY": 802
+        }
+      },
+      {
+        "flagId": "2e66064cceb6ba8a",
+        "net": "MAG_5V_IN",
+        "componentType": "netport",
+        "kind": "net_port_bi",
+        "hostX": 270,
+        "hostY": 90,
+        "fromDir": "left",
+        "fromOffset": 20,
+        "toDir": "up",
+        "toOffset": 220,
+        "clearedWith": [
+          "2441b3a46e445149",
+          "eabf5b64332402c8"
+        ],
+        "newBBox": {
+          "minX": 264.5,
+          "minY": 310,
+          "maxX": 275.5,
+          "maxY": 403
+        }
+      },
+      {
+        "flagId": "2e8598c00e8f24d8",
+        "net": "MAIX_UART2_RX",
+        "componentType": "netport",
+        "kind": "net_port_bi",
+        "hostX": 790,
+        "hostY": 450,
+        "fromDir": "left",
+        "fromOffset": 20,
+        "toDir": "right",
+        "toOffset": 385,
+        "clearedWith": [
+          "5ec0a87074e5eebc"
+        ],
+        "newBBox": {
+          "minX": 1175,
+          "minY": 444.5,
+          "maxX": 1292,
+          "maxY": 455.5
+        }
+      },
+      {
+        "flagId": "44fd9b555c75a749",
+        "net": "H3_PIN10",
+        "componentType": "netport",
+        "kind": "net_port_bi",
+        "hostX": 355,
+        "hostY": 585,
+        "fromDir": "right",
+        "fromOffset": 20,
+        "toDir": "up",
+        "toOffset": 265,
+        "clearedWith": [
+          "89974c70fe5a8c26"
+        ],
+        "newBBox": {
+          "minX": 349.5,
+          "minY": 850,
+          "maxX": 360.5,
+          "maxY": 937
+        }
+      },
+      {
+        "flagId": "9bcfd97cb6f1e3f0",
+        "net": "GND",
+        "componentType": "netport",
+        "kind": "net_port_bi",
+        "hostX": 190,
+        "hostY": 160,
+        "fromDir": "right",
+        "fromOffset": 20,
+        "toDir": "up",
+        "toOffset": 80,
+        "clearedWith": [
+          "9f2ddf137564c45c"
+        ],
+        "newBBox": {
+          "minX": 184.5,
+          "minY": 240,
+          "maxX": 195.5,
+          "maxY": 297
+        }
+      },
+      {
+        "flagId": "9f2ddf137564c45c",
+        "net": "MAG_5V_IN",
+        "componentType": "netport",
+        "kind": "net_port_bi",
+        "hostX": 270,
+        "hostY": 160,
+        "fromDir": "left",
+        "fromOffset": 20,
+        "toDir": "up",
+        "toOffset": 290,
+        "clearedWith": [
+          "79db50c07b3da654",
+          "9bcfd97cb6f1e3f0"
+        ],
+        "newBBox": {
+          "minX": 264.5,
+          "minY": 450,
+          "maxX": 275.5,
+          "maxY": 543
+        }
+      },
+      {
+        "flagId": "d3de274172b5c3d2",
+        "net": "+3V3_LOGIC",
+        "componentType": "netport",
+        "kind": "net_port_bi",
+        "hostX": 590,
+        "hostY": 595,
+        "fromDir": "left",
+        "fromOffset": 20,
+        "toDir": "right",
+        "toOffset": 95,
+        "clearedWith": [
+          "d94f67655f77f202"
+        ],
+        "newBBox": {
+          "minX": 685,
+          "minY": 589.5,
+          "maxX": 784,
+          "maxY": 600.5
+        }
+      }
+    ],
+    "skips": null,
+    "overlapsBefore": 8
+  },
+  "moved": [
+    {
+      "flagId": "2441b3a46e445149",
+      "net": "GND",
+      "componentType": "netport",
+      "kind": "net_port_bi",
+      "hostX": 190,
+      "hostY": 90,
+      "fromDir": "right",
+      "fromOffset": 20,
+      "toDir": "up",
+      "toOffset": 80,
+      "clearedWith": [
+        "2e66064cceb6ba8a"
+      ],
+      "newBBox": {
+        "minX": 184.5,
+        "minY": 170,
+        "maxX": 195.5,
+        "maxY": 227
+      }
+    },
+    {
+      "flagId": "29669bbaf77a8dcf",
+      "net": "H3_PIN12",
+      "componentType": "netport",
+      "kind": "net_port_bi",
+      "hostX": 355,
+      "hostY": 575,
+      "fromDir": "right",
+      "fromOffset": 20,
+      "toDir": "up",
+      "toOffset": 140,
+      "clearedWith": [
+        "36de98ce01e56428"
+      ],
+      "newBBox": {
+        "minX": 349.5,
+        "minY": 715,
+        "maxX": 360.5,
+        "maxY": 802
+      }
+    },
+    {
+      "flagId": "1496077c51d2e61d",
+      "net": "H3_PIN10",
+      "componentType": "netport",
+      "kind": "net_port_bi",
+      "hostX": 355,
+      "hostY": 585,
+      "fromDir": "right",
+      "fromOffset": 20,
+      "toDir": "up",
+      "toOffset": 140,
+      "clearedWith": [
+        "89974c70fe5a8c26"
+      ],
+      "newBBox": {
+        "minX": 349.5,
+        "minY": 725,
+        "maxX": 360.5,
+        "maxY": 812
+      }
+    },
+    {
+      "flagId": "2e66064cceb6ba8a",
+      "net": "MAG_5V_IN",
+      "componentType": "netport",
+      "kind": "net_port_bi",
+      "hostX": 270,
+      "hostY": 90,
+      "fromDir": "left",
+      "fromOffset": 20,
+      "toDir": "up",
+      "toOffset": 220,
+      "clearedWith": [
+        "af6391c7c981c46d",
+        "eabf5b64332402c8"
+      ],
+      "newBBox": {
+        "minX": 264.5,
+        "minY": 310,
+        "maxX": 275.5,
+        "maxY": 403
+      }
+    },
+    {
+      "flagId": "2e8598c00e8f24d8",
+      "net": "MAIX_UART2_RX",
+      "componentType": "netport",
+      "kind": "net_port_bi",
+      "hostX": 790,
+      "hostY": 450,
+      "fromDir": "left",
+      "fromOffset": 20,
+      "toDir": "right",
+      "toOffset": 385,
+      "clearedWith": [
+        "5ec0a87074e5eebc"
+      ],
+      "newBBox": {
+        "minX": 1175,
+        "minY": 444.5,
+        "maxX": 1292,
+        "maxY": 455.5
+      }
+    }
+  ],
+  "before": {
+    "floatingPins": 8,
+    "geomNetMismatches": 0,
+    "netMarkerMismatches": 0,
+    "multiNetWires": 0,
+    "wireCrossings": 0,
+    "wireOverPins": 0,
+    "zeroLengthWires": 0,
+    "danglingWires": 0,
+    "markerOverlaps": 8
+  },
+  "after": {
+    "floatingPins": 8,
+    "geomNetMismatches": 0,
+    "netMarkerMismatches": 0,
+    "multiNetWires": 0,
+    "wireCrossings": 0,
+    "wireOverPins": 0,
+    "zeroLengthWires": 0,
+    "danglingWires": 0,
+    "markerOverlaps": 8
+  },
+  "regressions": [
+    "destagger 对账:读移动后网表(没有证明不算过):schematic.read failed: Cannot verify schematic readiness after netlist export: ActionError: Timed out waiting for schematic RealTimeSync; no further writes are allowed.;恢复重连本身失败(schematic.components.list failed: Cannot verify schematic readiness after netlist export: ActionError: Timed out waiting for schematic RealTimeSync; no further writes are allowed.),以下引脚待手工恢复(REF→期望网,逐脚 `sch connect`):R6:2→BT_RX_TO_MAIX R6:1→MAIX_UART2_RX"
+  ],
+  "rolledBack": false,
+  "overlapsBefore": 8,
+  "overlapsAfter": 8,
+  "converged": false
+}

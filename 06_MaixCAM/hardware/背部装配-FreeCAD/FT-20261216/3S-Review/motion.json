@@ -1,0 +1,146 @@
+{
+  "walk": {
+    "frames": 300,
+    "fallen": false,
+    "checks": 38,
+    "minimum_mm_frame_body_geom": {
+      "pack": [
+        3.5,
+        63,
+        "upper_leg_right",
+        81
+      ],
+      "panel": [
+        3.858,
+        63,
+        "upper_leg_right",
+        81
+      ],
+      "shoe": [
+        5.766,
+        71,
+        "upper_leg_right",
+        79
+      ],
+      "lower": [
+        2.948,
+        49,
+        "upper_leg_right",
+        81
+      ],
+      "upper": [
+        20.881,
+        49,
+        "bearing_roll",
+        72
+      ],
+      "lead": [
+        23.422,
+        64,
+        "upper_leg_right",
+        81
+      ],
+      "fixedWeb": [
+        5.377,
+        63,
+        "upper_leg_right",
+        81
+      ],
+      "fixedStack": [
+        27.758,
+        65,
+        "upper_leg_right",
+        81
+      ],
+      "fixedPosts": [
+        4.932,
+        184,
+        "upper_leg_right",
+        81
+      ]
+    },
+    "contact_frames": {
+      "pack": 0,
+      "panel": 0,
+      "shoe": 0,
+      "lower": 0,
+      "upper": 0,
+      "lead": 0,
+      "fixedWeb": 0,
+      "fixedStack": 0,
+      "fixedPosts": 0
+    }
+  },
+  "roll": {
+    "frames": 300,
+    "fallen": false,
+    "checks": 48,
+    "minimum_mm_frame_body_geom": {
+      "pack": [
+        7.096,
+        47,
+        "upper_leg_left",
+        37
+      ],
+      "panel": [
+        7.631,
+        47,
+        "upper_leg_left",
+        37
+      ],
+      "shoe": [
+        11.769,
+        47,
+        "upper_leg_left",
+        37
+      ],
+      "lower": [
+        5.862,
+        47,
+        "upper_leg_left",
+        37
+      ],
+      "upper": [
+        20.013,
+        266,
+        "yaw2roll",
+        30
+      ],
+      "lead": [
+        25.924,
+        47,
+        "upper_leg_left",
+        37
+      ],
+      "fixedWeb": [
+        7.977,
+        47,
+        "upper_leg_left",
+        37
+      ],
+      "fixedStack": [
+        30.965,
+        59,
+        "upper_leg_right",
+        91
+      ],
+      "fixedPosts": [
+        9.182,
+        47,
+        "upper_leg_left",
+        37
+      ]
+    },
+    "contact_frames": {
+      "pack": 0,
+      "panel": 0,
+      "shoe": 0,
+      "lower": 0,
+      "upper": 0,
+      "lead": 0,
+      "fixedWeb": 0,
+      "fixedStack": 0,
+      "fixedPosts": 0
+    }
+  }
+}

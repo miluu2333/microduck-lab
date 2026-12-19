@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Micro Duck · 触屏预览</title><style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;align-content:center;justify-items:center;gap:14px;font:15px system-ui;color:#272941;background:radial-gradient(ellipse at 40% 20%,#f1edf4,#e7e4ea 68%,#e1dfe5)}
+main{position:relative;isolation:isolate;overflow:hidden;width:min(368px,94vw,59svh);aspect-ratio:2/3;background:#f6f4ef;border-radius:18px;box-shadow:0 2px 3px #24223d16,0 14px 45px -16px #423b584f;container-type:inline-size}main img{width:100%;height:100%;position:absolute;inset:0;pointer-events:none}.out{z-index:4;animation:slide .2s cubic-bezier(.28,.66,.3,1) forwards}@keyframes slide{to{transform:translateX(-100%)}}
+button{position:absolute;border:0;color:transparent;background:transparent;border-radius:14px;cursor:pointer;-webkit-tap-highlight-color:transparent}main button:hover{background:#62518b08}main button:active{background:#54479119;box-shadow:inset 0 0 0 1px #54479140}button:focus-visible{outline:2px solid #6353aa;outline-offset:-3px}i{z-index:5;position:absolute;pointer-events:none;width:8%;aspect-ratio:1;border:1px solid #80729f;border-radius:50%;animation:pulse .24s ease-out forwards}@keyframes pulse{from{transform:translate(-50%,-50%) scale(.15)}to{transform:translate(-50%,-50%) scale(1);opacity:0}}
+output{position:absolute;left:9%;top:50%;width:82%;min-height:8.3%;display:flex;align-items:center;padding-left:1%;font:600 5.1cqw system-ui;color:#544791;background:#fffefa;pointer-events:none}.word{background:#fffefa;color:#544791;border:1px solid #dcd9d4;font:600 4.8cqw system-ui}.word:active,.word:hover{background:#e8e5f2}footer{color:#655f70;font-size:13px}#again{position:static;color:#544791;font:inherit;padding:6px 10px;text-decoration:underline;text-underline-offset:3px}@media(prefers-reduced-motion:reduce){.out,i{animation-duration:1ms}}
+.running,.running:hover,.running:active{color:#fffefa;background:#784654;font:700 4.4cqw system-ui}</style><main id="screen" aria-label="Micro Duck 控制台"></main><footer>电脑预览 <button id="again">重播开场</button></footer><script>
+const root=document.querySelector('main'), images=ARTWORK;let page='',timer,out;
+function image(k){let el=new Image();el.src=images[k];el.alt='';return el}
+function button(x,y,w,h,label,act){let b=document.createElement('button');b.style.cssText=`left:${x/368*100}%;top:${y/552*100}%;width:${w/368*100}%;height:${h/552*100}%`;b.textContent=label;b.onclick=act;root.append(b)}
+root.onpointerdown=e=>{if(!e.target.closest('button'))return;let r=root.getBoundingClientRect(),i=document.createElement('i');i.style.left=(e.clientX-r.left)+'px';i.style.top=(e.clientY-r.top)+'px';root.append(i);i.onanimationend=()=>i.remove()};
+function message(text,top){out?.remove();out=document.createElement('output');out.textContent=text;if(top)out.style.top=top;root.append(out)}
+function go(k,slide=true){clearTimeout(timer);let prev=page;page=k;root.replaceChildren(image(k));out=null;if(prev&&slide){let old=image(prev);old.className='out';root.append(old);old.onanimationend=()=>old.remove()}
+if(k.startsWith('splash')){button(0,0,368,552,'跳过开场',()=>go('home'));let n=+k.slice(6);timer=setTimeout(()=>go(n<7?'splash'+(n+1):'home',n==7),140);return}
+if(k=='home'){['remote','vla','vision','voice','track'].forEach((s,i)=>button(20+i%2*170,230+Math.floor(i/2)*83,i===4?328:158,73,['手机遥控','电脑 VLA','色块跟踪','声控行走','巡线'][i],()=>go(s)));button(20,493,202,44,'设备与自检',()=>go('device'));button(232,493,116,44,'退出预览',()=>{root.replaceChildren();button(0,0,368,552,'打开控制台',()=>go('splash0',false));message('点击重新打开','35%');out.style.pointerEvents='none'});return}
+button(232,493,116,44,'返回',()=>go('home'));if(k=='voice'){
+  button(20,493,202,44,'开始收音',()=>{
+    message('选择模拟口令');
+    root.querySelectorAll('.word').forEach(el=>el.remove());
+    ['前进','左转','右转','停止'].forEach((word,i)=>{
+      button(20+i*82,367,76,55,word,()=>message('模拟 · '+word));
+      root.lastChild.classList.add('word');
+    });
+  });
+}else if(k=='device'){message('仅在板端读取','37%');button(20,363,328,65,'打开系统设置',()=>message('系统设置位于板端','68%'));button(20,493,202,44,'运行自检',()=>message('策略与 IMU 自检需板端','54%'))}else {
+  let running=false, access;
+  const samples={remote:'等待手机连接',vla:'vx +0.10   wz +0.30',vision:'色块偏右 · 鸭头右转',track:'偏差 +16 px · 右转'};
+  button(20,493,202,44,'启动',()=>{
+    running=!running;
+    start.textContent=running?'停止':'启动';
+    start.classList.toggle('running',running);
+    message(running?samples[k]:'已停止');
+    access?.remove();
+    if(running && k==='remote'){
+      access=document.createElement('output');
+      access.style.cssText='top:73%;font-size:3.5cqw;white-space:pre-line';
+      access.textContent='http://192.0.2.10:8765\nCODE  62af1590（示例）';
+      root.append(access);
+    }
+  });
+  const start=root.lastChild;
+}}
+
+document.querySelector('#again').onclick=()=>go('splash0',false);go('splash0',false);
+</script></html>

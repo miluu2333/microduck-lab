@@ -1,0 +1,20 @@
+<mujoco model="Micro Duck MaixCAM Pro">
+  <include file="microduck_maixcam.xml"/>
+  <visual>
+    <headlight diffuse="0.65 0.65 0.65" ambient="0.35 0.35 0.35"/>
+    <global azimuth="130" elevation="-15"/>
+  </visual>
+  <asset>
+    <texture name="floor_grid" type="2d" builtin="checker" rgb1="0.27 0.32 0.38" rgb2="0.18 0.23 0.29" width="256" height="256"/>
+    <material name="floor_grid" texture="floor_grid" texrepeat="12 12" texuniform="true"/>
+  </asset>
+  <worldbody>
+    <light directional="true" dir="0 0 -1" pos="0 0 2"/>
+    <geom name="floor" type="plane" size="1 1 0.05" material="floor_grid"/>
+  </worldbody>
+  <statistic center="0 0 0.11" extent="0.22"/>
+  <keyframe>
+    <key name="STAND" qpos="0 0 0.12 1 0 0 0 0 -0.0873 -0.4579 -0.0049 0.453 0.3491 0.3491 0 0 0 0.0873 0.4579 0.0049 -0.453"
+         ctrl="0 -0.0873 -0.4579 -0.0049 0.453 0.3491 0.3491 0 0 0 0.0873 0.4579 0.0049 -0.453"/>
+  </keyframe>
+</mujoco>

@@ -1,0 +1,61 @@
+{
+  "ok": true,
+  "succeeded": [
+    "J1:7"
+  ],
+  "connections": [
+    {
+      "pin": "J1:7",
+      "net": "MAIX_UART2_RX",
+      "kind": "net_port_bi",
+      "pinX": 330,
+      "pinY": 545,
+      "selected": {
+        "direction": "left",
+        "offset": 54,
+        "endPoint": {
+          "x": 275,
+          "y": 545
+        },
+        "score": 85.4,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 5.4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000000251.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 24,
+          "score": 1000001592.4,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 30,
+          "score": 3000000153,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "9d668175ac231773",
+      "flagPrimitiveId": "ae1553e1f15a8faf",
+      "state": "new"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+import {registerHooks} from 'node:module';
+import {readFile,writeFile} from 'node:fs/promises';
+import {pathToFileURL} from 'node:url';
+import path from 'node:path';
+const root = process.argv[2];
+const output = process.argv[3];
+const fileUrl = (...parts) => pathToFileURL(path.join(root,...parts)).href;
+registerHooks({resolve(specifier,context,nextResolve){
+ if(specifier==='three') return {url:fileUrl('lib','three.module.js'),shortCircuit:true};
+ return nextResolve(specifier,context);
+}});
+const THREE = await import(fileUrl('lib','three.module.js'));
+const {GLTFLoader} = await import(fileUrl('lib','jsm','loaders','GLTFLoader.js'));
+const {MeshoptDecoder} = await import(fileUrl('lib','jsm','libs','meshopt_decoder.module.js'));
+const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+const bytes = await readFile(path.join(root,'model','hd1910.glb'));
+const data = await loader.parseAsync(bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset + bytes.byteLength),'');
+data.scene.updateMatrixWorld(true);
+const result=[];
+data.scene.traverse(mesh=>{
+ if(!mesh.isMesh) return;
+ const coords=mesh.geometry.getAttribute('position');
+ const p=new THREE.Vector3();
+ const positions=Array.from({length:coords.count},(_,i)=>p.fromBufferAttribute(coords,i).applyMatrix4(mesh.matrixWorld).toArray());
+ const indices=mesh.geometry.index?Array.from(mesh.geometry.index.array):Array.from({length:coords.count},(_,i)=>i);
+ const material = mesh.material.name;
+ result.push({name:mesh.name,material,positions,indices});
+});
+await writeFile(output,JSON.stringify(result));
+console.log('Servo submeshes',result.length);

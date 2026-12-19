@@ -1,0 +1,139 @@
+{
+  "id": "req_2852",
+  "ok": true,
+  "result": {
+    "passed": false,
+    "summary": {
+      "trees": 8,
+      "bridges": 0,
+      "orphans": 8,
+      "orphanFlags": 0,
+      "orphanTrees": 0,
+      "wireTreesTotal": 61
+    },
+    "trees": [
+      {
+        "kind": "ORPHAN",
+        "type": "orphan-stub",
+        "level": "warn",
+        "wireIds": [
+          "69de7832b6481563"
+        ],
+        "flagIds": [],
+        "pins": [
+          "J11:4"
+        ],
+        "nets": [
+          "BT_RX_TO_MAIX"
+        ]
+      },
+      {
+        "kind": "ORPHAN",
+        "type": "orphan-stub",
+        "level": "warn",
+        "wireIds": [
+          "94db28d99c9f9c79"
+        ],
+        "flagIds": [],
+        "pins": [
+          "U3:14"
+        ],
+        "nets": [
+          "USB_MAIX_VBUS"
+        ]
+      },
+      {
+        "kind": "ORPHAN",
+        "type": "orphan-stub",
+        "level": "warn",
+        "wireIds": [
+          "ffb5dae464bbc2c3"
+        ],
+        "flagIds": [],
+        "pins": [
+          "R7:2"
+        ],
+        "nets": [
+          "USB_REF_RTN"
+        ]
+      },
+      {
+        "kind": "ORPHAN",
+        "type": "orphan-stub",
+        "level": "warn",
+        "wireIds": [
+          "227507665b24e002"
+        ],
+        "flagIds": [],
+        "pins": [
+          "J10:6"
+        ],
+        "nets": [
+          "H3_PIN06"
+        ]
+      },
+      {
+        "kind": "ORPHAN",
+        "type": "orphan-stub",
+        "level": "warn",
+        "wireIds": [
+          "eed8579d84126969"
+        ],
+        "flagIds": [],
+        "pins": [
+          "J12:A4B9"
+        ],
+        "nets": [
+          "USB_MAIX_VBUS"
+        ]
+      },
+      {
+        "kind": "ORPHAN",
+        "type": "orphan-stub",
+        "level": "warn",
+        "wireIds": [
+          "d29ceb0ec213336f"
+        ],
+        "flagIds": [],
+        "pins": [
+          "J12:B4A9"
+        ],
+        "nets": [
+          "USB_MAIX_VBUS"
+        ]
+      },
+      {
+        "kind": "ORPHAN",
+        "type": "orphan-stub",
+        "level": "warn",
+        "wireIds": [
+          "cb98e7dbc7b766ca"
+        ],
+        "flagIds": [],
+        "pins": [
+          "J12:A5"
+        ],
+        "nets": [
+          "USB_CC1"
+        ]
+      },
+      {
+        "kind": "ORPHAN",
+        "type": "orphan-stub",
+        "level": "warn",
+        "wireIds": [
+          "d9f9d96b8bcc722e"
+        ],
+        "flagIds": [],
+        "pins": [
+          "J12:B5"
+        ],
+        "nets": [
+          "USB_CC2"
+        ]
+      }
+    ]
+  },
+  "type": "response",
+  "version": "v1"
+}

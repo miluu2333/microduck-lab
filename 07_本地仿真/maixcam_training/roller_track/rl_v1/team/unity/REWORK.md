@@ -1,0 +1,1 @@
+第二轮紧急验收，当前工作目录rl_v1。上轮完成状态不等于验收。只写 team/unity/ 下文件。只使用内建文件工具，不调用shell、不读凭据和无关内容、不联网、不改系统、不运行训练、不碰其他组或集成目录。先写ACK2.md再立刻改代码，分小块写，每次不超过120行。主控执行测试，不得声称已实测。交付REVIEW2.md列实际修改、复现测试与剩余风险。具体问题：优先修复真实集成问题：body可能返回None，hfield base为正厚度不是抬高地面；轮胎不是left_foot_collision。检查command初始化早于action_manager、机器人有4个passive轮、视觉不能泄漏真值，给一个使用现有roller_env.make_cfg的真实短测脚本。

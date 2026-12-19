@@ -1,0 +1,24 @@
+{
+  "applied": false,
+  "rounds": 0,
+  "plan": {
+    "moves": null,
+    "skips": null,
+    "overlapsBefore": 0
+  },
+  "before": {
+    "floatingPins": 0,
+    "geomNetMismatches": 0,
+    "netMarkerMismatches": 0,
+    "multiNetWires": 0,
+    "wireCrossings": 0,
+    "wireOverPins": 0,
+    "zeroLengthWires": 0,
+    "danglingWires": 0,
+    "markerOverlaps": 0
+  },
+  "rolledBack": false,
+  "overlapsBefore": 0,
+  "overlapsAfter": 0,
+  "converged": true
+}

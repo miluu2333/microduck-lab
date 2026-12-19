@@ -1,0 +1,26 @@
+[
+  {
+    "description": "类型:贴片式保险丝;额定电流:10A;额定电压:125V;分断能力:100A@125VAC;",
+    "footprintName": "F2410",
+    "lcsc": "C5220748",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "JKSEMI(金开盛)",
+    "manufacturerId": "2410 T10A/125V",
+    "name": "2410 T10A/125V",
+    "score": 9,
+    "symbolName": "2410 T10A/125V",
+    "uuid": "99db59d0c8724f04ad27a05f4f470d88"
+  },
+  {
+    "description": "类型:贴片式保险丝;额定电流:4A;额定电压:125V;分断能力:50A@300VAC；100A@125VAC；50A@250VAC;",
+    "footprintName": "FUSE-SMD_2410-T4A-125V",
+    "lcsc": "C5220739",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "JKSEMI(金开盛)",
+    "manufacturerId": "2410 T4A/125V",
+    "name": "2410 T4A/125V",
+    "score": 8,
+    "symbolName": "2410 T4A/125V",
+    "uuid": "9b88629e010b404ea78bf1c3680d7b28"
+  }
+]

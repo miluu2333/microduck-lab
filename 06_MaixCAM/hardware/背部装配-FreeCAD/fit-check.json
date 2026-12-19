@@ -1,0 +1,47 @@
+{
+  "board_mm": [
+    62.624597409188,
+    46.097894673812
+  ],
+  "motion_pose": "standing",
+  "rear_axis": "-X",
+  "screen": "portrait",
+  "assembly_origin_mm": [
+    -69.0,
+    23.048947336906,
+    96.0
+  ],
+  "proposed_pcb_thickness_mm": 1.6,
+  "extension_base_from_main_board_ref_mm": 13.3,
+  "clearance_rear_body_to_electronics_x_mm": 1.17,
+  "electronics_depth_mm": 25.46,
+  "screen_face_to_rearmost_body_mm": 26.63,
+  "holes": [
+    {
+      "x": 3.0732410464800033,
+      "y": 43.584386562392,
+      "diameter": 3.00000508001
+    },
+    {
+      "x": 3.0732410464800033,
+      "y": 2.5103047742300006,
+      "diameter": 3.00000508001
+    },
+    {
+      "x": 59.551353822701,
+      "y": 43.584386562392,
+      "diameter": 3.00000508001
+    },
+    {
+      "x": 59.551353822701,
+      "y": 2.5103047742300006,
+      "diameter": 3.00000508001
+    }
+  ],
+  "header_pair_pad_counts": {
+    "J1": 8,
+    "J2": 12,
+    "J10": 12
+  },
+  "servos": 15
+}

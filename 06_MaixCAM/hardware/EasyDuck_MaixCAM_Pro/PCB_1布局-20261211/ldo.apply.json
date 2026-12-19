@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "meta": {
+    "name": "LDO stage - anchor only",
+    "project": "a4b16487bf9f45ee9432eb75375280d4",
+    "doc": "23c5256d99aa8861"
+  },
+  "steps": [
+    {
+      "id": "place-U2",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "3a1085b2546b5924",
+        "patch": {
+          "x": 531.496062992126,
+          "y": 1511.8110236220473
+        }
+      }
+    },
+    {
+      "id": "place-C3",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "d5c11488f2ef0bdd",
+        "patch": {
+          "x": 370.07874015748035,
+          "y": 1511.8110236220473
+        }
+      }
+    },
+    {
+      "id": "place-C4",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "384c9ea42af956ba",
+        "patch": {
+          "x": 692.9133858267718,
+          "y": 1549.212598425197
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,686 @@
+{
+  "checkpoint": "/mnt/d/\u8d44\u6599/MicroDuck/07_\u672c\u5730\u4eff\u771f/maixcam_training/supermimic/residual_evaluations/arc63a-20261212-191854/00050/actor.pt",
+  "seed": 1907,
+  "checkpoint_sha256": "8a016e4c5272600c23b92a7c6a3cb4e05ce755e12f7c725867a51fd20620985b",
+  "reference_sha256": {
+    "stand": "9c8deb4282602aa22243fa78460a2c4b4a11a597b5401ff1383889ed564a3ed1",
+    "walk_slow": "51e0a2ba3d113fc497effbb73818bcca196ea7d4658163ca5c43a515ecc9b22c",
+    "turn_left": "0eb3043f54805b690f32f588873d54106cb2f17ac4e75cdf2f6fa7b9a0d916c1",
+    "turn_right": "18eb842afb4c434753595ff0e3b4d672868e33f5371168cdae106f2fabf9bd21"
+  },
+  "residual": true,
+  "perturbation": null,
+  "criteria": {
+    "stand_max_drift_m": 0.02,
+    "stand_max_yaw_deg": 10,
+    "walk_min_forward_m": 0.2,
+    "turn_min_signed_yaw_deg": 30,
+    "turn_min_body_forward_m": 0.15
+  },
+  "tests": {
+    "stand@0.27": {
+      "trials": 6,
+      "completed": 6,
+      "motion_passed": 6,
+      "duration_s": 3.96,
+      "mean_tracked_s": 3.9599997997283936,
+      "joint_rmse_deg": 0.2594248950481415,
+      "xy_rmse_cm": 0.09916149824857712,
+      "completed_mean_displacement_cm": 0.11831818521022797,
+      "completed_mean_forward_cm": -0.11603381484746933,
+      "completed_mean_yaw_deg": -0.03250892087817192,
+      "height_terminations": 0,
+      "tilt_terminations": 0,
+      "errors_are_pre_failure": true,
+      "trial_results": [
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 0.1190395443700254,
+          "forward_cm": -0.11727022938430309,
+          "body_forward_cm": -0.11724832002073526,
+          "yaw_deg": -0.05760533735156059,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 0.09582181228324771,
+          "forward_cm": -0.09309439337812364,
+          "body_forward_cm": -0.09309443412348628,
+          "yaw_deg": 0.05613292381167412,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 0.11157352710142732,
+          "forward_cm": -0.10807800572365522,
+          "body_forward_cm": -0.10803343029692769,
+          "yaw_deg": -0.031295955181121826,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 0.13786249328404665,
+          "forward_cm": -0.13658604584634304,
+          "body_forward_cm": -0.1365807605907321,
+          "yaw_deg": -0.018248477950692177,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 0.13825473142787814,
+          "forward_cm": -0.13603292172774673,
+          "body_forward_cm": -0.13596696080639958,
+          "yaw_deg": -0.12218789756298065,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 0.1073569874279201,
+          "forward_cm": -0.10514125460758805,
+          "body_forward_cm": -0.10511199943721294,
+          "yaw_deg": -0.021848762407898903,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        }
+      ]
+    },
+    "stand@0.40": {
+      "trials": 6,
+      "completed": 6,
+      "motion_passed": 6,
+      "duration_s": 3.96,
+      "mean_tracked_s": 3.9599997997283936,
+      "joint_rmse_deg": 0.25332215428352356,
+      "xy_rmse_cm": 0.10085445642471313,
+      "completed_mean_displacement_cm": 0.12025566399097443,
+      "completed_mean_forward_cm": -0.11881192773580551,
+      "completed_mean_yaw_deg": -0.03334074094891548,
+      "height_terminations": 0,
+      "tilt_terminations": 0,
+      "errors_are_pre_failure": true,
+      "trial_results": [
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 0.12208770494908094,
+          "forward_cm": -0.1211858936585486,
+          "body_forward_cm": -0.12117245933040977,
+          "yaw_deg": -0.05660909414291382,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 0.09869231143966317,
+          "forward_cm": -0.09672565502114594,
+          "body_forward_cm": -0.09672468295320868,
+          "yaw_deg": 0.05763278901576996,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 0.11216553393751383,
+          "forward_cm": -0.11008578585460782,
+          "body_forward_cm": -0.11005070991814137,
+          "yaw_deg": -0.04206273332238197,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 0.13821811880916357,
+          "forward_cm": -0.13740318827331066,
+          "body_forward_cm": -0.13739586574956775,
+          "yaw_deg": -0.007422348018735647,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 0.13823187910020351,
+          "forward_cm": -0.13672496424987912,
+          "body_forward_cm": -0.13667779276147485,
+          "yaw_deg": -0.09834222495555878,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 0.11213836260139942,
+          "forward_cm": -0.11074611684307456,
+          "body_forward_cm": -0.11072203051298857,
+          "yaw_deg": -0.05324084311723709,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        }
+      ]
+    },
+    "walk_slow@0.27": {
+      "trials": 6,
+      "completed": 6,
+      "motion_passed": 6,
+      "duration_s": 7.96,
+      "mean_tracked_s": 7.960000038146973,
+      "joint_rmse_deg": 7.6469268798828125,
+      "xy_rmse_cm": 20.78875160217285,
+      "completed_mean_displacement_cm": 45.99162673950195,
+      "completed_mean_forward_cm": 37.94182205200195,
+      "completed_mean_yaw_deg": 32.282169342041016,
+      "height_terminations": 0,
+      "tilt_terminations": 0,
+      "errors_are_pre_failure": true,
+      "trial_results": [
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 37.37891614437103,
+          "forward_cm": 27.374407649040222,
+          "body_forward_cm": 38.68839740753174,
+          "yaw_deg": -37.18281936645508,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 37.90692389011383,
+          "forward_cm": 30.907005071640015,
+          "body_forward_cm": 39.47782814502716,
+          "yaw_deg": 47.7177734375,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 52.892422676086426,
+          "forward_cm": 46.12550437450409,
+          "body_forward_cm": 52.693355083465576,
+          "yaw_deg": 43.636436462402344,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 45.2477902173996,
+          "forward_cm": 33.823224902153015,
+          "body_forward_cm": 46.609511971473694,
+          "yaw_deg": 47.823238372802734,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 51.019030809402466,
+          "forward_cm": 48.393309116363525,
+          "body_forward_cm": 46.34096920490265,
+          "yaw_deg": 46.61698913574219,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 51.50466561317444,
+          "forward_cm": 41.02746248245239,
+          "body_forward_cm": 52.36390233039856,
+          "yaw_deg": 45.08140563964844,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        }
+      ]
+    },
+    "walk_slow@0.40": {
+      "trials": 6,
+      "completed": 6,
+      "motion_passed": 6,
+      "duration_s": 7.96,
+      "mean_tracked_s": 7.960000038146973,
+      "joint_rmse_deg": 6.8979811668396,
+      "xy_rmse_cm": 10.026104927062988,
+      "completed_mean_displacement_cm": 68.41053771972656,
+      "completed_mean_forward_cm": 63.81512451171875,
+      "completed_mean_yaw_deg": 16.754640579223633,
+      "height_terminations": 0,
+      "tilt_terminations": 0,
+      "errors_are_pre_failure": true,
+      "trial_results": [
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 65.61561226844788,
+          "forward_cm": 65.19384384155273,
+          "body_forward_cm": 66.94971323013306,
+          "yaw_deg": -16.408336639404297,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 66.41687750816345,
+          "forward_cm": 65.78685641288757,
+          "body_forward_cm": 67.91791915893555,
+          "yaw_deg": -17.047164916992188,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 70.72216868400574,
+          "forward_cm": 56.03981614112854,
+          "body_forward_cm": 77.14830040931702,
+          "yaw_deg": 61.197723388671875,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 65.50177931785583,
+          "forward_cm": 65.44638872146606,
+          "body_forward_cm": 66.85401201248169,
+          "yaw_deg": 0.1740814745426178,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 67.96751618385315,
+          "forward_cm": 57.07632303237915,
+          "body_forward_cm": 74.25280213356018,
+          "yaw_deg": 49.93648147583008,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 74.2392897605896,
+          "forward_cm": 73.34750890731812,
+          "body_forward_cm": 75.4764199256897,
+          "yaw_deg": 22.675064086914062,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        }
+      ]
+    },
+    "turn_left@0.27": {
+      "trials": 6,
+      "completed": 6,
+      "motion_passed": 6,
+      "duration_s": 7.96,
+      "mean_tracked_s": 7.960000038146973,
+      "joint_rmse_deg": 7.970982074737549,
+      "xy_rmse_cm": 20.144636154174805,
+      "completed_mean_displacement_cm": 42.16866683959961,
+      "completed_mean_forward_cm": 40.66246795654297,
+      "completed_mean_yaw_deg": 41.946510314941406,
+      "height_terminations": 0,
+      "tilt_terminations": 0,
+      "errors_are_pre_failure": true,
+      "trial_results": [
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 35.57958900928497,
+          "forward_cm": 32.601988315582275,
+          "body_forward_cm": 33.286166191101074,
+          "yaw_deg": 46.24055862426758,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 35.63774824142456,
+          "forward_cm": 32.40455090999603,
+          "body_forward_cm": 33.47158432006836,
+          "yaw_deg": 43.39413070678711,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 51.477980613708496,
+          "forward_cm": 51.304590702056885,
+          "body_forward_cm": 41.59299433231354,
+          "yaw_deg": 36.84019470214844,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 37.17665672302246,
+          "forward_cm": 35.38101315498352,
+          "body_forward_cm": 34.21126902103424,
+          "yaw_deg": 41.54226303100586,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 45.87026536464691,
+          "forward_cm": 45.723459124565125,
+          "body_forward_cm": 36.17665469646454,
+          "yaw_deg": 43.60274124145508,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 47.269776463508606,
+          "forward_cm": 46.55921161174774,
+          "body_forward_cm": 40.79850614070892,
+          "yaw_deg": 40.05916976928711,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        }
+      ]
+    },
+    "turn_left@0.40": {
+      "trials": 6,
+      "completed": 6,
+      "motion_passed": 6,
+      "duration_s": 7.96,
+      "mean_tracked_s": 7.960000038146973,
+      "joint_rmse_deg": 6.531030178070068,
+      "xy_rmse_cm": 18.972412109375,
+      "completed_mean_displacement_cm": 15.979814529418945,
+      "completed_mean_forward_cm": -11.54358196258545,
+      "completed_mean_yaw_deg": 250.4822235107422,
+      "height_terminations": 0,
+      "tilt_terminations": 0,
+      "errors_are_pre_failure": true,
+      "trial_results": [
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 9.691205620765686,
+          "forward_cm": -8.723611384630203,
+          "body_forward_cm": 43.306517601013184,
+          "yaw_deg": 261.6737060546875,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 13.008706271648407,
+          "forward_cm": -10.000866651535034,
+          "body_forward_cm": 47.16048240661621,
+          "yaw_deg": 251.1053466796875,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 23.275312781333923,
+          "forward_cm": -11.267352104187012,
+          "body_forward_cm": 60.75292229652405,
+          "yaw_deg": 222.93405151367188,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 12.63045072555542,
+          "forward_cm": -11.33299395442009,
+          "body_forward_cm": 43.723440170288086,
+          "yaw_deg": 260.605712890625,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 18.054422736167908,
+          "forward_cm": -12.258551269769669,
+          "body_forward_cm": 56.199806928634644,
+          "yaw_deg": 250.66261291503906,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 19.21878755092621,
+          "forward_cm": -15.67811667919159,
+          "body_forward_cm": 52.195823192596436,
+          "yaw_deg": 255.91183471679688,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        }
+      ]
+    },
+    "turn_right@0.27": {
+      "trials": 6,
+      "completed": 6,
+      "motion_passed": 6,
+      "duration_s": 7.96,
+      "mean_tracked_s": 7.960000038146973,
+      "joint_rmse_deg": 8.169670104980469,
+      "xy_rmse_cm": 18.342327117919922,
+      "completed_mean_displacement_cm": 36.92279052734375,
+      "completed_mean_forward_cm": 31.5394287109375,
+      "completed_mean_yaw_deg": -48.20942306518555,
+      "height_terminations": 0,
+      "tilt_terminations": 0,
+      "errors_are_pre_failure": true,
+      "trial_results": [
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 28.133738040924072,
+          "forward_cm": 25.8425772190094,
+          "body_forward_cm": 26.94224715232849,
+          "yaw_deg": -45.936683654785156,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 30.358755588531494,
+          "forward_cm": 28.512194752693176,
+          "body_forward_cm": 28.33935022354126,
+          "yaw_deg": -47.98305892944336,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 42.4340695142746,
+          "forward_cm": 32.29670226573944,
+          "body_forward_cm": 42.545339465141296,
+          "yaw_deg": -50.80014419555664,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 39.44481611251831,
+          "forward_cm": 37.353962659835815,
+          "body_forward_cm": 35.952165722846985,
+          "yaw_deg": -47.520286560058594,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 35.0117951631546,
+          "forward_cm": 24.662569165229797,
+          "body_forward_cm": 35.593754053115845,
+          "yaw_deg": -43.89188003540039,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 46.15355134010315,
+          "forward_cm": 40.568554401397705,
+          "body_forward_cm": 44.449374079704285,
+          "yaw_deg": -53.12445831298828,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        }
+      ]
+    },
+    "turn_right@0.40": {
+      "trials": 6,
+      "completed": 6,
+      "motion_passed": 6,
+      "duration_s": 7.96,
+      "mean_tracked_s": 7.960000038146973,
+      "joint_rmse_deg": 6.69956636428833,
+      "xy_rmse_cm": 8.096733093261719,
+      "completed_mean_displacement_cm": 58.40184020996094,
+      "completed_mean_forward_cm": 36.8948860168457,
+      "completed_mean_yaw_deg": -107.93321990966797,
+      "height_terminations": 0,
+      "tilt_terminations": 0,
+      "errors_are_pre_failure": true,
+      "trial_results": [
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 53.8110077381134,
+          "forward_cm": 36.26651465892792,
+          "body_forward_cm": 62.576282024383545,
+          "yaw_deg": -115.36383819580078,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 52.507954835891724,
+          "forward_cm": 22.126682102680206,
+          "body_forward_cm": 64.5595133304596,
+          "yaw_deg": -141.03109741210938,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 66.93226099014282,
+          "forward_cm": 52.454107999801636,
+          "body_forward_cm": 74.58345293998718,
+          "yaw_deg": -94.6894302368164,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 54.432618618011475,
+          "forward_cm": 26.782065629959106,
+          "body_forward_cm": 63.66391181945801,
+          "yaw_deg": -111.09571838378906,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 61.99497580528259,
+          "forward_cm": 42.13765561580658,
+          "body_forward_cm": 68.97133588790894,
+          "yaw_deg": -84.26017761230469,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        },
+        {
+          "completed": true,
+          "motion_passed": true,
+          "displacement_cm": 60.7322096824646,
+          "forward_cm": 41.60228371620178,
+          "body_forward_cm": 70.4829454421997,
+          "yaw_deg": -101.1590347290039,
+          "recovery_s": null,
+          "recovered": null,
+          "push_direction": null
+        }
+      ]
+    }
+  }
+}

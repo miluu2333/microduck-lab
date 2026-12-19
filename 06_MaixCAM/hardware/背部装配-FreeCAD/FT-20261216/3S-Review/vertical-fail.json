@@ -1,0 +1,76 @@
+{
+  "walk": {
+    "frames": 300,
+    "fallen": false,
+    "checks": 38,
+    "minimum_mm_frame_body_geom": {
+      "battery": [
+        -3.87,
+        57,
+        "leg_2",
+        79
+      ],
+      "shoe": [
+        -3.802,
+        56,
+        "leg_2",
+        79
+      ],
+      "stack": [
+        14.032,
+        65,
+        "upper_leg_right",
+        76
+      ],
+      "lead": [
+        3.383,
+        186,
+        "leg_2",
+        79
+      ]
+    },
+    "contact_frames": {
+      "battery": 261,
+      "shoe": 258,
+      "stack": 0,
+      "lead": 0
+    }
+  },
+  "roll": {
+    "frames": 300,
+    "fallen": false,
+    "checks": 48,
+    "minimum_mm_frame_body_geom": {
+      "battery": [
+        5.246,
+        47,
+        "upper_leg_left",
+        32
+      ],
+      "shoe": [
+        6.755,
+        41,
+        "leg_2",
+        89
+      ],
+      "stack": [
+        17.464,
+        60,
+        "upper_leg_right",
+        86
+      ],
+      "lead": [
+        14.036,
+        47,
+        "upper_leg_left",
+        32
+      ]
+    },
+    "contact_frames": {
+      "battery": 0,
+      "shoe": 0,
+      "stack": 0,
+      "lead": 0
+    }
+  }
+}

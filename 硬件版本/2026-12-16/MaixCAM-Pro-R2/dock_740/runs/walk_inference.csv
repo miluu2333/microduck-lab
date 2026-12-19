@@ -1,0 +1,42 @@
+time_s,backend,elapsed_ms,reason
+30.999999999998117,local_skills+SmolVLM+mini_vla,4219,推理已超时，等待新帧
+31.03999999999811,local_skills+SmolVLM+mini_vla,15,技能编排 · SmolVLM 确认 · 模仿策略对准
+31.23999999999807,local_skills+SmolVLM+mini_vla,16,技能编排 · SmolVLM 确认 · 模仿策略对准
+31.43999999999803,local_skills+SmolVLM+mini_vla,32,技能编排 · SmolVLM 确认 · 模仿策略对准
+31.63999999999799,local_skills+SmolVLM+mini_vla,16,技能编排 · SmolVLM 确认 · 模仿策略对准
+31.83999999999795,local_skills+SmolVLM+mini_vla,16,技能编排 · SmolVLM 确认 · 模仿策略对准
+32.03999999999794,local_skills+SmolVLM+mini_vla,16,技能编排 · SmolVLM 确认 · 模仿策略对准
+32.23999999999804,local_skills+SmolVLM+mini_vla,16,技能编排 · SmolVLM 确认 · 模仿策略对准
+32.43999999999814,local_skills+SmolVLM+mini_vla,0,技能编排 · SmolVLM 确认 · 模仿策略对准
+32.639999999998246,local_skills+SmolVLM+mini_vla,16,技能编排 · SmolVLM 确认 · 模仿策略靠近
+32.83999999999835,local_skills+SmolVLM+mini_vla,16,技能编排 · SmolVLM 确认 · 模仿策略对准
+33.03999999999845,local_skills+SmolVLM+mini_vla,16,技能编排 · SmolVLM 确认 · 模仿策略靠近
+33.23999999999855,local_skills+SmolVLM+mini_vla,16,技能编排 · SmolVLM 确认 · 模仿策略对准
+33.439999999998655,local_skills+SmolVLM+mini_vla,15,技能编排 · SmolVLM 确认 · 模仿策略对准
+33.63999999999876,local_skills+SmolVLM+mini_vla,16,技能编排 · SmolVLM 确认 · 模仿策略对准
+33.83999999999886,local_skills+SmolVLM+mini_vla,16,技能编排 · SmolVLM 确认 · 模仿策略靠近
+34.03999999999896,local_skills+SmolVLM+mini_vla,15,技能编排 · SmolVLM 确认 · 模仿策略靠近
+34.239999999999064,local_skills+SmolVLM+mini_vla,15,技能编排 · SmolVLM 确认 · 模仿策略对准
+34.439999999999166,local_skills+SmolVLM+mini_vla,15,技能编排 · SmolVLM 确认 · 模仿策略对准
+34.63999999999927,local_skills+SmolVLM+mini_vla,15,技能编排 · SmolVLM 确认 · 模仿策略靠近
+34.83999999999937,local_skills+SmolVLM+mini_vla,15,技能编排 · SmolVLM 确认 · 模仿策略靠近
+35.03999999999947,local_skills+SmolVLM+mini_vla,15,技能编排 · SmolVLM 确认 · 模仿策略靠近
+35.239999999999576,local_skills+SmolVLM+mini_vla,16,技能编排 · SmolVLM 确认 · 模仿策略靠近
+35.43999999999968,local_skills+SmolVLM+mini_vla,15,技能编排 · SmolVLM 确认 · 模仿策略靠近
+35.63999999999978,local_skills+SmolVLM+mini_vla,15,技能编排 · SmolVLM 确认 · 模仿策略靠近
+35.83999999999988,local_skills+SmolVLM+mini_vla,16,技能编排 · SmolVLM 确认 · 模仿策略靠近
+36.039999999999985,local_skills+SmolVLM+mini_vla,15,技能编排 · SmolVLM 确认 · 模仿策略对准
+36.24000000000009,local_skills+SmolVLM+mini_vla,15,技能编排 · SmolVLM 确认 · 模仿策略靠近
+36.44000000000019,local_skills+SmolVLM+mini_vla,16,技能编排 · SmolVLM 确认 · 模仿策略靠近
+36.64000000000029,local_skills+SmolVLM+mini_vla,15,技能编排 · SmolVLM 确认 · 模仿策略靠近
+36.840000000000394,local_skills+SmolVLM+mini_vla,0,技能编排 · SmolVLM 确认 · 模仿策略靠近
+37.0400000000005,local_skills+SmolVLM+mini_vla,15,技能编排 · SmolVLM 确认 · 模仿策略靠近
+37.2400000000006,local_skills+SmolVLM+mini_vla,15,技能编排 · SmolVLM 确认 · 模仿策略靠近
+37.4400000000007,local_skills+SmolVLM+mini_vla,16,技能编排 · SmolVLM 确认 · 模仿策略靠近
+37.6400000000008,local_skills+SmolVLM+mini_vla,16,技能编排 · SmolVLM 确认 · 模仿策略靠近
+37.840000000000906,local_skills+SmolVLM+mini_vla,16,技能编排 · SmolVLM 确认 · 模仿策略靠近
+38.04000000000101,local_skills+SmolVLM+mini_vla,16,技能编排 · SmolVLM 确认 · 模仿策略靠近
+38.24000000000111,local_skills+SmolVLM+mini_vla,16,技能编排 · SmolVLM 确认 · 模仿策略对准
+38.44000000000121,local_skills+SmolVLM+mini_vla,0,技能编排 · SmolVLM 确认 · 模仿策略对准
+38.640000000001315,local_skills+SmolVLM+mini_vla,16,已近目标，等待速度下降
+38.84000000000142,local_skills+SmolVLM+mini_vla,15,已近目标，等待速度下降

@@ -1,0 +1,43 @@
+{
+  "units": "mm",
+  "3mf": "microduck-飞特版-BambuStudio2026-11-19.3mf",
+  "component": "/3D/Objects/object_353.model#71",
+  "source": "power_support_电源支架-FT.STEP",
+  "object_id": 72,
+  "3mf_sha256": "8f07a95f4b717d8efd67368465dc064ceb45758a87fb9504a07c83760ce347a4",
+  "stl_sha256": "70eeab35f45ad39202949801b964ccf5338682d297fb6af52f2638928069965b",
+  "vertices": 6104,
+  "triangles": 12268,
+  "bidirectional_vertex_max": 2.7344985165847724e-06,
+  "mm3_STL": 10384.667979021426,
+  "mm3_3mf": 10384.667912325525,
+  "world_from_local": [
+    [
+      0.0,
+      -1.0,
+      0.0,
+      -14.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      -27.25
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      75.93236541748047
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "closed_interface_count": 7,
+  "CAD_solid": "FT-carrier.step",
+  "3mf_to_stl": "object axes shifted to positive octant, excluding print-bed pose"
+}

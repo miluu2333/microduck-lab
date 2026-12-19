@@ -1,0 +1,1 @@
+第三轮实测退回，请立即修复。仅在team/vision3/内写代码、单测、ACK3.md、REVIEW3.md。只用内建文件工具，不用shell、不联网、不改系统、不上机、不读凭据/无关文件。先确认再分块写代码。不以报告替代修改。实测49项3失败5错误。_update_ring末尾重复代码 narrow_now 未定义。起点(-0.28,4.19,+pi/2)误报error=-0.215、tangent=-0.3769。修正拟合、丢线恢复和单边，提升起步稳定性。修复测试thin_sliver、wide_throat、determinism、prior fork、far_only。只允许写team/vision3/，读取team/vision/vision.py、test_vision.py后在新目录交修复版。

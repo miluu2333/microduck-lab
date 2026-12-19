@@ -1,0 +1,78 @@
+{
+  "checkpoint": "logs/MicroDuck-MaixCAM-SuperMimic/2026-12-06_03-53-11/actor.pt",
+  "seed": 1907,
+  "tests": {
+    "stand@0.27": {
+      "trials": 6,
+      "completed": 0,
+      "duration_s": 3.96,
+      "mean_tracked_s": 0.550000011920929,
+      "joint_rmse_deg": 25.38097381591797,
+      "xy_rmse_cm": 2.2973175048828125,
+      "errors_are_pre_failure": true
+    },
+    "stand@0.40": {
+      "trials": 6,
+      "completed": 0,
+      "duration_s": 3.96,
+      "mean_tracked_s": 0.4166666567325592,
+      "joint_rmse_deg": 23.081769943237305,
+      "xy_rmse_cm": 2.391559600830078,
+      "errors_are_pre_failure": true
+    },
+    "walk_slow@0.27": {
+      "trials": 6,
+      "completed": 0,
+      "duration_s": 7.96,
+      "mean_tracked_s": 0.4933333098888397,
+      "joint_rmse_deg": 24.38119888305664,
+      "xy_rmse_cm": 4.3674187660217285,
+      "errors_are_pre_failure": true
+    },
+    "walk_slow@0.40": {
+      "trials": 6,
+      "completed": 0,
+      "duration_s": 7.96,
+      "mean_tracked_s": 0.3766666650772095,
+      "joint_rmse_deg": 21.46920394897461,
+      "xy_rmse_cm": 5.076659679412842,
+      "errors_are_pre_failure": true
+    },
+    "turn_left@0.27": {
+      "trials": 6,
+      "completed": 0,
+      "duration_s": 7.96,
+      "mean_tracked_s": 0.476666659116745,
+      "joint_rmse_deg": 24.76380157470703,
+      "xy_rmse_cm": 3.3366479873657227,
+      "errors_are_pre_failure": true
+    },
+    "turn_left@0.40": {
+      "trials": 6,
+      "completed": 0,
+      "duration_s": 7.96,
+      "mean_tracked_s": 0.47999998927116394,
+      "joint_rmse_deg": 24.942550659179688,
+      "xy_rmse_cm": 5.171684265136719,
+      "errors_are_pre_failure": true
+    },
+    "turn_right@0.27": {
+      "trials": 6,
+      "completed": 0,
+      "duration_s": 7.96,
+      "mean_tracked_s": 0.5600000023841858,
+      "joint_rmse_deg": 25.658422470092773,
+      "xy_rmse_cm": 2.589404821395874,
+      "errors_are_pre_failure": true
+    },
+    "turn_right@0.40": {
+      "trials": 6,
+      "completed": 0,
+      "duration_s": 7.96,
+      "mean_tracked_s": 0.5199999809265137,
+      "joint_rmse_deg": 24.06624412536621,
+      "xy_rmse_cm": 5.733999252319336,
+      "errors_are_pre_failure": true
+    }
+  }
+}

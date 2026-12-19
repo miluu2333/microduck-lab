@@ -1,0 +1,53 @@
+{
+  "applied": false,
+  "rounds": 0,
+  "plan": {
+    "moves": [
+      {
+        "flagId": "d99d99bb94b8f515",
+        "net": "+7V4_RIGHT",
+        "componentType": "netflag",
+        "kind": "net_port_bi",
+        "hostX": 1040,
+        "hostY": 405,
+        "fromDir": "left",
+        "fromOffset": 55,
+        "toDir": "left",
+        "toOffset": 70,
+        "clearedWith": [
+          "1643044cfd498acc"
+        ],
+        "newBBox": {
+          "minX": 959.5,
+          "minY": 399.5,
+          "maxX": 970,
+          "maxY": 410.5
+        }
+      }
+    ],
+    "skips": [
+      {
+        "flagId": "1643044cfd498acc",
+        "net": "+7V4_RIGHT",
+        "componentType": "netflag",
+        "reason": "not-a-stub"
+      }
+    ],
+    "overlapsBefore": 1
+  },
+  "before": {
+    "floatingPins": 0,
+    "geomNetMismatches": 0,
+    "netMarkerMismatches": 0,
+    "multiNetWires": 0,
+    "wireCrossings": 0,
+    "wireOverPins": 0,
+    "zeroLengthWires": 0,
+    "danglingWires": 0,
+    "markerOverlaps": 0
+  },
+  "rolledBack": false,
+  "overlapsBefore": 1,
+  "overlapsAfter": 1,
+  "converged": false
+}

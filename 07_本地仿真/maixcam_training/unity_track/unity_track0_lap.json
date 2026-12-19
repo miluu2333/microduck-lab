@@ -1,0 +1,9 @@
+{
+  "checkpoints": 28,
+  "lap_length_m": 49.415546358738936,
+  "minimum_center_clearance_m": 0.16278820596099705,
+  "ramp_height_m": 0.15477513203335674,
+  "ramp_center_max_up_deg": 18.269196624902175,
+  "ramp_center_max_down_deg": 18.428545043849436,
+  "ramp_center_95_percent_slope_deg": 18.269196624902154
+}

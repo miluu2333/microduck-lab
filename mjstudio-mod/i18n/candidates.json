@@ -1,0 +1,3354 @@
+[
+ {
+  "text": "%s",
+  "count": 42,
+  "where": [
+   "\\app.cc:1465",
+   "\\app.cc:1649",
+   "\\app.cc:1764"
+  ]
+ },
+ {
+  "text": "##",
+  "count": 8,
+  "where": [
+   "\\ux\\imgui_widgets.h:326",
+   "\\ux\\imgui_widgets.h:367",
+   "\\ux\\imgui_widgets.h:385"
+  ]
+ },
+ {
+  "text": "Camera",
+  "count": 5,
+  "where": [
+   "\\app.cc:1936",
+   "\\app.cc:2004",
+   "\\ux\\gui.cc:1108"
+  ]
+ },
+ {
+  "text": "false",
+  "count": 5,
+  "where": [
+   "\\ux\\imgui_widgets.cc:154",
+   "\\ux\\imgui_widgets.cc:161",
+   "\\ux\\imgui_widgets.h:364"
+  ]
+ },
+ {
+  "text": "true",
+  "count": 5,
+  "where": [
+   "\\ux\\imgui_widgets.cc:154",
+   "\\ux\\imgui_widgets.cc:161",
+   "\\ux\\imgui_widgets.h:364"
+  ]
+ },
+ {
+  "text": "%.3f",
+  "count": 4,
+  "where": [
+   "\\ux\\gui.cc:1475",
+   "\\ux\\gui.cc:1621",
+   "\\ux\\gui.cc:2164"
+  ]
+ },
+ {
+  "text": "%0.2f",
+  "count": 4,
+  "where": [
+   "\\ux\\gui.cc:1670",
+   "\\ux\\gui.cc:1671",
+   "\\ux\\gui.cc:1672"
+  ]
+ },
+ {
+  "text": "%0.3f",
+  "count": 4,
+  "where": [
+   "\\ux\\gui.cc:1510",
+   "\\ux\\gui.cc:1619",
+   "\\ux\\gui.cc:1620"
+  ]
+ },
+ {
+  "text": "Help",
+  "count": 4,
+  "where": [
+   "\\app.cc:1368",
+   "\\app.cc:1920",
+   "\\app.cc:2341"
+  ]
+ },
+ {
+  "text": "Light",
+  "count": 4,
+  "where": [
+   "\\app.cc:2014",
+   "\\ux\\gui.cc:960",
+   "\\ux\\gui.cc:1721"
+  ]
+ },
+ {
+  "text": "Profiler",
+  "count": 4,
+  "where": [
+   "\\app.cc:1319",
+   "\\app.cc:1922",
+   "\\app.cc:2276"
+  ]
+ },
+ {
+  "text": "%d",
+  "count": 3,
+  "where": [
+   "\\ux\\gui.cc:1466",
+   "\\ux\\gui.cc:2177",
+   "\\ux\\imgui_widgets.h:397"
+  ]
+ },
+ {
+  "text": "Center of Mass",
+  "count": 3,
+  "where": [
+   "\\app.cc:1910",
+   "\\app.cc:2005",
+   "\\ux\\gui.cc:1743"
+  ]
+ },
+ {
+  "text": "Console",
+  "count": 3,
+  "where": [
+   "\\app.cc:1327",
+   "\\app.cc:2286",
+   "\\ux\\gui.cc:294"
+  ]
+ },
+ {
+  "text": "Constraint",
+  "count": 3,
+  "where": [
+   "\\app.cc:2006",
+   "\\ux\\gui.cc:1729",
+   "\\ux\\gui.cc:1754"
+  ]
+ },
+ {
+  "text": "Could not initialize COM.",
+  "count": 3,
+  "where": [
+   "\\ux\\file_dialog_win.cc:212",
+   "\\ux\\file_dialog_win.cc:222",
+   "\\ux\\file_dialog_win.cc:232"
+  ]
+ },
+ {
+  "text": "FileDialog",
+  "count": 3,
+  "where": [
+   "\\app.cc:2373",
+   "\\app.cc:2420",
+   "\\app.cc:2424"
+  ]
+ },
+ {
+  "text": "Inertia",
+  "count": 3,
+  "where": [
+   "\\app.cc:2011",
+   "\\ux\\gui.cc:1682",
+   "\\ux\\gui.cc:1738"
+  ]
+ },
+ {
+  "text": "Inspector",
+  "count": 3,
+  "where": [
+   "\\app.cc:1305",
+   "\\app.cc:2250",
+   "\\ux\\gui.cc:292"
+  ]
+ },
+ {
+  "text": "Joints",
+  "count": 3,
+  "where": [
+   "\\app.cc:1691",
+   "\\ux\\gui.cc:1825",
+   "\\ux\\gui_spec.cc:211"
+  ]
+ },
+ {
+  "text": "Options",
+  "count": 3,
+  "where": [
+   "\\app.cc:1293",
+   "\\app.cc:2247",
+   "\\ux\\gui.cc:289"
+  ]
+ },
+ {
+  "text": "Plugins",
+  "count": 3,
+  "where": [
+   "\\app.cc:1489",
+   "\\app.cc:1509",
+   "\\app.cc:2336"
+  ]
+ },
+ {
+  "text": "Simulation",
+  "count": 3,
+  "where": [
+   "\\app.cc:1928",
+   "\\app.cc:2183",
+   "\\ux\\gui.cc:740"
+  ]
+ },
+ {
+  "text": "Size",
+  "count": 3,
+  "where": [
+   "\\ux\\gui.cc:2145",
+   "\\ux\\object_launcher_plugin.cc:37",
+   "\\ux\\object_launcher_plugin.cc:39"
+  ]
+ },
+ {
+  "text": "Speed",
+  "count": 3,
+  "where": [
+   "\\ux\\gui.cc:821",
+   "\\ux\\object_launcher_plugin.cc:41",
+   "\\ux\\object_launcher_plugin.cc:43"
+  ]
+ },
+ {
+  "text": "Value",
+  "count": 3,
+  "where": [
+   "\\ux\\gui.cc:1446",
+   "\\ux\\gui.cc:1511",
+   "\\ux\\gui.cc:1516"
+  ]
+ },
+ {
+  "text": "##%s",
+  "count": 2,
+  "where": [
+   "\\ux\\gui.cc:1808",
+   "\\ux\\gui.cc:1853"
+  ]
+ },
+ {
+  "text": "##PipCamera",
+  "count": 2,
+  "where": [
+   "\\ux\\picture_gui.cc:47",
+   "\\ux\\picture_gui.cc:120"
+  ]
+ },
+ {
+  "text": "##value",
+  "count": 2,
+  "where": [
+   "\\ux\\gui.cc:1475",
+   "\\ux\\imgui_widgets.h:639"
+  ]
+ },
+ {
+  "text": "%f",
+  "count": 2,
+  "where": [
+   "\\ux\\imgui_widgets.h:405",
+   "\\ux\\imgui_widgets.h:413"
+  ]
+ },
+ {
+  "text": "(%d)",
+  "count": 2,
+  "where": [
+   "\\app.cc:1766",
+   "\\app.cc:1889"
+  ]
+ },
+ {
+  "text": "Actuator",
+  "count": 2,
+  "where": [
+   "\\app.cc:2001",
+   "\\ux\\gui.cc:1740"
+  ]
+ },
+ {
+  "text": "Auto Connect",
+  "count": 2,
+  "where": [
+   "\\app.cc:2002",
+   "\\ux\\gui.cc:1747"
+  ]
+ },
+ {
+  "text": "Body Tree",
+  "count": 2,
+  "where": [
+   "\\app.cc:2003",
+   "\\ux\\gui_spec.cc:228"
+  ]
+ },
+ {
+  "text": "BodyAddChild",
+  "count": 2,
+  "where": [
+   "\\ux\\gui_spec.cc:95",
+   "\\ux\\gui_spec.cc:98"
+  ]
+ },
+ {
+  "text": "Clear",
+  "count": 2,
+  "where": [
+   "\\ux\\console.cc:253",
+   "\\ux\\object_launcher_plugin.cc:63"
+  ]
+ },
+ {
+  "text": "Contact Force",
+  "count": 2,
+  "where": [
+   "\\app.cc:2007",
+   "\\ux\\gui.cc:1749"
+  ]
+ },
+ {
+  "text": "Contact Point",
+  "count": 2,
+  "where": [
+   "\\app.cc:2008",
+   "\\ux\\gui.cc:1748"
+  ]
+ },
+ {
+  "text": "Could not create dialog.",
+  "count": 2,
+  "where": [
+   "\\ux\\file_dialog_win.cc:141",
+   "\\ux\\file_dialog_win.cc:147"
+  ]
+ },
+ {
+  "text": "Desired Speed (Measured Speed)",
+  "count": 2,
+  "where": [
+   "\\ux\\gui.cc:435",
+   "\\ux\\gui.cc:825"
+  ]
+ },
+ {
+  "text": "Dockspace",
+  "count": 2,
+  "where": [
+   "\\ux\\gui.cc:288",
+   "\\ux\\gui.cc:321"
+  ]
+ },
+ {
+  "text": "Editor (\\xEF\\x83\\x83)",
+  "count": 2,
+  "where": [
+   "\\app.cc:1312",
+   "\\app.cc:2253"
+  ]
+ },
+ {
+  "text": "Explorer",
+  "count": 2,
+  "where": [
+   "\\app.cc:1300",
+   "\\ux\\gui.cc:290"
+  ]
+ },
+ {
+  "text": "F1",
+  "count": 2,
+  "where": [
+   "\\app.cc:1960",
+   "\\app.cc:2342"
+  ]
+ },
+ {
+  "text": "F11",
+  "count": 2,
+  "where": [
+   "\\app.cc:1963",
+   "\\app.cc:2268"
+  ]
+ },
+ {
+  "text": "F2",
+  "count": 2,
+  "where": [
+   "\\app.cc:1961",
+   "\\app.cc:2273"
+  ]
+ },
+ {
+  "text": "F3",
+  "count": 2,
+  "where": [
+   "\\app.cc:1962",
+   "\\app.cc:2276"
+  ]
+ },
+ {
+  "text": "Filament",
+  "count": 2,
+  "where": [
+   "\\app.cc:1490",
+   "\\app.cc:1498"
+  ]
+ },
+ {
+  "text": "File",
+  "count": 2,
+  "where": [
+   "\\app.cc:2147",
+   "\\ux\\console.cc:273"
+  ]
+ },
+ {
+  "text": "Flags",
+  "count": 2,
+  "where": [
+   "\\app.cc:1999",
+   "\\ux\\gui.cc:1599"
+  ]
+ },
+ {
+  "text": "Force",
+  "count": 2,
+  "where": [
+   "\\ux\\gui.cc:1699",
+   "\\ux\\gui.cc:1737"
+  ]
+ },
+ {
+  "text": "Geoms",
+  "count": 2,
+  "where": [
+   "\\ux\\gui.cc:1823",
+   "\\ux\\gui_spec.cc:212"
+  ]
+ },
+ {
+  "text": "Haze",
+  "count": 2,
+  "where": [
+   "\\ux\\gui.cc:1706",
+   "\\ux\\gui.cc:1736"
+  ]
+ },
+ {
+  "text": "Index",
+  "count": 2,
+  "where": [
+   "\\ux\\gui.cc:1444",
+   "\\ux\\gui.cc:1502"
+  ]
+ },
+ {
+  "text": "Info",
+  "count": 2,
+  "where": [
+   "\\app.cc:1921",
+   "\\app.cc:2273"
+  ]
+ },
+ {
+  "text": "Joint",
+  "count": 2,
+  "where": [
+   "\\app.cc:2013",
+   "\\ux\\gui.cc:1739"
+  ]
+ },
+ {
+  "text": "Life",
+  "count": 2,
+  "where": [
+   "\\ux\\object_launcher_plugin.cc:49",
+   "\\ux\\object_launcher_plugin.cc:51"
+  ]
+ },
+ {
+  "text": "Mass",
+  "count": 2,
+  "where": [
+   "\\ux\\object_launcher_plugin.cc:45",
+   "\\ux\\object_launcher_plugin.cc:47"
+  ]
+ },
+ {
+  "text": "Physics",
+  "count": 2,
+  "where": [
+   "\\app.cc:1570",
+   "\\ux\\gui.cc:1405"
+  ]
+ },
+ {
+  "text": "Picture-in-Picture",
+  "count": 2,
+  "where": [
+   "\\app.cc:1337",
+   "\\app.cc:2291"
+  ]
+ },
+ {
+  "text": "Range Finder",
+  "count": 2,
+  "where": [
+   "\\app.cc:2018",
+   "\\ux\\gui.cc:1753"
+  ]
+ },
+ {
+  "text": "Reload",
+  "count": 2,
+  "where": [
+   "\\app.cc:2089",
+   "\\app.cc:2195"
+  ]
+ },
+ {
+  "text": "Reset",
+  "count": 2,
+  "where": [
+   "\\app.cc:2097",
+   "\\app.cc:2192"
+  ]
+ },
+ {
+  "text": "Root",
+  "count": 2,
+  "where": [
+   "\\ux\\gui.cc:224",
+   "\\ux\\gui.cc:261"
+  ]
+ },
+ {
+  "text": "Sites",
+  "count": 2,
+  "where": [
+   "\\ux\\gui.cc:1824",
+   "\\ux\\gui_spec.cc:210"
+  ]
+ },
+ {
+  "text": "Solver",
+  "count": 2,
+  "where": [
+   "\\ux\\gui.cc:1546",
+   "\\ux\\gui.cc:2147"
+  ]
+ },
+ {
+  "text": "SpecAddElement",
+  "count": 2,
+  "where": [
+   "\\app.cc:1835",
+   "\\app.cc:1837"
+  ]
+ },
+ {
+  "text": "State",
+  "count": 2,
+  "where": [
+   "\\app.cc:1722",
+   "\\ux\\gui.cc:1439"
+  ]
+ },
+ {
+  "text": "StatusBar",
+  "count": 2,
+  "where": [
+   "\\app.cc:1286",
+   "\\ux\\gui.cc:351"
+  ]
+ },
+ {
+  "text": "Style Editor",
+  "count": 2,
+  "where": [
+   "\\app.cc:1480",
+   "\\app.cc:2346"
+  ]
+ },
+ {
+  "text": "Tab",
+  "count": 2,
+  "where": [
+   "\\app.cc:1964",
+   "\\app.cc:2247"
+  ]
+ },
+ {
+  "text": "Toggle Fullscreen",
+  "count": 2,
+  "where": [
+   "\\app.cc:1908",
+   "\\app.cc:1923"
+  ]
+ },
+ {
+  "text": "ToolBar",
+  "count": 2,
+  "where": [
+   "\\app.cc:1275",
+   "\\ux\\gui.cc:339"
+  ]
+ },
+ {
+  "text": "Visualization",
+  "count": 2,
+  "where": [
+   "\\app.cc:1671",
+   "\\app.cc:1951"
+  ]
+ },
+ {
+  "text": "[%zu values]",
+  "count": 2,
+  "where": [
+   "\\ux\\imgui_widgets.cc:307",
+   "\\ux\\imgui_widgets.cc:317"
+  ]
+ },
+ {
+  "text": "[empty]",
+  "count": 2,
+  "where": [
+   "\\ux\\imgui_widgets.cc:305",
+   "\\ux\\imgui_widgets.cc:315"
+  ]
+ },
+ {
+  "text": "\\xE2\\x80\\x94",
+  "count": 2,
+  "where": [
+   "\\app.cc:2207",
+   "\\ux\\gui.cc:877"
+  ]
+ },
+ {
+  "text": "labels",
+  "count": 2,
+  "where": [
+   "\\ux\\imgui_widgets.cc:547",
+   "\\ux\\imgui_widgets.cc:548"
+  ]
+ },
+ {
+  "text": " %s  Camera",
+  "count": 1,
+  "where": [
+   "\\app.cc:1582"
+  ]
+ },
+ {
+  "text": " + ",
+  "count": 1,
+  "where": [
+   "\\app.cc:1834"
+  ]
+ },
+ {
+  "text": " Keyframe",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:744"
+  ]
+ },
+ {
+  "text": "##ActuatorGroupsTable",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1626"
+  ]
+ },
+ {
+  "text": "##Camera",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1087"
+  ]
+ },
+ {
+  "text": "##CommonSignatures",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1403"
+  ]
+ },
+ {
+  "text": "##ConsoleContext",
+  "count": 1,
+  "where": [
+   "\\ux\\console.cc:252"
+  ]
+ },
+ {
+  "text": "##ConsoleTable",
+  "count": 1,
+  "where": [
+   "\\ux\\console.cc:233"
+  ]
+ },
+ {
+  "text": "##Filename",
+  "count": 1,
+  "where": [
+   "\\ux\\file_dialog.cc:37"
+  ]
+ },
+ {
+  "text": "##Frame",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1018"
+  ]
+ },
+ {
+  "text": "##Gizmo",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1152"
+  ]
+ },
+ {
+  "text": "##Key",
+  "count": 1,
+  "where": [
+   "\\app.cc:2206"
+  ]
+ },
+ {
+  "text": "##Label",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:995"
+  ]
+ },
+ {
+  "text": "##ModelElementsTable",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1772"
+  ]
+ },
+ {
+  "text": "##Overlay",
+  "count": 1,
+  "where": [
+   "\\app.cc:1462"
+  ]
+ },
+ {
+  "text": "##PhysicsFlagsTable",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1600"
+  ]
+ },
+ {
+  "text": "##PipMode",
+  "count": 1,
+  "where": [
+   "\\ux\\picture_gui.cc:59"
+  ]
+ },
+ {
+  "text": "##PropertiesTable",
+  "count": 1,
+  "where": [
+   "\\ux\\imgui_widgets.cc:124"
+  ]
+ },
+ {
+  "text": "##RenderFlagsTable",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1784"
+  ]
+ },
+ {
+  "text": "##Scrubber",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:604"
+  ]
+ },
+ {
+  "text": "##SpecEditorHeader",
+  "count": 1,
+  "where": [
+   "\\app.cc:1806"
+  ]
+ },
+ {
+  "text": "##Speed",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:424"
+  ]
+ },
+ {
+  "text": "##StateSignature",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1389"
+  ]
+ },
+ {
+  "text": "##StatusBarTable",
+  "count": 1,
+  "where": [
+   "\\app.cc:2123"
+  ]
+ },
+ {
+  "text": "##ToolBarTable",
+  "count": 1,
+  "where": [
+   "\\app.cc:2062"
+  ]
+ },
+ {
+  "text": "##ViewGizmo",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1145"
+  ]
+ },
+ {
+  "text": "##empty",
+  "count": 1,
+  "where": [
+   "\\ux\\imgui_widgets.cc:401"
+  ]
+ },
+ {
+  "text": "$spec$",
+  "count": 1,
+  "where": [
+   "\\ux\\gui_spec.cc:243"
+  ]
+ },
+ {
+  "text": "%-10s: %5.0f###%s",
+  "count": 1,
+  "where": [
+   "\\sim\\sim_profiler.cc:157"
+  ]
+ },
+ {
+  "text": "%-9.3f",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:2162"
+  ]
+ },
+ {
+  "text": "%-9s (%4.0f)###%s",
+  "count": 1,
+  "where": [
+   "\\sim\\sim_profiler.cc:150"
+  ]
+ },
+ {
+  "text": "%.0f\\xC2\\xB5s",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:495"
+  ]
+ },
+ {
+  "text": "%.0fms",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:505"
+  ]
+ },
+ {
+  "text": "%.0fs",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:514"
+  ]
+ },
+ {
+  "text": "%.1f %.1f",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:2173"
+  ]
+ },
+ {
+  "text": "%.1f (%d it)",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:2165"
+  ]
+ },
+ {
+  "text": "%.1f%% of %s",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:2168"
+  ]
+ },
+ {
+  "text": "%.1f%%%%",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:817"
+  ]
+ },
+ {
+  "text": "%.1f%%%% (%.1f%%%%)",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:815"
+  ]
+ },
+ {
+  "text": "%.1f\\xC2\\xB5s",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:497"
+  ]
+ },
+ {
+  "text": "%.1fms",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:507"
+  ]
+ },
+ {
+  "text": "%.1fs",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:516"
+  ]
+ },
+ {
+  "text": "%.2f ms",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:2167"
+  ]
+ },
+ {
+  "text": "%.2f\\xC2\\xB5s",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:499"
+  ]
+ },
+ {
+  "text": "%.2fms",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:509"
+  ]
+ },
+ {
+  "text": "%.2fs",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:518"
+  ]
+ },
+ {
+  "text": "%.3g",
+  "count": 1,
+  "where": [
+   "\\ux\\imgui_widgets.cc:370"
+  ]
+ },
+ {
+  "text": "%0.1f",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:2166"
+  ]
+ },
+ {
+  "text": "%08X",
+  "count": 1,
+  "where": [
+   "\\app.cc:1186"
+  ]
+ },
+ {
+  "text": "%d (%d con)",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:2163"
+  ]
+ },
+ {
+  "text": "%d worker threads",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:927"
+  ]
+ },
+ {
+  "text": "%g%%",
+  "count": 1,
+  "where": [
+   "\\app.cc:1435"
+  ]
+ },
+ {
+  "text": "%g%% (%-4.1f%%)",
+  "count": 1,
+  "where": [
+   "\\app.cc:1433"
+  ]
+ },
+ {
+  "text": "%lld",
+  "count": 1,
+  "where": [
+   "\\ux\\imgui_widgets.h:421"
+  ]
+ },
+ {
+  "text": "%s  Align",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:757"
+  ]
+ },
+ {
+  "text": "%s  Camera",
+  "count": 1,
+  "where": [
+   "\\app.cc:1591"
+  ]
+ },
+ {
+  "text": "%s  Copy Camera",
+  "count": 1,
+  "where": [
+   "\\app.cc:1644"
+  ]
+ },
+ {
+  "text": "%s  Frame",
+  "count": 1,
+  "where": [
+   "\\app.cc:1629"
+  ]
+ },
+ {
+  "text": "%s  Label",
+  "count": 1,
+  "where": [
+   "\\app.cc:1614"
+  ]
+ },
+ {
+  "text": "%s  Pause",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:780"
+  ]
+ },
+ {
+  "text": "%s  Reload",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:755"
+  ]
+ },
+ {
+  "text": "%s  Reset",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:753"
+  ]
+ },
+ {
+  "text": "%s  Run",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:782"
+  ]
+ },
+ {
+  "text": "%s %d",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1813"
+  ]
+ },
+ {
+  "text": "%s %s",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:413"
+  ]
+ },
+ {
+  "text": "%s %s (%-4.1f%%)",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:410"
+  ]
+ },
+ {
+  "text": "%s %s (-99.9%%)",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:420"
+  ]
+ },
+ {
+  "text": "%s Copy keyframe",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:899"
+  ]
+ },
+ {
+  "text": "%s Save keyframe",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:897"
+  ]
+ },
+ {
+  "text": "%s Step Back",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:837"
+  ]
+ },
+ {
+  "text": "%s Step Fwd",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:839"
+  ]
+ },
+ {
+  "text": "%s+-",
+  "count": 1,
+  "where": [
+   "\\app.cc:1967"
+  ]
+ },
+ {
+  "text": "%s+=",
+  "count": 1,
+  "where": [
+   "\\app.cc:1966"
+  ]
+ },
+ {
+  "text": "%s+A",
+  "count": 1,
+  "where": [
+   "\\app.cc:1980"
+  ]
+ },
+ {
+  "text": "%s+C",
+  "count": 1,
+  "where": [
+   "\\app.cc:1975"
+  ]
+ },
+ {
+  "text": "%s+L-Drag",
+  "count": 1,
+  "where": [
+   "\\app.cc:1989"
+  ]
+ },
+ {
+  "text": "%s+R-Dblclick",
+  "count": 1,
+  "where": [
+   "\\app.cc:1985"
+  ]
+ },
+ {
+  "text": "%s+R-Drag",
+  "count": 1,
+  "where": [
+   "\\app.cc:1990"
+  ]
+ },
+ {
+  "text": "%s/%d",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1929"
+  ]
+ },
+ {
+  "text": "%s/%s",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1927"
+  ]
+ },
+ {
+  "text": "%s[%d]",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1469"
+  ]
+ },
+ {
+  "text": "(%s)",
+  "count": 1,
+  "where": [
+   "\\ux\\imgui_widgets.cc:140"
+  ]
+ },
+ {
+  "text": "(char not implemented, please report bug)",
+  "count": 1,
+  "where": [
+   "\\ux\\imgui_widgets.cc:148"
+  ]
+ },
+ {
+  "text": "0-5",
+  "count": 1,
+  "where": [
+   "\\app.cc:1994"
+  ]
+ },
+ {
+  "text": "88.8 \\xC2\\xB5s",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:563"
+  ]
+ },
+ {
+  "text": "88.8 ms",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:563"
+  ]
+ },
+ {
+  "text": "Act Group %d",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1630"
+  ]
+ },
+ {
+  "text": "Act. Negative",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1741"
+  ]
+ },
+ {
+  "text": "Act. Positive",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1742"
+  ]
+ },
+ {
+  "text": "Activation",
+  "count": 1,
+  "where": [
+   "\\app.cc:2000"
+  ]
+ },
+ {
+  "text": "Active",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1660"
+  ]
+ },
+ {
+  "text": "Actuator Groups",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1625"
+  ]
+ },
+ {
+  "text": "Actuator length",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1725"
+  ]
+ },
+ {
+  "text": "Actuator width",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1726"
+  ]
+ },
+ {
+  "text": "Actuators",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1827"
+  ]
+ },
+ {
+  "text": "Algorithmic Parameters",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1548"
+  ]
+ },
+ {
+  "text": "Align",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1674"
+  ]
+ },
+ {
+  "text": "Align Camera",
+  "count": 1,
+  "where": [
+   "\\app.cc:1940"
+  ]
+ },
+ {
+  "text": "All (meansize)",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1714"
+  ]
+ },
+ {
+  "text": "Alpha",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1701"
+  ]
+ },
+ {
+  "text": "Ambient",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1661"
+  ]
+ },
+ {
+  "text": "Assets",
+  "count": 1,
+  "where": [
+   "\\ux\\gui_spec.cc:263"
+  ]
+ },
+ {
+  "text": "Azimuth",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1672"
+  ]
+ },
+ {
+  "text": "BV Active",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1759"
+  ]
+ },
+ {
+  "text": "BVH active",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1684"
+  ]
+ },
+ {
+  "text": "Backspace",
+  "count": 1,
+  "where": [
+   "\\app.cc:2192"
+  ]
+ },
+ {
+  "text": "Bksp",
+  "count": 1,
+  "where": [
+   "\\app.cc:1970"
+  ]
+ },
+ {
+  "text": "Bounding Vol.",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1758"
+  ]
+ },
+ {
+  "text": "CCD Iter",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1557"
+  ]
+ },
+ {
+  "text": "CCD Tol",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1558"
+  ]
+ },
+ {
+  "text": "CPU",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:2146"
+  ]
+ },
+ {
+  "text": "Cameras",
+  "count": 1,
+  "where": [
+   "\\ux\\gui_spec.cc:214"
+  ]
+ },
+ {
+  "text": "Cancel",
+  "count": 1,
+  "where": [
+   "\\ux\\file_dialog.cc:45"
+  ]
+ },
+ {
+  "text": "Center",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1671"
+  ]
+ },
+ {
+  "text": "Center Camera",
+  "count": 1,
+  "where": [
+   "\\app.cc:1944"
+  ]
+ },
+ {
+  "text": "Classic",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:972"
+  ]
+ },
+ {
+  "text": "Clear All",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1905"
+  ]
+ },
+ {
+  "text": "Cmd",
+  "count": 1,
+  "where": [
+   "\\app.cc:1904"
+  ]
+ },
+ {
+  "text": "Colors",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1734"
+  ]
+ },
+ {
+  "text": "Com",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1719"
+  ]
+ },
+ {
+  "text": "Compile and Reload",
+  "count": 1,
+  "where": [
+   "\\app.cc:1828"
+  ]
+ },
+ {
+  "text": "Compiler Error:",
+  "count": 1,
+  "where": [
+   "\\app.cc:1394"
+  ]
+ },
+ {
+  "text": "Cone",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1540"
+  ]
+ },
+ {
+  "text": "Connect",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1718"
+  ]
+ },
+ {
+  "text": "Contact Friction",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1750"
+  ]
+ },
+ {
+  "text": "Contact Gap",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1752"
+  ]
+ },
+ {
+  "text": "Contact Override",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1617"
+  ]
+ },
+ {
+  "text": "Contact Split",
+  "count": 1,
+  "where": [
+   "\\app.cc:2009"
+  ]
+ },
+ {
+  "text": "Contact Torque",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1751"
+  ]
+ },
+ {
+  "text": "Contact height",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1717"
+  ]
+ },
+ {
+  "text": "Contact width",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1716"
+  ]
+ },
+ {
+  "text": "Controls",
+  "count": 1,
+  "where": [
+   "\\app.cc:1698"
+  ]
+ },
+ {
+  "text": "ControlsGui",
+  "count": 1,
+  "where": [
+   "\\app.cc:1697"
+  ]
+ },
+ {
+  "text": "Convex Hull",
+  "count": 1,
+  "where": [
+   "\\app.cc:2010"
+  ]
+ },
+ {
+  "text": "Copy",
+  "count": 1,
+  "where": [
+   "\\app.cc:2227"
+  ]
+ },
+ {
+  "text": "Copy All",
+  "count": 1,
+  "where": [
+   "\\ux\\console.cc:256"
+  ]
+ },
+ {
+  "text": "Copy Camera",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1072"
+  ]
+ },
+ {
+  "text": "Copy Keyframe",
+  "count": 1,
+  "where": [
+   "\\app.cc:1935"
+  ]
+ },
+ {
+  "text": "Copy active state to clipboard as MJCF XML",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:916"
+  ]
+ },
+ {
+  "text": "Copy the current camera pose as an MJCF XML string",
+  "count": 1,
+  "where": [
+   "\\app.cc:1649"
+  ]
+ },
+ {
+  "text": "Could not get file path for selected.",
+  "count": 1,
+  "where": [
+   "\\ux\\file_dialog_win.cc:157"
+  ]
+ },
+ {
+  "text": "Could not set path.",
+  "count": 1,
+  "where": [
+   "\\ux\\file_dialog_win.cc:144"
+  ]
+ },
+ {
+  "text": "Crank Broken",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1756"
+  ]
+ },
+ {
+  "text": "Ctrl",
+  "count": 1,
+  "where": [
+   "\\app.cc:1904"
+  ]
+ },
+ {
+  "text": "Ctrl+D",
+  "count": 1,
+  "where": [
+   "\\app.cc:2166"
+  ]
+ },
+ {
+  "text": "Ctrl+L",
+  "count": 1,
+  "where": [
+   "\\app.cc:2195"
+  ]
+ },
+ {
+  "text": "Ctrl+M",
+  "count": 1,
+  "where": [
+   "\\app.cc:2163"
+  ]
+ },
+ {
+  "text": "Ctrl+O",
+  "count": 1,
+  "where": [
+   "\\app.cc:2149"
+  ]
+ },
+ {
+  "text": "Ctrl+P",
+  "count": 1,
+  "where": [
+   "\\app.cc:2159"
+  ]
+ },
+ {
+  "text": "Ctrl+Q",
+  "count": 1,
+  "where": [
+   "\\app.cc:2176"
+  ]
+ },
+ {
+  "text": "Ctrl+R-Dblclick",
+  "count": 1,
+  "where": [
+   "\\app.cc:1909"
+  ]
+ },
+ {
+  "text": "Ctrl+S",
+  "count": 1,
+  "where": [
+   "\\app.cc:2153"
+  ]
+ },
+ {
+  "text": "Ctrl+Shift+S",
+  "count": 1,
+  "where": [
+   "\\app.cc:2156"
+  ]
+ },
+ {
+  "text": "Ctrl+U",
+  "count": 1,
+  "where": [
+   "\\app.cc:2171"
+  ]
+ },
+ {
+  "text": "Current simulation step",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:675"
+  ]
+ },
+ {
+  "text": "Current simulation time",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:670"
+  ]
+ },
+ {
+  "text": "Cycle Frames",
+  "count": 1,
+  "where": [
+   "\\app.cc:1952"
+  ]
+ },
+ {
+  "text": "Cycle Labels",
+  "count": 1,
+  "where": [
+   "\\app.cc:1953"
+  ]
+ },
+ {
+  "text": "Dark",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:966"
+  ]
+ },
+ {
+  "text": "Dblclick",
+  "count": 1,
+  "where": [
+   "\\app.cc:1987"
+  ]
+ },
+ {
+  "text": "Density",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1593"
+  ]
+ },
+ {
+  "text": "Desired Speed",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:437"
+  ]
+ },
+ {
+  "text": "Diffuse",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1662"
+  ]
+ },
+ {
+  "text": "Editor",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:291"
+  ]
+ },
+ {
+  "text": "Elements",
+  "count": 1,
+  "where": [
+   "\\ux\\gui_spec.cc:246"
+  ]
+ },
+ {
+  "text": "Elevation",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1673"
+  ]
+ },
+ {
+  "text": "Energy",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:2152"
+  ]
+ },
+ {
+  "text": "Esc",
+  "count": 1,
+  "where": [
+   "\\app.cc:1977"
+  ]
+ },
+ {
+  "text": "Extent",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1680"
+  ]
+ },
+ {
+  "text": "F6",
+  "count": 1,
+  "where": [
+   "\\app.cc:1992"
+  ]
+ },
+ {
+  "text": "F7",
+  "count": 1,
+  "where": [
+   "\\app.cc:1993"
+  ]
+ },
+ {
+  "text": "FOV",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1670"
+  ]
+ },
+ {
+  "text": "FPS",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:2148"
+  ]
+ },
+ {
+  "text": "Field",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1501"
+  ]
+ },
+ {
+  "text": "Filament OpenGL",
+  "count": 1,
+  "where": [
+   "\\app.cc:2301"
+  ]
+ },
+ {
+  "text": "Filament OpenGL Headless",
+  "count": 1,
+  "where": [
+   "\\app.cc:2305"
+  ]
+ },
+ {
+  "text": "Filament OpenGL Software",
+  "count": 1,
+  "where": [
+   "\\app.cc:2309"
+  ]
+ },
+ {
+  "text": "Filament Vulkan",
+  "count": 1,
+  "where": [
+   "\\app.cc:2313"
+  ]
+ },
+ {
+  "text": "Filament Vulkan Software",
+  "count": 1,
+  "where": [
+   "\\app.cc:2317"
+  ]
+ },
+ {
+  "text": "File dialog box show failed.",
+  "count": 1,
+  "where": [
+   "\\ux\\file_dialog_win.cc:182"
+  ]
+ },
+ {
+  "text": "Filename",
+  "count": 1,
+  "where": [
+   "\\ux\\file_dialog.cc:34"
+  ]
+ },
+ {
+  "text": "Flex layer",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1656"
+  ]
+ },
+ {
+  "text": "Flexes",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1828"
+  ]
+ },
+ {
+  "text": "Fog",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1735"
+  ]
+ },
+ {
+  "text": "Fog end",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1703"
+  ]
+ },
+ {
+  "text": "Fog start",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1702"
+  ]
+ },
+ {
+  "text": "Font Bigger",
+  "count": 1,
+  "where": [
+   "\\app.cc:1926"
+  ]
+ },
+ {
+  "text": "Font Smaller",
+  "count": 1,
+  "where": [
+   "\\app.cc:1927"
+  ]
+ },
+ {
+  "text": "Force width",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1715"
+  ]
+ },
+ {
+  "text": "Frame",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1027"
+  ]
+ },
+ {
+  "text": "Frame length",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1727"
+  ]
+ },
+ {
+  "text": "Frame width",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1728"
+  ]
+ },
+ {
+  "text": "Frames",
+  "count": 1,
+  "where": [
+   "\\ux\\gui_spec.cc:209"
+  ]
+ },
+ {
+  "text": "Free Camera",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1666"
+  ]
+ },
+ {
+  "text": "Friction",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1621"
+  ]
+ },
+ {
+  "text": "Frustum",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1757"
+  ]
+ },
+ {
+  "text": "Full Physics",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1409"
+  ]
+ },
+ {
+  "text": "Full Screen",
+  "count": 1,
+  "where": [
+   "\\app.cc:2268"
+  ]
+ },
+ {
+  "text": "FwdInv",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:2155"
+  ]
+ },
+ {
+  "text": "GPU",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:2149"
+  ]
+ },
+ {
+  "text": "Geom Group",
+  "count": 1,
+  "where": [
+   "\\app.cc:1954"
+  ]
+ },
+ {
+  "text": "GetDisplayName for IShellItem failed.",
+  "count": 1,
+  "where": [
+   "\\ux\\file_dialog_win.cc:164"
+  ]
+ },
+ {
+  "text": "GetOptions for IFileDialog failed.",
+  "count": 1,
+  "where": [
+   "\\ux\\file_dialog_win.cc:238"
+  ]
+ },
+ {
+  "text": "Global",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1679"
+  ]
+ },
+ {
+  "text": "Graphics Mode (Experimental)",
+  "count": 1,
+  "where": [
+   "\\app.cc:2299"
+  ]
+ },
+ {
+  "text": "Gravity",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1590"
+  ]
+ },
+ {
+  "text": "GroupsGui",
+  "count": 1,
+  "where": [
+   "\\app.cc:1663"
+  ]
+ },
+ {
+  "text": "Headlight",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1658"
+  ]
+ },
+ {
+  "text": "ImGui Demo",
+  "count": 1,
+  "where": [
+   "\\app.cc:2350"
+  ]
+ },
+ {
+  "text": "ImPlot Demo",
+  "count": 1,
+  "where": [
+   "\\app.cc:2353"
+  ]
+ },
+ {
+  "text": "Imp Ratio",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1595"
+  ]
+ },
+ {
+  "text": "Integration",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1417"
+  ]
+ },
+ {
+  "text": "Integrator",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1537"
+  ]
+ },
+ {
+  "text": "Island",
+  "count": 1,
+  "where": [
+   "\\app.cc:2012"
+  ]
+ },
+ {
+  "text": "Islands",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:2158"
+  ]
+ },
+ {
+  "text": "Iterations",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1550"
+  ]
+ },
+ {
+  "text": "Jacobian",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1543"
+  ]
+ },
+ {
+  "text": "Joint length",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1723"
+  ]
+ },
+ {
+  "text": "Joint width",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1724"
+  ]
+ },
+ {
+  "text": "JointsGui",
+  "count": 1,
+  "where": [
+   "\\app.cc:1690"
+  ]
+ },
+ {
+  "text": "Keyframe",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:876"
+  ]
+ },
+ {
+  "text": "Keyframes",
+  "count": 1,
+  "where": [
+   "\\app.cc:2200"
+  ]
+ },
+ {
+  "text": "L-Drag",
+  "count": 1,
+  "where": [
+   "\\app.cc:1981"
+  ]
+ },
+ {
+  "text": "LS Iter",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1552"
+  ]
+ },
+ {
+  "text": "LS Tol",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1553"
+  ]
+ },
+ {
+  "text": "Label",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1004"
+  ]
+ },
+ {
+  "text": "Latest recorded step",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:685"
+  ]
+ },
+ {
+  "text": "Latest recorded time",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:681"
+  ]
+ },
+ {
+  "text": "Launch (Enter)",
+  "count": 1,
+  "where": [
+   "\\ux\\object_launcher_plugin.cc:59"
+  ]
+ },
+ {
+  "text": "Left",
+  "count": 1,
+  "where": [
+   "\\app.cc:1971"
+  ]
+ },
+ {
+  "text": "Lights",
+  "count": 1,
+  "where": [
+   "\\ux\\gui_spec.cc:213"
+  ]
+ },
+ {
+  "text": "Load next frame from history / Single step",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:859"
+  ]
+ },
+ {
+  "text": "Load previous frame from history",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:849"
+  ]
+ },
+ {
+  "text": "Log",
+  "count": 1,
+  "where": [
+   "\\ux\\console.cc:302"
+  ]
+ },
+ {
+  "text": "Logging",
+  "count": 1,
+  "where": [
+   "\\ux\\console.cc:265"
+  ]
+ },
+ {
+  "text": "Magnetic",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1592"
+  ]
+ },
+ {
+  "text": "Mapping",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1695"
+  ]
+ },
+ {
+  "text": "Margin",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1618"
+  ]
+ },
+ {
+  "text": "Memory",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:2150"
+  ]
+ },
+ {
+  "text": "Mesh Tree",
+  "count": 1,
+  "where": [
+   "\\app.cc:2015"
+  ]
+ },
+ {
+  "text": "Model Elements",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1771"
+  ]
+ },
+ {
+  "text": "Move Object",
+  "count": 1,
+  "where": [
+   "\\app.cc:1950"
+  ]
+ },
+ {
+  "text": "Name",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1445"
+  ]
+ },
+ {
+  "text": "Next Camera",
+  "count": 1,
+  "where": [
+   "\\app.cc:1939"
+  ]
+ },
+ {
+  "text": "No mjData loaded.",
+  "count": 1,
+  "where": [
+   "\\app.cc:1680"
+  ]
+ },
+ {
+  "text": "No mjSpec loaded.",
+  "count": 1,
+  "where": [
+   "\\app.cc:1731"
+  ]
+ },
+ {
+  "text": "No model loaded",
+  "count": 1,
+  "where": [
+   "\\app.cc:2129"
+  ]
+ },
+ {
+  "text": "No state components are selected.",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1432"
+  ]
+ },
+ {
+  "text": "Noise rate",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1838"
+  ]
+ },
+ {
+  "text": "Noise scale",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1837"
+  ]
+ },
+ {
+  "text": "Noslip Iter",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1554"
+  ]
+ },
+ {
+  "text": "Noslip Tol",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1555"
+  ]
+ },
+ {
+  "text": "Number of worker threads in threadpool",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:931"
+  ]
+ },
+ {
+  "text": "OK",
+  "count": 1,
+  "where": [
+   "\\ux\\file_dialog.cc:40"
+  ]
+ },
+ {
+  "text": "Offsamples",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1689"
+  ]
+ },
+ {
+  "text": "Open Model File",
+  "count": 1,
+  "where": [
+   "\\app.cc:2149"
+  ]
+ },
+ {
+  "text": "Orbit Camera",
+  "count": 1,
+  "where": [
+   "\\app.cc:1941"
+  ]
+ },
+ {
+  "text": "Orthographic",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1667"
+  ]
+ },
+ {
+  "text": "Pan Camera",
+  "count": 1,
+  "where": [
+   "\\app.cc:1942"
+  ]
+ },
+ {
+  "text": "Pause",
+  "count": 1,
+  "where": [
+   "\\app.cc:2184"
+  ]
+ },
+ {
+  "text": "Paused",
+  "count": 1,
+  "where": [
+   "\\app.cc:2131"
+  ]
+ },
+ {
+  "text": "Percent of real-time",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:827"
+  ]
+ },
+ {
+  "text": "Perturb Force",
+  "count": 1,
+  "where": [
+   "\\app.cc:2016"
+  ]
+ },
+ {
+  "text": "Perturb Object",
+  "count": 1,
+  "where": [
+   "\\app.cc:2017"
+  ]
+ },
+ {
+  "text": "PgUp",
+  "count": 1,
+  "where": [
+   "\\app.cc:1988"
+  ]
+ },
+ {
+  "text": "Physical Parameters",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1566"
+  ]
+ },
+ {
+  "text": "PhysicsGui",
+  "count": 1,
+  "where": [
+   "\\app.cc:1569"
+  ]
+ },
+ {
+  "text": "Prev Camera",
+  "count": 1,
+  "where": [
+   "\\app.cc:1938"
+  ]
+ },
+ {
+  "text": "Print Data",
+  "count": 1,
+  "where": [
+   "\\app.cc:2166"
+  ]
+ },
+ {
+  "text": "Print Model",
+  "count": 1,
+  "where": [
+   "\\app.cc:2163"
+  ]
+ },
+ {
+  "text": "Properties",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:293"
+  ]
+ },
+ {
+  "text": "Quads",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1692"
+  ]
+ },
+ {
+  "text": "Quality",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1687"
+  ]
+ },
+ {
+  "text": "Quit",
+  "count": 1,
+  "where": [
+   "\\app.cc:2176"
+  ]
+ },
+ {
+  "text": "R-Dblclick",
+  "count": 1,
+  "where": [
+   "\\app.cc:1984"
+  ]
+ },
+ {
+  "text": "Render Flags",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1783"
+  ]
+ },
+ {
+  "text": "Rendering",
+  "count": 1,
+  "where": [
+   "\\app.cc:1577"
+  ]
+ },
+ {
+  "text": "RenderingGui",
+  "count": 1,
+  "where": [
+   "\\app.cc:1576"
+  ]
+ },
+ {
+  "text": "RenderingSection",
+  "count": 1,
+  "where": [
+   "\\app.cc:1578"
+  ]
+ },
+ {
+  "text": "Reset Config",
+  "count": 1,
+  "where": [
+   "\\app.cc:2241"
+  ]
+ },
+ {
+  "text": "Reset Sim",
+  "count": 1,
+  "where": [
+   "\\app.cc:1930"
+  ]
+ },
+ {
+  "text": "Right",
+  "count": 1,
+  "where": [
+   "\\app.cc:1972"
+  ]
+ },
+ {
+  "text": "Rot stiffness",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1698"
+  ]
+ },
+ {
+  "text": "Rotate Object",
+  "count": 1,
+  "where": [
+   "\\app.cc:1949"
+  ]
+ },
+ {
+  "text": "Running",
+  "count": 1,
+  "where": [
+   "\\app.cc:2133"
+  ]
+ },
+ {
+  "text": "SDF Init",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1562"
+  ]
+ },
+ {
+  "text": "SDF Iter",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1561"
+  ]
+ },
+ {
+  "text": "Save",
+  "count": 1,
+  "where": [
+   "\\app.cc:2223"
+  ]
+ },
+ {
+  "text": "Save Config",
+  "count": 1,
+  "where": [
+   "\\app.cc:2238"
+  ]
+ },
+ {
+  "text": "Save MJB",
+  "count": 1,
+  "where": [
+   "\\app.cc:2156"
+  ]
+ },
+ {
+  "text": "Save Screenshot",
+  "count": 1,
+  "where": [
+   "\\app.cc:2159"
+  ]
+ },
+ {
+  "text": "Save XML",
+  "count": 1,
+  "where": [
+   "\\app.cc:2153"
+  ]
+ },
+ {
+  "text": "Save active state to selected keyframe",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:909"
+  ]
+ },
+ {
+  "text": "Scale",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1712"
+  ]
+ },
+ {
+  "text": "Scale Inertia",
+  "count": 1,
+  "where": [
+   "\\app.cc:2019"
+  ]
+ },
+ {
+  "text": "Scroll",
+  "count": 1,
+  "where": [
+   "\\app.cc:1983"
+  ]
+ },
+ {
+  "text": "Select",
+  "count": 1,
+  "where": [
+   "\\app.cc:1947"
+  ]
+ },
+ {
+  "text": "Select Parent",
+  "count": 1,
+  "where": [
+   "\\app.cc:1948"
+  ]
+ },
+ {
+  "text": "Select Point",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1746"
+  ]
+ },
+ {
+  "text": "Select point",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1722"
+  ]
+ },
+ {
+  "text": "Selection",
+  "count": 1,
+  "where": [
+   "\\app.cc:1946"
+  ]
+ },
+ {
+  "text": "Sensor",
+  "count": 1,
+  "where": [
+   "\\app.cc:1708"
+  ]
+ },
+ {
+  "text": "SensorGui",
+  "count": 1,
+  "where": [
+   "\\app.cc:1707"
+  ]
+ },
+ {
+  "text": "SetOptions for IFileDialog failed.",
+  "count": 1,
+  "where": [
+   "\\ux\\file_dialog_win.cc:241"
+  ]
+ },
+ {
+  "text": "Sh+0-5",
+  "count": 1,
+  "where": [
+   "\\app.cc:1995"
+  ]
+ },
+ {
+  "text": "Sh+Tab",
+  "count": 1,
+  "where": [
+   "\\app.cc:1965"
+  ]
+ },
+ {
+  "text": "Shadow clip",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1707"
+  ]
+ },
+ {
+  "text": "Shadow scale",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1708"
+  ]
+ },
+ {
+  "text": "Shadow size",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1688"
+  ]
+ },
+ {
+  "text": "Shape",
+  "count": 1,
+  "where": [
+   "\\ux\\object_launcher_plugin.cc:56"
+  ]
+ },
+ {
+  "text": "Shift+Tab",
+  "count": 1,
+  "where": [
+   "\\app.cc:2250"
+  ]
+ },
+ {
+  "text": "SimSection",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:741"
+  ]
+ },
+ {
+  "text": "SimulationGui",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:739"
+  ]
+ },
+ {
+  "text": "Site Group",
+  "count": 1,
+  "where": [
+   "\\app.cc:1955"
+  ]
+ },
+ {
+  "text": "Skin",
+  "count": 1,
+  "where": [
+   "\\app.cc:2020"
+  ]
+ },
+ {
+  "text": "Skins",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1829"
+  ]
+ },
+ {
+  "text": "Sleep Tol",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1559"
+  ]
+ },
+ {
+  "text": "Slices",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1690"
+  ]
+ },
+ {
+  "text": "Slider Crank",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1755"
+  ]
+ },
+ {
+  "text": "Slider-crank",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1730"
+  ]
+ },
+ {
+  "text": "Sol Imp",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1619"
+  ]
+ },
+ {
+  "text": "Sol Ref",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1620"
+  ]
+ },
+ {
+  "text": "Space",
+  "count": 1,
+  "where": [
+   "\\app.cc:2184"
+  ]
+ },
+ {
+  "text": "Spc",
+  "count": 1,
+  "where": [
+   "\\app.cc:1969"
+  ]
+ },
+ {
+  "text": "SpecEditor",
+  "count": 1,
+  "where": [
+   "\\app.cc:1805"
+  ]
+ },
+ {
+  "text": "SpecEditorProperties",
+  "count": 1,
+  "where": [
+   "\\app.cc:1886"
+  ]
+ },
+ {
+  "text": "SpecEditorTree",
+  "count": 1,
+  "where": [
+   "\\app.cc:1881"
+  ]
+ },
+ {
+  "text": "SpecExplorerProperties",
+  "count": 1,
+  "where": [
+   "\\app.cc:1763"
+  ]
+ },
+ {
+  "text": "SpecExplorerTree",
+  "count": 1,
+  "where": [
+   "\\app.cc:1746"
+  ]
+ },
+ {
+  "text": "Specular",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1663"
+  ]
+ },
+ {
+  "text": "Speed Down",
+  "count": 1,
+  "where": [
+   "\\app.cc:1934"
+  ]
+ },
+ {
+  "text": "Speed Up",
+  "count": 1,
+  "where": [
+   "\\app.cc:1933"
+  ]
+ },
+ {
+  "text": "Stacks",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1691"
+  ]
+ },
+ {
+  "text": "StateGui",
+  "count": 1,
+  "where": [
+   "\\app.cc:1721"
+  ]
+ },
+ {
+  "text": "Static Body",
+  "count": 1,
+  "where": [
+   "\\app.cc:2021"
+  ]
+ },
+ {
+  "text": "Status Bar",
+  "count": 1,
+  "where": [
+   "\\app.cc:2265"
+  ]
+ },
+ {
+  "text": "Step Back",
+  "count": 1,
+  "where": [
+   "\\app.cc:1931"
+  ]
+ },
+ {
+  "text": "Step Forward",
+  "count": 1,
+  "where": [
+   "\\app.cc:1932"
+  ]
+ },
+ {
+  "text": "Stiffness",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1697"
+  ]
+ },
+ {
+  "text": "Tendon",
+  "count": 1,
+  "where": [
+   "\\app.cc:2022"
+  ]
+ },
+ {
+  "text": "Tendons",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1826"
+  ]
+ },
+ {
+  "text": "Terminal",
+  "count": 1,
+  "where": [
+   "\\ux\\console.cc:269"
+  ]
+ },
+ {
+  "text": "Texture",
+  "count": 1,
+  "where": [
+   "\\app.cc:2023"
+  ]
+ },
+ {
+  "text": "Theme",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:959"
+  ]
+ },
+ {
+  "text": "Threads",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:927"
+  ]
+ },
+ {
+  "text": "Time",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:2144"
+  ]
+ },
+ {
+  "text": "Timestep",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1549"
+  ]
+ },
+ {
+  "text": "Toggle Left UI",
+  "count": 1,
+  "where": [
+   "\\app.cc:1924"
+  ]
+ },
+ {
+  "text": "Toggle Pause",
+  "count": 1,
+  "where": [
+   "\\app.cc:1929"
+  ]
+ },
+ {
+  "text": "Toggle Right UI",
+  "count": 1,
+  "where": [
+   "\\app.cc:1925"
+  ]
+ },
+ {
+  "text": "Toggle theme",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:952"
+  ]
+ },
+ {
+  "text": "Tolerance",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1551"
+  ]
+ },
+ {
+  "text": "Toolbar",
+  "count": 1,
+  "where": [
+   "\\app.cc:2259"
+  ]
+ },
+ {
+  "text": "Topics",
+  "count": 1,
+  "where": [
+   "\\ux\\console.cc:277"
+  ]
+ },
+ {
+  "text": "Torque",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1700"
+  ]
+ },
+ {
+  "text": "Track Camera",
+  "count": 1,
+  "where": [
+   "\\app.cc:1945"
+  ]
+ },
+ {
+  "text": "Transparent",
+  "count": 1,
+  "where": [
+   "\\app.cc:2024"
+  ]
+ },
+ {
+  "text": "Tree depth",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1655"
+  ]
+ },
+ {
+  "text": "Tumble Camera",
+  "count": 1,
+  "where": [
+   "\\app.cc:1937"
+  ]
+ },
+ {
+  "text": "Unload",
+  "count": 1,
+  "where": [
+   "\\app.cc:2171"
+  ]
+ },
+ {
+  "text": "User",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1413"
+  ]
+ },
+ {
+  "text": "View",
+  "count": 1,
+  "where": [
+   "\\app.cc:2237"
+  ]
+ },
+ {
+  "text": "View Gizmo",
+  "count": 1,
+  "where": [
+   "\\app.cc:2262"
+  ]
+ },
+ {
+  "text": "View from %s%s",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1281"
+  ]
+ },
+ {
+  "text": "Viscosity",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1594"
+  ]
+ },
+ {
+  "text": "Viscous posing mode",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1573"
+  ]
+ },
+ {
+  "text": "Visibility Groups",
+  "count": 1,
+  "where": [
+   "\\app.cc:1664"
+  ]
+ },
+ {
+  "text": "VisualizationGui",
+  "count": 1,
+  "where": [
+   "\\app.cc:1670"
+  ]
+ },
+ {
+  "text": "Warning:",
+  "count": 1,
+  "where": [
+   "\\app.cc:1390"
+  ]
+ },
+ {
+  "text": "Watch",
+  "count": 1,
+  "where": [
+   "\\app.cc:1715"
+  ]
+ },
+ {
+  "text": "WatchGui",
+  "count": 1,
+  "where": [
+   "\\app.cc:1714"
+  ]
+ },
+ {
+  "text": "Wind",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1591"
+  ]
+ },
+ {
+  "text": "Windows & UI",
+  "count": 1,
+  "where": [
+   "\\app.cc:1919"
+  ]
+ },
+ {
+  "text": "Wireframe",
+  "count": 1,
+  "where": [
+   "\\app.cc:2025"
+  ]
+ },
+ {
+  "text": "Z far",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1705"
+  ]
+ },
+ {
+  "text": "Z near",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1704"
+  ]
+ },
+ {
+  "text": "Zoom Camera",
+  "count": 1,
+  "where": [
+   "\\app.cc:1943"
+  ]
+ },
+ {
+  "text": "[Sh+]R-Drag",
+  "count": 1,
+  "where": [
+   "\\app.cc:1982"
+  ]
+ },
+ {
+  "text": "[ptr]",
+  "count": 1,
+  "where": [
+   "\\ux\\imgui_widgets.cc:140"
+  ]
+ },
+ {
+  "text": "\\\\",
+  "count": 1,
+  "where": [
+   "\\app.cc:2045"
+  ]
+ },
+ {
+  "text": "control %d",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1934"
+  ]
+ },
+ {
+  "text": "gui plugin",
+  "count": 1,
+  "where": [
+   "\\ux\\plugin.cc:68"
+  ]
+ },
+ {
+  "text": "joint %d",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:1883"
+  ]
+ },
+ {
+  "text": "nan",
+  "count": 1,
+  "where": [
+   "\\ux\\imgui_widgets.cc:191"
+  ]
+ },
+ {
+  "text": "null",
+  "count": 1,
+  "where": [
+   "\\ux\\imgui_widgets.cc:140"
+  ]
+ },
+ {
+  "text": "theme",
+  "count": 1,
+  "where": [
+   "\\ux\\gui.cc:174"
+  ]
+ }
+]

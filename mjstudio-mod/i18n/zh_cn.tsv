@@ -1,0 +1,343 @@
+Help	帮助
+Profiler	性能分析
+Console	控制台
+Inspector	检查器
+Options	选项
+Plugins	插件
+Simulation	仿真
+Explorer	浏览器
+FileDialog	文件对话框
+Style Editor	样式编辑器
+ToolBar	工具栏
+StatusBar	状态栏
+Picture-in-Picture	画中画
+Info	信息
+Physics	物理
+Visualization	可视化
+State	状态
+Controls	控制
+Rendering	渲染
+Sensor	传感器
+Watch	监视
+Assets	资源
+Elements	元素
+Mapping	映射
+Quality	质量
+Scale	缩放
+Global	全局
+Headlight	头灯
+Free Camera	自由相机
+Visibility Groups	可见性分组
+Model Elements	模型元素
+Render Flags	渲染标志
+Actuator Groups	驱动器分组
+Algorithmic Parameters	算法参数
+Physical Parameters	物理参数
+Contact Override	接触覆盖
+Joints	关节
+Colors	颜色
+Topics	主题
+Windows & UI	窗口与界面
+Selection	选择
+Log	日志
+Name	名称
+Value	数值
+Index	索引
+Body Tree	机体树
+Mesh Tree	网格树
+Camera	相机
+Sites	站点
+Geoms	几何体
+Tendons	肌腱
+Skins	皮肤
+Flexes	柔体
+Lights	灯光
+Keyframes	关键帧
+Actuators	驱动器
+Sensors	传感器
+Cameras	相机列表
+Groups	分组
+Group	分组
+Default	默认
+Model	模型
+Data	数据
+World	世界
+Contact	接触
+Body	机体
+Geom	几何体
+Site	站点
+Tendon	肌腱
+Skin	皮肤
+Flex	柔体
+Joint	关节
+Actuator	驱动器
+Sensor	传感器
+Light	灯光
+Texture	纹理
+Material	材质
+Mesh	网格
+Height	高度
+Radius	半径
+Mass	质量
+Inertia	惯性
+Density	密度
+Viscosity	粘度
+Friction	摩擦
+Stiffness	刚度
+Margin	边距
+Timestep	时间步长
+Integrator	积分器
+Solver	求解器
+Iterations	迭代次数
+Tolerance	容差
+Gravity	重力
+Wind	风
+Energy	能量
+Time	时间
+Speed	速度
+Size	尺寸
+Field	字段
+Filename	文件名
+Type	类型
+Flag	标志
+Flags	标志
+Active	启用
+Alpha	透明度
+Ambient	环境光
+Diffuse	漫反射
+Specular	高光
+Transparent	透明
+Wireframe	线框
+Orthographic	正交投影
+Center of Mass	质心
+Bounding Vol.	包围体
+Convex Hull	凸包
+Cone	圆锥
+Island	孤岛
+Islands	孤岛数
+Jacobian	雅可比
+Integration	积分
+FwdInv	前向-逆向
+Memory	内存
+CPU	CPU
+GPU	GPU
+FPS	帧率
+Threads	线程数
+Frames	帧
+Frame	帧
+Contact Force	接触力
+Contact Point	接触点
+Contact Torque	接触力矩
+Contact Friction	接触摩擦
+Contact Gap	接触间隙
+Contact Split	接触分裂
+Contact height	接触高度
+Contact width	接触宽度
+Force	力
+Torque	力矩
+BV Active	包围体激活
+Bounding Vol.	包围体
+Frustum	视锥
+Haze	雾霾
+Fog	雾
+Fog start	雾起点
+Fog end	雾终点
+Shadow clip	阴影裁剪
+Shadow scale	阴影缩放
+Shadow size	阴影大小
+Headlight	头灯
+Perturb Force	扰动外力
+Perturb Object	扰动对象
+Move Object	移动对象
+Rotate Object	旋转对象
+Select	选择
+Select Parent	选择父级
+Select Point	选择点
+Select point	选择点
+Scale Inertia	缩放惯性
+Auto Connect	自动连接
+Act Group %d	驱动器分组 %d
+Act. Positive	驱动器正向
+Act. Negative	驱动器反向
+Activation	激活
+Actuator length	驱动器长度
+Actuator width	驱动器宽度
+Joint length	关节长度
+Joint width	关节宽度
+Geom Group	几何分组
+Site Group	站点分组
+Range Finder	测距仪
+Bounding Vol.	包围体
+Rot stiffness	旋转刚度
+Force width	力宽度
+Noise rate	噪声频率
+Noise scale	噪声幅度
+Tree depth	树深度
+Flex layer	柔体层
+SDF Init	SDF 初始
+SDF Iter	SDF 迭代
+CCD Iter	CCD 迭代
+CCD Tol	CCD 容差
+LS Iter	LS 迭代
+LS Tol	LS 容差
+Noslip Iter	无滑移迭代
+Noslip Tol	无滑移容差
+Sleep Tol	休眠容差
+Sol Imp	求解器阻抗
+Sol Ref	求解器参考
+Imp Ratio	阻抗比
+Imp Ratio	阻抗比
+Ellipsoid	椭球
+Elliptic	椭圆
+Algorithmic Parameters	算法参数
+Full Physics	完整物理
+Compile and Reload	编译并重载
+Clear All	全部清除
+Clear	清除
+Cancel	取消
+OK	确定
+Save	保存
+Save Config	保存配置
+Save MJB	保存 MJB
+Save Screenshot	保存截图
+Save XML	保存 XML
+Reload	重新加载
+Reset	重置
+Reset Config	重置配置
+Reset Sim	重置仿真
+Unload	卸载
+Quit	退出
+Pause	暂停
+Paused	已暂停
+Running	运行中
+Print Data	打印数据
+Print Model	打印模型
+Open Model File	打开模型文件
+Copy	复制
+Copy All	全部复制
+Copy Camera	复制相机
+Copy Keyframe	复制关键帧
+ImGui Demo	ImGui 演示
+ImPlot Demo	ImPlot 演示
+View Gizmo	视角指示器
+Toolbar	工具栏
+Status Bar	状态栏
+Full Screen	全屏
+Toggle Fullscreen	切换全屏
+Toggle Left UI	显示/隐藏左侧面板
+Toggle Right UI	显示/隐藏右侧面板
+Toggle Pause	暂停/继续
+Toggle theme	切换主题
+Font Bigger	放大字体
+Font Smaller	缩小字体
+Cycle Frames	切换帧显示
+Cycle Labels	切换标签显示
+Speed Up	加速
+Speed Down	减速
+Step Back	后退一步
+Step Forward	前进一步
+Launch (Enter)	启动（回车）
+Align	对齐
+Align Camera	对齐相机
+Center Camera	居中相机
+Prev Camera	上一相机
+Next Camera	下一相机
+Orbit Camera	环绕相机
+Pan Camera	平移相机
+Zoom Camera	缩放相机
+Tumble Camera	旋转视角
+Track Camera	跟踪相机
+Copy Camera	复制相机
+Desired Speed	目标速度
+Desired Speed (Measured Speed)	目标速度（实测速度）
+Current simulation step	当前仿真步
+Current simulation time	当前仿真时间
+Latest recorded step	最近记录步
+Latest recorded time	最近记录时间
+Load next frame from history / Single step	从历史加载下一帧 / 单步
+Load previous frame from history	从历史加载上一帧
+Percent of real-time	实时比例
+Copy active state to clipboard as MJCF XML	复制当前状态为 MJCF XML 到剪贴板
+Copy the current camera pose as an MJCF XML string	复制当前相机位姿为 MJCF XML 字符串
+Save active state to selected keyframe	保存当前状态到选中关键帧
+%d worker threads	%d 个工作线程
+Number of worker threads in threadpool	线程池工作线程数
+No model loaded	未加载模型
+No mjData loaded.	未加载 mjData。
+No mjSpec loaded.	未加载 mjSpec。
+No state components are selected.	未选择状态分量。
+[empty]	[空]
+[%zu values]	[%zu 个值]
+Dark	暗色
+Classic	经典
+Light Theme	浅色
+Filament OpenGL	Filament OpenGL
+Filament OpenGL Headless	Filament OpenGL 无窗口
+Filament OpenGL Software	Filament OpenGL 软件渲染
+Filament Vulkan	Filament Vulkan
+Filament Vulkan Software	Filament Vulkan 软件渲染
+Graphics Mode (Experimental)	图形模式（实验性）
+Open Model File	打开模型文件
+Windows & UI	窗口与界面
+Selection	选择
+View from %s%s	视角来自 %s%s
+%s  Camera	%s  相机
+%s  Copy Camera	%s  复制相机
+%s  Frame	%s  帧
+%s  Label	%s  标签
+%s  Pause	%s  暂停
+%s  Reload	%s  重新加载
+%s  Reset	%s  重置
+%s  Run	%s  运行
+%s  Align	%s  对齐
+%s Step Back	%s 后退
+%s Step Fwd	%s 前进
+%s Copy keyframe	%s 复制关键帧
+%s Save keyframe	%s 保存关键帧
+%.1f%% of %s	%.1f%% 于 %s
+%.1f (%d it)	%.1f（%d 次）
+%d (%d con)	%d（%d 接触）
+%.2f ms	%.2f 毫秒
+Left	左
+Right	右
+Pause	暂停
+Editor (\xEF\x83\x83)	编辑器 (\xEF\x83\x83)
+Options	选项
+Profile	性能
+Stat	统计
+Stats	统计
+Theme	主题
+Light	浅色
+Error	错误
+Warning:	警告：
+Compiler Error:	编译器错误：
+Could not initialize COM.	无法初始化 COM。
+Could not create dialog.	无法创建对话框。
+File dialog box show failed.	文件对话框显示失败。
+Could not get file path for selected.	无法获取所选项的文件路径。
+Could not set path.	无法设置路径。
+GetDisplayName for IShellItem failed.	获取 IShellItem 显示名称失败。
+GetOptions for IFileDialog failed.	获取 IFileDialog 选项失败。
+SetOptions for IFileDialog failed.	设置 IFileDialog 选项失败。
+Spec	规格
+Sim	仿真
+Stat	统计
+Stats	统计
+Frame Rate	帧率
+Camera Name	相机名称
+Reset Camera	重置相机
+Copy to clipboard	复制到剪贴板
+Reload file	重新加载文件
+Expand	展开
+Collapse	折叠
+Add	添加
+Remove	移除
+Delete	删除
+Apply	应用
+Close	关闭
+Open	打开
+Browse	浏览
+Select File	选择文件
+Untitled	未命名
+Spec Editor	规格编辑器
+Body Add Child	添加子机体

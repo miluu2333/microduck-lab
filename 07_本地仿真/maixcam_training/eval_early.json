@@ -1,0 +1,119 @@
+{
+  "../../06_MaixCAM/device/microduck_app/velstand.onnx": [
+    {
+      "scenario": "stand",
+      "trials": 12,
+      "passed": 12,
+      "finished_without_fall": 12,
+      "yaw_deg": -8.538365364074707e-06,
+      "drift_cm": 0.0463959164917469,
+      "stand_height_mm": 115.78095245361328,
+      "squat_drop_mm": -0.0035427510738372803,
+      "final_height_error_mm": 0.04591792821884155,
+      "dual_support_fraction": 1.0,
+      "down_passed": null,
+      "rise_passed": null
+    },
+    {
+      "scenario": "left",
+      "trials": 12,
+      "passed": 8,
+      "finished_without_fall": 12,
+      "yaw_deg": 99.58773803710938,
+      "drift_cm": 10.683796882629395,
+      "stand_height_mm": 115.67070770263672,
+      "squat_drop_mm": -2.927079677581787,
+      "final_height_error_mm": 0.15659630298614502,
+      "dual_support_fraction": 0.05,
+      "down_passed": null,
+      "rise_passed": null
+    },
+    {
+      "scenario": "right",
+      "trials": 12,
+      "passed": 1,
+      "finished_without_fall": 12,
+      "yaw_deg": -3.1596522331237793,
+      "drift_cm": 0.06184333935379982,
+      "stand_height_mm": 115.88101959228516,
+      "squat_drop_mm": 0.2808719873428345,
+      "final_height_error_mm": 0.25160983204841614,
+      "dual_support_fraction": 1.0,
+      "down_passed": null,
+      "rise_passed": null
+    },
+    {
+      "scenario": "squat_then_rise",
+      "trials": 12,
+      "passed": 0,
+      "finished_without_fall": 12,
+      "yaw_deg": 1.3388962745666504,
+      "drift_cm": 0.17809438705444336,
+      "stand_height_mm": 115.63465881347656,
+      "squat_drop_mm": 0.34496933221817017,
+      "final_height_error_mm": 0.3250241279602051,
+      "dual_support_fraction": 1.0,
+      "down_passed": 0,
+      "rise_passed": 0
+    }
+  ],
+  "logs/rsl_rl/microduck_maixcam_posture/2026-12-06_01-11-02_posture/model_75.pt": [
+    {
+      "scenario": "stand",
+      "trials": 12,
+      "passed": 12,
+      "finished_without_fall": 12,
+      "yaw_deg": 0.40635183453559875,
+      "drift_cm": 0.11798366904258728,
+      "stand_height_mm": 115.34678649902344,
+      "squat_drop_mm": 0.09895116090774536,
+      "final_height_error_mm": 0.17089024186134338,
+      "dual_support_fraction": 1.0,
+      "down_passed": null,
+      "rise_passed": null
+    },
+    {
+      "scenario": "left",
+      "trials": 12,
+      "passed": 0,
+      "finished_without_fall": 12,
+      "yaw_deg": 5.241102695465088,
+      "drift_cm": 0.23265671730041504,
+      "stand_height_mm": 115.14482116699219,
+      "squat_drop_mm": 0.26983022689819336,
+      "final_height_error_mm": 0.35114213824272156,
+      "dual_support_fraction": 1.0,
+      "down_passed": null,
+      "rise_passed": null
+    },
+    {
+      "scenario": "right",
+      "trials": 12,
+      "passed": 0,
+      "finished_without_fall": 12,
+      "yaw_deg": -4.8222737312316895,
+      "drift_cm": 0.2791725695133209,
+      "stand_height_mm": 115.52540588378906,
+      "squat_drop_mm": 0.06426498293876648,
+      "final_height_error_mm": 0.22031739354133606,
+      "dual_support_fraction": 1.0,
+      "down_passed": null,
+      "rise_passed": null
+    },
+    {
+      "scenario": "squat_then_rise",
+      "trials": 12,
+      "passed": 0,
+      "finished_without_fall": 12,
+      "yaw_deg": 0.745800256729126,
+      "drift_cm": 0.35219448804855347,
+      "stand_height_mm": 115.03113555908203,
+      "squat_drop_mm": 0.8195899724960327,
+      "final_height_error_mm": 0.8205212354660034,
+      "dual_support_fraction": 1.0,
+      "down_passed": 0,
+      "rise_passed": 0
+    }
+  ],
+  "onnx_export_max_abs_error": 2.384185791015625e-07
+}

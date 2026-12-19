@@ -1,0 +1,23 @@
+test_align_vs_approach (test_pc_brain.Tests.test_align_vs_approach) ... ok
+test_callbacks_without_io (test_pc_brain.Tests.test_callbacks_without_io) ... ok
+test_color_selection (test_pc_brain.Tests.test_color_selection) ... ok
+test_expiry_after_inference (test_pc_brain.Tests.test_expiry_after_inference) ... ok
+test_frame_sequence (test_pc_brain.Tests.test_frame_sequence) ... ok
+test_local_vla_finishes_for_pilot (test_pc_brain.Tests.test_local_vla_finishes_for_pilot) ... ok
+test_malformed_inputs (test_pc_brain.Tests.test_malformed_inputs) ... ok
+test_obstacle_and_stop (test_pc_brain.Tests.test_obstacle_and_stop) ... ok
+test_old_timestamp_unknown_epoch_and_session (test_pc_brain.Tests.test_old_timestamp_unknown_epoch_and_session) ... ok
+test_parse_only_complete (test_pc_brain.Tests.test_parse_only_complete) ... ok
+test_reject_invalid_actions (test_pc_brain.Tests.test_reject_invalid_actions) ... ok
+test_rua_search_timeout_and_latch (test_pc_brain.Tests.test_rua_search_timeout_and_latch) ... ok
+test_semantic_cache_never_replays_stale_movement (test_pc_brain.Tests.test_semantic_cache_never_replays_stale_movement) ... ok
+test_signed_turns (test_pc_brain.Tests.test_signed_turns) ... ok
+test_simulator_restart_resets_sequence (test_pc_brain.Tests.test_simulator_restart_resets_sequence) ... ok
+test_status (test_pc_brain.Tests.test_status) ... ok
+test_stop_cancels_pending (test_pc_brain.Tests.test_stop_cancels_pending) ... ok
+test_three_way_in_memory (test_pc_brain.Tests.test_three_way_in_memory) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.422s
+
+OK

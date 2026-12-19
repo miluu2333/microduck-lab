@@ -1,0 +1,550 @@
+{
+  "id": "req_1867",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-05T13:42:42.8190624Z",
+  "ok": true,
+  "result": {
+    "check": null,
+    "componentCount": 23,
+    "components": [
+      {
+        "componentType": "sheet",
+        "designator": "",
+        "footprint": {
+          "uuid": ""
+        },
+        "name": "",
+        "pins": [],
+        "primitiveId": "e1",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "componentType": "part",
+        "designator": "J6",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CONN-TH_XT30UPB-M",
+          "uuid": "7214fff720dcce2f"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "-",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "+",
+            "net": "+6V_SERVO",
+            "number": "2"
+          }
+        ],
+        "primitiveId": "29d81c913b99c45e",
+        "supplierId": "C428721",
+        "uniqueId": "gge1019",
+        "x": 300,
+        "y": 600
+      },
+      {
+        "componentType": "part",
+        "designator": "J7",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CONN-TH_2P-P2.50_WAFER-XH254WZ-2A",
+          "uuid": "334e1d5e0af7a5aa"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "1",
+            "net": "+5V_SYS",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "GND",
+            "number": "2"
+          }
+        ],
+        "primitiveId": "42f6175b4bdd1ab5",
+        "supplierId": "C7432691",
+        "uniqueId": "gge1020",
+        "x": 300,
+        "y": 440
+      },
+      {
+        "componentType": "part",
+        "designator": "J8",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CONN-TH_2P-P2.50_WAFER-XH254WZ-2A",
+          "uuid": "334e1d5e0af7a5aa"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "1",
+            "net": "+5V_SYS",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "GND",
+            "number": "2"
+          }
+        ],
+        "primitiveId": "8ec1c0c13b324137",
+        "supplierId": "C7432691",
+        "uniqueId": "gge1021",
+        "x": 610,
+        "y": 600
+      },
+      {
+        "componentType": "part",
+        "designator": "J9",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CONN-TH_2P-P2.50_WAFER-XH254WZ-2A",
+          "uuid": "334e1d5e0af7a5aa"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "1",
+            "net": "+5V_SYS",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "GND",
+            "number": "2"
+          }
+        ],
+        "primitiveId": "1c19fb6792284118",
+        "supplierId": "C7432691",
+        "uniqueId": "gge1022",
+        "x": 610,
+        "y": 440
+      },
+      {
+        "componentType": "part",
+        "designator": "U2",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR",
+          "uuid": "77fd3ce5741c231a"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "VSS",
+            "net": "GND",
+            "number": "1"
+          },
+          {
+            "name": "VOUT",
+            "net": "+3V3_LOGIC",
+            "number": "2"
+          },
+          {
+            "name": "VIN",
+            "net": "+5V_SYS",
+            "number": "3"
+          }
+        ],
+        "primitiveId": "952891f493feaeb8",
+        "supplierId": "C2897477",
+        "uniqueId": "gge1023",
+        "x": 880,
+        "y": 565
+      },
+      {
+        "componentType": "part",
+        "designator": "C3",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "b3d347cd20cad759"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": "+5V_SYS",
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": "GND",
+            "number": "1"
+          }
+        ],
+        "primitiveId": "78f5e8aa04b62561",
+        "supplierId": "C15849",
+        "uniqueId": "gge1024",
+        "x": 785,
+        "y": 420
+      },
+      {
+        "componentType": "part",
+        "designator": "C4",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "b3d347cd20cad759"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": "+3V3_LOGIC",
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": "GND",
+            "number": "1"
+          }
+        ],
+        "primitiveId": "8f966cdc1ef6598a",
+        "supplierId": "C15849",
+        "uniqueId": "gge1025",
+        "x": 1010,
+        "y": 420
+      },
+      {
+        "componentType": "netflag",
+        "designator": "",
+        "footprint": "",
+        "name": "GND",
+        "pins": [
+          {
+            "name": "Pin1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "4970f48a43559060",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 260,
+        "y": 605
+      },
+      {
+        "componentType": "netflag",
+        "designator": "",
+        "footprint": "",
+        "name": "+6V_SERVO",
+        "pins": [
+          {
+            "name": "Pin1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "f4e621bd21286510",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 185,
+        "y": 595
+      },
+      {
+        "componentType": "netflag",
+        "designator": "",
+        "footprint": "",
+        "name": "+5V_SYS",
+        "pins": [
+          {
+            "name": "Pin1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "f120a47822436705",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 245,
+        "y": 445
+      },
+      {
+        "componentType": "netflag",
+        "designator": "",
+        "footprint": "",
+        "name": "GND",
+        "pins": [
+          {
+            "name": "Pin1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "d2b4e733099fc4b1",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 205,
+        "y": 435
+      },
+      {
+        "componentType": "netflag",
+        "designator": "",
+        "footprint": "",
+        "name": "+5V_SYS",
+        "pins": [
+          {
+            "name": "Pin1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "c4234a94755a6458",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 555,
+        "y": 605
+      },
+      {
+        "componentType": "netflag",
+        "designator": "",
+        "footprint": "",
+        "name": "GND",
+        "pins": [
+          {
+            "name": "Pin1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "c0ec7887dfe39dcc",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 515,
+        "y": 595
+      },
+      {
+        "componentType": "netflag",
+        "designator": "",
+        "footprint": "",
+        "name": "+5V_SYS",
+        "pins": [
+          {
+            "name": "Pin1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "c0714a8688842a69",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 555,
+        "y": 445
+      },
+      {
+        "componentType": "netflag",
+        "designator": "",
+        "footprint": "",
+        "name": "GND",
+        "pins": [
+          {
+            "name": "Pin1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "fcf4b302770af0e5",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 515,
+        "y": 435
+      },
+      {
+        "componentType": "netflag",
+        "designator": "",
+        "footprint": "",
+        "name": "GND",
+        "pins": [
+          {
+            "name": "Pin1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "70b49aa6a2a41e99",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 820,
+        "y": 570
+      },
+      {
+        "componentType": "netflag",
+        "designator": "",
+        "footprint": "",
+        "name": "+3V3_LOGIC",
+        "pins": [
+          {
+            "name": "Pin1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "554fc1013a2caf7f",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 740,
+        "y": 560
+      },
+      {
+        "componentType": "netflag",
+        "designator": "",
+        "footprint": "",
+        "name": "+5V_SYS",
+        "pins": [
+          {
+            "name": "Pin1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "565931c9c577207c",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 955,
+        "y": 565
+      },
+      {
+        "componentType": "netflag",
+        "designator": "",
+        "footprint": "",
+        "name": "GND",
+        "pins": [
+          {
+            "name": "Pin1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "4a76bedd2879bf55",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 745,
+        "y": 420
+      },
+      {
+        "componentType": "netflag",
+        "designator": "",
+        "footprint": "",
+        "name": "+5V_SYS",
+        "pins": [
+          {
+            "name": "Pin1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "3eae1cb017c0bb63",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 840,
+        "y": 420
+      },
+      {
+        "componentType": "netflag",
+        "designator": "",
+        "footprint": "",
+        "name": "GND",
+        "pins": [
+          {
+            "name": "Pin1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "ba3b587c4b245731",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 970,
+        "y": 420
+      },
+      {
+        "componentType": "netflag",
+        "designator": "",
+        "footprint": "",
+        "name": "+3V3_LOGIC",
+        "pins": [
+          {
+            "name": "Pin1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "e3624ca7db1ba1fb",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 1085,
+        "y": 420
+      }
+    ],
+    "floatingPinCount": 0,
+    "floatingPins": [],
+    "netCount": 4,
+    "netlistAvailable": true,
+    "nets": [
+      {
+        "degree": 2,
+        "isGlobal": true,
+        "net": "+3V3_LOGIC",
+        "pins": [
+          "U2.2",
+          "C4.2"
+        ]
+      },
+      {
+        "degree": 5,
+        "isGlobal": true,
+        "net": "+5V_SYS",
+        "pins": [
+          "J7.1",
+          "J8.1",
+          "J9.1",
+          "U2.3",
+          "C3.2"
+        ]
+      },
+      {
+        "degree": 1,
+        "isGlobal": true,
+        "net": "+6V_SERVO",
+        "pins": [
+          "J6.2"
+        ]
+      },
+      {
+        "degree": 7,
+        "isGlobal": true,
+        "net": "GND",
+        "pins": [
+          "J6.1",
+          "J7.2",
+          "J8.2",
+          "J9.2",
+          "U2.1",
+          "C3.1",
+          "C4.1"
+        ]
+      }
+    ]
+  },
+  "context": {
+    "projectUuid": "a4b16487bf9f45ee9432eb75375280d4",
+    "projectName": "微型双足机器人 - EasyDuck",
+    "documentUuid": "7997ca34748db440",
+    "documentType": "schematic",
+    "tabId": "7997ca34748db440@a4b16487bf9f45ee9432eb75375280d4"
+  },
+  "seq": 561,
+  "seqAbandoned": 0
+}
+

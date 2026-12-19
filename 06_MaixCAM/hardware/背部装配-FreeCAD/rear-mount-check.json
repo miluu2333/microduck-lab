@@ -1,0 +1,44 @@
+{
+  "pcb_offset_rear_mm": 12,
+  "pcb_size_mm": [
+    62.624597409188,
+    46.097894673812
+  ],
+  "carrier_hole_mm": 3.2,
+  "carrier_holes_world_yz_mm": [
+    [
+      -20.535439225485998,
+      99.07324104648
+    ],
+    [
+      -20.535439225485998,
+      155.551353822701
+    ],
+    [
+      20.538642562676,
+      99.07324104648
+    ],
+    [
+      20.538642562676,
+      155.551353822701
+    ]
+  ],
+  "fan_nominal_mm": [
+    25,
+    25,
+    7
+  ],
+  "fan_axial_direction": "+X / head",
+  "fan_front_gap_to_battery_min_mm": 8.832,
+  "fan_rear_gap_to_pcb_mm": 4.0,
+  "battery_common_added_mount_mm3": 0.0,
+  "shell_common_added_mount_mm3": {
+    "002": 0.0,
+    "016": 0.0
+  },
+  "fan_envelope_x_mm": [
+    -62.099999999999994,
+    -55.099999999999994
+  ],
+  "modified_support_valid_solid": true
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "description": "电阻类型:厚膜电阻;阻值:113kΩ;精度:±1%;功率:100mW;温度系数:±100ppm/℃;",
+    "footprintName": "R0603",
+    "lcsc": "C4282949",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "VISHAY(威世)",
+    "manufacturerId": "CRCW0603113KFKEAC",
+    "name": "CRCW0603113KFKEAC",
+    "score": 6,
+    "symbolName": "CRCW0603113KFKEAC",
+    "uuid": "82fde62e2c484d0bba894885a780001e",
+    "value": "113kΩ"
+  },
+  {
+    "description": "电阻类型:薄膜电阻;阻值:113kΩ;精度:±0.1%;功率:100mW;工作电压:75V;温度系数:±50ppm/℃;",
+    "footprintName": "R0603",
+    "lcsc": "C861633",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "YAGEO(国巨)",
+    "manufacturerId": "RT0603BRE07113KL",
+    "name": "RT0603BRE07113KL",
+    "score": 6,
+    "symbolName": "RT0603BRE07113KL",
+    "uuid": "52e3efd107a74459a291c7803c4f0fa8",
+    "value": "113kΩ"
+  },
+  {
+    "description": "电阻类型:厚膜电阻;阻值:113kΩ;精度:±1%;功率:100mW;最大工作电压:75V;温度系数:±100ppm/℃;",
+    "footprintName": "R0603",
+    "lcsc": "C185377",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "YAGEO(国巨)",
+    "manufacturerId": "RC0603FR-07113KL",
+    "name": "RC0603FR-07113KL",
+    "score": 6,
+    "symbolName": "RC0603FR-07113KL",
+    "uuid": "b2caffccddd1454db1a53d2ed8488018",
+    "value": "113kΩ"
+  }
+]

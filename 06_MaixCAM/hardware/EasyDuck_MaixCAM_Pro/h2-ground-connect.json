@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "succeeded": [
+    "J1:2"
+  ],
+  "connections": [
+    {
+      "pin": "J1:2",
+      "net": "GND",
+      "kind": "ground",
+      "pinX": 370,
+      "pinY": 575,
+      "selected": {
+        "direction": "right",
+        "offset": 18,
+        "endPoint": {
+          "x": 390,
+          "y": 575
+        },
+        "score": 81.8,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000000101.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 18,
+          "score": 1000010601.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 36,
+          "score": 2999999993.6,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "5a65aa5f1ac1df57",
+      "flagPrimitiveId": "413d80cdedf3f6a9",
+      "state": "new"
+    }
+  ]
+}
+

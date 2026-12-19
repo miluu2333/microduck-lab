@@ -1,0 +1,38 @@
+[
+  {
+    "description": "",
+    "footprintName": "HDR-TH_FFH20006-T60S1054K6K",
+    "lcsc": "C9900091884",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "",
+    "manufacturerId": "FFH20006-T60S1054K6K",
+    "name": "FFH20006-T60S1054K6K",
+    "score": 3,
+    "symbolName": "FFH20006-T60S1054K6K",
+    "uuid": "9a9e276e55ff4e2d8d9c774cec5a6e50"
+  },
+  {
+    "description": "正向压降(Vf):920mV@7.5A;直流反向耐压(Vr):800V;整流电流:15A;正向浪涌电流(Ifsm):380A;",
+    "footprintName": "6KBJ-TH_4P-L30.3-W4.8-L",
+    "lcsc": "C780997",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "YANGJIE(扬杰)",
+    "manufacturerId": "GBJL1508",
+    "name": "GBJL1508",
+    "score": 2,
+    "symbolName": "GBJL1508-B1-0000",
+    "uuid": "00078589446b45608395d9cfef0ab14b"
+  },
+  {
+    "description": "正向压降(Vf):1V@25A;直流反向耐压(Vr):600V;整流电流:50A;非重复峰值浪涌电流(Ifsm):450A;",
+    "footprintName": "6KBJ-TH_4P-L30.3-W4.8-L",
+    "lcsc": "C698443",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "YANGJIE(扬杰)",
+    "manufacturerId": "GBJ5006",
+    "name": "GBJ5006",
+    "score": 2,
+    "symbolName": "GBJ5006",
+    "uuid": "7cf61350792b49009af7519aecd5c839"
+  }
+]

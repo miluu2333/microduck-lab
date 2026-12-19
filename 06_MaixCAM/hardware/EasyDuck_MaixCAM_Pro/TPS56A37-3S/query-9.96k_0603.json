@@ -1,0 +1,38 @@
+[
+  {
+    "description": "",
+    "footprintName": "C0603",
+    "lcsc": "C9900021180",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "",
+    "manufacturerId": "0603",
+    "name": "0603",
+    "score": 3,
+    "symbolName": "0603_C9900021180",
+    "uuid": "a451a8cb22514f8b8be97f31b252257d"
+  },
+  {
+    "description": "频率范围:0Hz~20GHz;功率:1W;阻抗:50Ω;衰减值:3dB;",
+    "footprintName": "FILTER-SMD_3P-L0.6-W0.3_AVX_AT0603XXXXX",
+    "lcsc": "C7077941",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "Kyocera AVX",
+    "manufacturerId": "AT0603T03ECATD",
+    "name": "AT0603T03ECATD",
+    "score": 3,
+    "symbolName": "AT0603T03ECATD",
+    "uuid": "5829420f3c9d431997bd3a60e33ae750"
+  },
+  {
+    "description": "频率范围:0Hz~20GHz;功率:1W;阻抗:50Ω;衰减值:6dB;",
+    "footprintName": "FILTER-SMD_3P-L0.6-W0.3_AVX_AT0603XXXXX",
+    "lcsc": "C7077946",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "Kyocera AVX",
+    "manufacturerId": "AT0603T06ECAC7",
+    "name": "AT0603T06ECAC7",
+    "score": 3,
+    "symbolName": "AT0603T06ECAC7",
+    "uuid": "84b0cee3c25a4f06a11f87d12b5d2e17"
+  }
+]

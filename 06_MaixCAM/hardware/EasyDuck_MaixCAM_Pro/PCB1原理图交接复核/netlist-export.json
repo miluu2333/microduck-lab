@@ -1,0 +1,34 @@
+{
+  "id": "req_1038",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-10T17:21:32.3595707Z",
+  "ok": false,
+  "result": {
+    "degraded": {
+      "consecutiveFailures": 1,
+      "degraded": true,
+      "degradedActions": [
+        "document.open"
+      ],
+      "fakeFailures": 0,
+      "fakeSuccesses": 0,
+      "recentFailureRate": 0.1,
+      "recentSamples": 20,
+      "verifiedSamples": 0
+    }
+  },
+  "warnings": [
+    "connector looks DEGRADED under load (recent EFFECT failure rate 10%, 1 consecutive failures) — insert a light read + short pause before retrying; consider `easyeda doc reload` if this persists. Worst road(s): document.open"
+  ],
+  "error": {
+    "code": "EDA_CALL_FAILED",
+    "message": "Netlist export returned no file."
+  },
+  "seq": 138,
+  "seqAbandoned": 2,
+  "abandonedIds": [
+    "req_929",
+    "req_987"
+  ]
+}

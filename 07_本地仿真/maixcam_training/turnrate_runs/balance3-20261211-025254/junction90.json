@@ -1,0 +1,486 @@
+{
+  "logs/rsl_rl/microduck_maixcam_posture/2026-12-06_01-37-05_guided_resume/model_239.pt": [
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 0,
+      "end_error_deg": 2.0528132915496826,
+      "max_drift_m": 0.053340986371040344,
+      "arrival_s": 1.5,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 1,
+      "end_error_deg": 2.2782232761383057,
+      "max_drift_m": 0.05097949504852295,
+      "arrival_s": 1.6399999856948853,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 2,
+      "end_error_deg": 3.7201647758483887,
+      "max_drift_m": 0.04889444261789322,
+      "arrival_s": 1.7200000286102295,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 3,
+      "end_error_deg": 1.200870156288147,
+      "max_drift_m": 0.030947690829634666,
+      "arrival_s": 1.3200000524520874,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 4,
+      "end_error_deg": -2.359405279159546,
+      "max_drift_m": 0.031654391437768936,
+      "arrival_s": 1.4800000190734863,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 5,
+      "end_error_deg": -0.8600369095802307,
+      "max_drift_m": 0.03993689641356468,
+      "arrival_s": 1.6200000047683716,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 6,
+      "end_error_deg": 0.31566402316093445,
+      "max_drift_m": 0.04907403141260147,
+      "arrival_s": 1.5199999809265137,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 7,
+      "end_error_deg": -0.7355874180793762,
+      "max_drift_m": 0.04585196077823639,
+      "arrival_s": 1.8799999952316284,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 8,
+      "end_error_deg": 0.23693925142288208,
+      "max_drift_m": 0.04758722335100174,
+      "arrival_s": 1.4800000190734863,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 9,
+      "end_error_deg": 5.857746124267578,
+      "max_drift_m": 0.03542431816458702,
+      "arrival_s": 1.399999976158142,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 10,
+      "end_error_deg": 3.552021026611328,
+      "max_drift_m": 0.03951604664325714,
+      "arrival_s": 1.600000023841858,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 11,
+      "end_error_deg": 0.3089567720890045,
+      "max_drift_m": 0.04273753613233566,
+      "arrival_s": 1.6200000047683716,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 0,
+      "end_error_deg": -3.3606441020965576,
+      "max_drift_m": 0.06408032029867172,
+      "arrival_s": 1.940000057220459,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 1,
+      "end_error_deg": -4.4742655754089355,
+      "max_drift_m": 0.05522098019719124,
+      "arrival_s": 1.8600000143051147,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 2,
+      "end_error_deg": -5.856921195983887,
+      "max_drift_m": 0.08547401428222656,
+      "arrival_s": 2.119999885559082,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 3,
+      "end_error_deg": -5.615342140197754,
+      "max_drift_m": 0.10591219365596771,
+      "arrival_s": 2.3399999141693115,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 4,
+      "end_error_deg": -4.905169486999512,
+      "max_drift_m": 0.09273070096969604,
+      "arrival_s": 2.4600000381469727,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 5,
+      "end_error_deg": -6.595333576202393,
+      "max_drift_m": 0.07616294920444489,
+      "arrival_s": 2.140000104904175,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 6,
+      "end_error_deg": -5.71229887008667,
+      "max_drift_m": 0.06719450652599335,
+      "arrival_s": 1.8799999952316284,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 7,
+      "end_error_deg": -5.3213911056518555,
+      "max_drift_m": 0.07653600722551346,
+      "arrival_s": 2.200000047683716,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 8,
+      "end_error_deg": -3.4925215244293213,
+      "max_drift_m": 0.10005131363868713,
+      "arrival_s": 2.4000000953674316,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 9,
+      "end_error_deg": -11.277487754821777,
+      "max_drift_m": 0.0876208171248436,
+      "arrival_s": 2.0799999237060547,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 10,
+      "end_error_deg": -5.841437339782715,
+      "max_drift_m": 0.06204390525817871,
+      "arrival_s": 2.059999942779541,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 11,
+      "end_error_deg": -2.43489408493042,
+      "max_drift_m": 0.07052819430828094,
+      "arrival_s": 1.9800000190734863,
+      "terminated": false,
+      "passed": true
+    }
+  ],
+  "logs/rsl_rl/microduck_maixcam_posture/2026-12-11_02-53-48_balance3-20261211-025254/model_337.pt": [
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 0,
+      "end_error_deg": -4.007681846618652,
+      "max_drift_m": 0.06853839755058289,
+      "arrival_s": 1.659999966621399,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 1,
+      "end_error_deg": -1.2633254528045654,
+      "max_drift_m": 0.0663864016532898,
+      "arrival_s": 1.940000057220459,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 2,
+      "end_error_deg": 2.8498756885528564,
+      "max_drift_m": 0.06260985881090164,
+      "arrival_s": 2.440000057220459,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 3,
+      "end_error_deg": -3.638303756713867,
+      "max_drift_m": 0.045744094997644424,
+      "arrival_s": 1.9600000381469727,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 4,
+      "end_error_deg": -1.7642472982406616,
+      "max_drift_m": 0.04275108128786087,
+      "arrival_s": 1.7599999904632568,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 5,
+      "end_error_deg": 0.4430265724658966,
+      "max_drift_m": 0.04945075884461403,
+      "arrival_s": 2.2200000286102295,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 6,
+      "end_error_deg": -0.4743361175060272,
+      "max_drift_m": 0.05566658452153206,
+      "arrival_s": 1.899999976158142,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 7,
+      "end_error_deg": 0.7411984205245972,
+      "max_drift_m": 0.06395713239908218,
+      "arrival_s": 1.899999976158142,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 8,
+      "end_error_deg": -1.7403799295425415,
+      "max_drift_m": 0.06145280972123146,
+      "arrival_s": 1.8600000143051147,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 9,
+      "end_error_deg": -7.6534247398376465,
+      "max_drift_m": 0.07359609007835388,
+      "arrival_s": 1.8799999952316284,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 10,
+      "end_error_deg": -2.7668702602386475,
+      "max_drift_m": 0.07754673063755035,
+      "arrival_s": 1.9800000190734863,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "left",
+      "seed": 9503,
+      "trial": 11,
+      "end_error_deg": 0.031305745244026184,
+      "max_drift_m": 0.06141127273440361,
+      "arrival_s": 2.2200000286102295,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 0,
+      "end_error_deg": -12.195383071899414,
+      "max_drift_m": 0.05119117349386215,
+      "arrival_s": 2.0,
+      "terminated": false,
+      "passed": false
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 1,
+      "end_error_deg": -10.569047927856445,
+      "max_drift_m": 0.03447587788105011,
+      "arrival_s": 2.4000000953674316,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 2,
+      "end_error_deg": -7.5301194190979,
+      "max_drift_m": 0.06527432054281235,
+      "arrival_s": 1.940000057220459,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 3,
+      "end_error_deg": -8.585718154907227,
+      "max_drift_m": 0.07575269788503647,
+      "arrival_s": 1.7999999523162842,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 4,
+      "end_error_deg": -9.743452072143555,
+      "max_drift_m": 0.08581347018480301,
+      "arrival_s": 1.9199999570846558,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 5,
+      "end_error_deg": -10.712406158447266,
+      "max_drift_m": 0.049681372940540314,
+      "arrival_s": 2.0799999237060547,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 6,
+      "end_error_deg": -4.652092933654785,
+      "max_drift_m": 0.057573266327381134,
+      "arrival_s": 1.8799999952316284,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 7,
+      "end_error_deg": -4.228050708770752,
+      "max_drift_m": 0.06805698573589325,
+      "arrival_s": 1.7799999713897705,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 8,
+      "end_error_deg": -8.518065452575684,
+      "max_drift_m": 0.0967249870300293,
+      "arrival_s": 1.7999999523162842,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 9,
+      "end_error_deg": -8.708559036254883,
+      "max_drift_m": 0.06163324415683746,
+      "arrival_s": 2.0399999618530273,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 10,
+      "end_error_deg": -6.037511348724365,
+      "max_drift_m": 0.07002539187669754,
+      "arrival_s": 1.7000000476837158,
+      "terminated": false,
+      "passed": true
+    },
+    {
+      "direction": "right",
+      "seed": 9503,
+      "trial": 11,
+      "end_error_deg": -11.589204788208008,
+      "max_drift_m": 0.06440228223800659,
+      "arrival_s": 2.0799999237060547,
+      "terminated": false,
+      "passed": true
+    }
+  ]
+}

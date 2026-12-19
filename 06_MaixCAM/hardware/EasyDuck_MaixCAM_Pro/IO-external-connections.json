@@ -1,0 +1,329 @@
+{
+  "connections": [
+    {
+      "pin": "J11:1",
+      "net": "+3V3_LOGIC",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J11:2",
+      "net": "GND",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J11:3",
+      "net": "BT_TX_FROM_MAIX",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J11:4",
+      "net": "BT_RX_TO_MAIX",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "R5:1",
+      "net": "MAIX_UART2_TX",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "R5:2",
+      "net": "BT_TX_FROM_MAIX",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "R6:1",
+      "net": "MAIX_UART2_RX",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "R6:2",
+      "net": "BT_RX_TO_MAIX",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J14:1",
+      "net": "MAIX_SERVO_DIR",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J14:2",
+      "net": "GND",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J13:1",
+      "net": "MAG_5V_IN",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J13:2",
+      "net": "GND",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "U3:2",
+      "net": "MAG_5V_IN",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "U3:3",
+      "net": "MAG_5V_IN",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "U3:4",
+      "net": "MAG_5V_IN",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "U3:5",
+      "net": "MAG_5V_IN",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "U3:6",
+      "net": "MAG_5V_IN",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "U3:7",
+      "net": "MAG_5V_IN",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "U3:8",
+      "net": "GND",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "U3:9",
+      "net": "USB_REF_RTN",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "U3:10",
+      "net": "USB_REF",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "U3:11",
+      "net": "USB_CC1",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "U3:12",
+      "net": "GND",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "U3:13",
+      "net": "USB_CC2",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "U3:14",
+      "net": "USB_MAIX_VBUS",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "U3:15",
+      "net": "USB_MAIX_VBUS",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "U3:21",
+      "net": "GND",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "R7:1",
+      "net": "USB_REF",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "R7:2",
+      "net": "USB_REF_RTN",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J12:A5",
+      "net": "USB_CC1",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J12:B5",
+      "net": "USB_CC2",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J10:1",
+      "net": "H3_PIN01",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J10:2",
+      "net": "H3_PIN02",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J10:3",
+      "net": "H3_PIN03",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J10:4",
+      "net": "H3_PIN04",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J10:5",
+      "net": "H3_PIN05",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J10:6",
+      "net": "H3_PIN06",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J10:7",
+      "net": "H3_PIN07",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J10:8",
+      "net": "H3_PIN08",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J10:9",
+      "net": "H3_PIN09",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J10:10",
+      "net": "H3_PIN10",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J10:11",
+      "net": "H3_PIN11",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J10:12",
+      "net": "H3_PIN12",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J12:A1",
+      "net": "GND",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J12:A12",
+      "net": "GND",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J12:B1",
+      "net": "GND",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J12:B12",
+      "net": "GND",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J12:1",
+      "net": "GND",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J12:2",
+      "net": "GND",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J12:3",
+      "net": "GND",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J12:4",
+      "net": "GND",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J12:A4",
+      "net": "USB_MAIX_VBUS",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J12:A9",
+      "net": "USB_MAIX_VBUS",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J12:B4",
+      "net": "USB_MAIX_VBUS",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J12:B9",
+      "net": "USB_MAIX_VBUS",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "C5:1",
+      "net": "MAG_5V_IN",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "C5:2",
+      "net": "GND",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "C6:1",
+      "net": "MAG_5V_IN",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "C6:2",
+      "net": "GND",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "C7:1",
+      "net": "MAG_5V_IN",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "C7:2",
+      "net": "GND",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "C8:1",
+      "net": "MAG_5V_IN",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "C8:2",
+      "net": "GND",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "C9:1",
+      "net": "USB_MAIX_VBUS",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "C9:2",
+      "net": "GND",
+      "kind": "net_port_bi"
+    }
+  ]
+}

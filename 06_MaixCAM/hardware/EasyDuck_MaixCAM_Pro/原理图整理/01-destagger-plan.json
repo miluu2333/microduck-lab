@@ -1,0 +1,46 @@
+{
+  "applied": false,
+  "rounds": 0,
+  "plan": {
+    "moves": [
+      {
+        "flagId": "1a40c720295ca243",
+        "net": "H3_PIN09",
+        "componentType": "netport",
+        "kind": "net_port_bi",
+        "hostX": 660,
+        "hostY": 545,
+        "fromDir": "left",
+        "fromOffset": 20,
+        "toDir": "up",
+        "toOffset": 140,
+        "clearedWith": [
+          "ed209bbacb97de36"
+        ],
+        "newBBox": {
+          "minX": 654.5,
+          "minY": 685,
+          "maxX": 665.5,
+          "maxY": 772
+        }
+      }
+    ],
+    "skips": null,
+    "overlapsBefore": 1
+  },
+  "before": {
+    "floatingPins": 0,
+    "geomNetMismatches": 0,
+    "netMarkerMismatches": 0,
+    "multiNetWires": 0,
+    "wireCrossings": 0,
+    "wireOverPins": 0,
+    "zeroLengthWires": 0,
+    "danglingWires": 0,
+    "markerOverlaps": 0
+  },
+  "rolledBack": false,
+  "overlapsBefore": 1,
+  "overlapsAfter": 1,
+  "converged": false
+}

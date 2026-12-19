@@ -1,0 +1,106 @@
+{
+  "control_hz": 50,
+  "seed": 903,
+  "evaluations": {
+    "guided_239_sim.onnx": [
+      {
+        "name": "jump_mu0.18",
+        "friction": 0.18,
+        "slope": 0.0,
+        "vx": 0.0,
+        "yaw": 0.0,
+        "trials": 6,
+        "no_fall": 5,
+        "stable": 5,
+        "passed": 0,
+        "flight_ms": 0.0,
+        "rise_mm": -4.526585578918457,
+        "recoveries": 5,
+        "valid_takeoffs": 0,
+        "contact_friction_verified_trials": 6
+      },
+      {
+        "name": "jump_mu0.30",
+        "friction": 0.3,
+        "slope": 0.0,
+        "vx": 0.0,
+        "yaw": 0.0,
+        "trials": 6,
+        "no_fall": 6,
+        "stable": 6,
+        "passed": 0,
+        "flight_ms": 0.0,
+        "rise_mm": -4.685610771179199,
+        "recoveries": 6,
+        "valid_takeoffs": 0,
+        "contact_friction_verified_trials": 6
+      },
+      {
+        "name": "jump_mu0.45",
+        "friction": 0.45,
+        "slope": 0.0,
+        "vx": 0.0,
+        "yaw": 0.0,
+        "trials": 6,
+        "no_fall": 4,
+        "stable": 4,
+        "passed": 0,
+        "flight_ms": 0.0,
+        "rise_mm": -5.5345258712768555,
+        "recoveries": 4,
+        "valid_takeoffs": 0,
+        "contact_friction_verified_trials": 6
+      }
+    ],
+    "pla_jump_71_sim.pt": [
+      {
+        "name": "jump_mu0.18",
+        "friction": 0.18,
+        "slope": 0.0,
+        "vx": 0.0,
+        "yaw": 0.0,
+        "trials": 6,
+        "no_fall": 6,
+        "stable": 6,
+        "passed": 0,
+        "flight_ms": 0.0,
+        "rise_mm": -5.191359519958496,
+        "recoveries": 6,
+        "valid_takeoffs": 0,
+        "contact_friction_verified_trials": 6
+      },
+      {
+        "name": "jump_mu0.30",
+        "friction": 0.3,
+        "slope": 0.0,
+        "vx": 0.0,
+        "yaw": 0.0,
+        "trials": 6,
+        "no_fall": 6,
+        "stable": 6,
+        "passed": 0,
+        "flight_ms": 0.0,
+        "rise_mm": -5.235776424407959,
+        "recoveries": 6,
+        "valid_takeoffs": 0,
+        "contact_friction_verified_trials": 6
+      },
+      {
+        "name": "jump_mu0.45",
+        "friction": 0.45,
+        "slope": 0.0,
+        "vx": 0.0,
+        "yaw": 0.0,
+        "trials": 6,
+        "no_fall": 6,
+        "stable": 6,
+        "passed": 0,
+        "flight_ms": 0.0,
+        "rise_mm": -6.33003568649292,
+        "recoveries": 6,
+        "valid_takeoffs": 0,
+        "contact_friction_verified_trials": 6
+      }
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f3f4ef">
+<title>MicroDuck · 双形态控制台</title>
+<link rel="icon" href="/duck.svg"><link rel="stylesheet" href="/style.css">
+<script src="/control.js" defer></script>
+</head>
+<body>
+<svg id="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8v9h-6v-6H9v6H3Z"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18.5h2"/></symbol>
+<symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 11a8.1 8.1 0 1 1 1 6M4 4v7h7"/></symbol>
+<symbol id="i-manual" viewBox="0 0 24 24"><path d="M6 6h12c2.3 0 3.8 6.1 4 10 .1 3-2.4 4-4.7 1.5L15 15H9l-2.3 2.5C4.4 20 1.9 19 2 16 2.2 12 3.7 6 6 6ZM6 11h4M8 9v4m7-2h.2m2.2-1.8h.2"/></symbol>
+<symbol id="i-auto" viewBox="0 0 24 24"><path d="m4 10 16-6-6 16-3-7Z"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11a7 7 0 1 0 14 0m-7 7v4M8 22h8"/></symbol>
+<symbol id="i-pc" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M12 17v4m-5 0h10"/></symbol>
+<symbol id="i-line" viewBox="0 0 24 24"><path d="M6 2c10 6-6 13 1 20M17 2c9 6-7 13 0 20m-5-19 1 3m-1 5-1 2m-1 4 1 3"/></symbol>
+<symbol id="i-look" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M8 21H3v-5m13 5h5v-5"/><circle cx="12" cy="12" r="4"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2ZM9 3v16m6-14v16"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><circle cx="10.5" cy="10.5" r="2.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="i-go" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+</svg>
+<div class="headwrap">
+<header>
+<div class="brand"><img width="39" height="39" alt="" src="/duck.svg">MicroDuck<span class="wordmark">双形态控制台</span></div>
+<div class="headerAction">
+<span id="connection"><i class="dot"></i><span>连接中</span></span>
+<button class="thin" id="pair" title="连接手机" aria-label="手机连接"><svg><use href="#i-phone"/></svg><span>手机连接</span></button>
+<button id="stop"><b></b>停车</button>
+</div>
+</header>
+</div>
+<main>
+<section class="config">
+<div class="switch" aria-label="足部形态">
+<button data-form="walk" class="selected"><svg viewBox="0 0 26 22"><path d="M10 14c-2 0-3-3-3-6S8 2 11 2s4 3 3 6l-1 6Zm0 3h3v2c-1 2-4 1-4 0ZM18 18l-1-5c-.5-3 1-5 3-5s3 3 3 6l-1 4Zm0 3h4"/></svg>步行</button>
+<button data-form="roll"><svg viewBox="0 0 26 22"><path d="M5 3h7v6l8 3v3H5Z"/><circle cx="7" cy="19" r="1.9"/><circle cx="18" cy="19" r="1.9"/></svg>轮滑</button>
+</div>
+<select id="engine" aria-label="仿真引擎"><option value="physics">MuJoCo 物理仿真</option><option value="ft">FT 三件等质量对照</option><option value="quick">快速运动学</option></select>
+<span class="rule"></span>
+<span id="isolation">仅仿真 · 未连接舵机</span>
+<button class="plain" id="reset" aria-label="复位场地"><svg><use href="#i-reset"/></svg>复位</button>
+</section>
+<div class="stage">
+<section id="viewport" aria-label="实时视图">
+<div class="viewbar">
+<div id="views"><button data-view="body" class="on">机身</button><button data-view="rgb">头部</button><button data-view="depth">深度</button><button data-view="map">地图</button><button data-view="cloud">点云</button></div>
+<span id="clock">00:00</span>
+</div>
+<div class="scene"><img id="mainImage" alt="仿真视图" hidden><canvas id="mainMap" hidden></canvas><canvas id="cloud" aria-label="三维深度点云，拖动旋转" hidden></canvas><canvas id="mark"></canvas></div>
+<div id="status"><div id="modeText">待机</div><div id="reason" aria-live="polite">正在载入场地</div></div>
+</section>
+<section class="card cockpit">
+<nav id="tabs" aria-label="控制来源">
+<button data-tab="manual" class="current"><svg><use href="#i-manual"/></svg>遥控</button>
+<button data-tab="auto"><svg><use href="#i-auto"/></svg>自主</button>
+<button data-tab="voice"><svg><use href="#i-mic"/></svg>语音</button>
+<button data-tab="brain"><svg><use href="#i-pc"/></svg>PC 推理</button>
+</nav>
+<div id="manual" class="pane">
+<div class="paneHead"><h2>方向摇杆</h2><span>松手暂停</span></div>
+<div class="stick" role="group" aria-label="触控摇杆，向上前进，左右转向" id="stick" tabindex="0">
+<svg class="cross" viewBox="0 0 220 220"><circle cx="110" cy="110" r="82"/><path d="M110 29v162M29 110h162"/></svg>
+<span class="dir north">↑</span><span class="dir west">←</span><span class="dir east">→</span><span class="dir south">↓</span>
+<div id="knob"><i></i></div>
+</div>
+<div class="axis"><div>前进 <b id="v">0.00</b> m/s</div><div>转向 <b id="w">0.00</b> rad/s</div></div>
+<p class="tip" id="driveHint">按住拖动或使用方向键，空格停车</p>
+</div>
+<div id="auto" class="pane" hidden>
+<div class="paneHead"><h2>自主任务</h2><span>点选启动</span></div>
+<div class="list">
+<button data-mode="tour"><svg><use href="#i-auto"/></svg><span>综合巡检<small>巡线一圈、识别红标、云台复查、返航</small></span><svg><use href="#i-arrow"/></svg></button>
+<button data-mode="line"><svg><use href="#i-line"/></svg><span>赛道巡线<small>双边界跟踪，丢线暂停</small></span><svg><use href="#i-arrow"/></svg></button>
+<button data-mode="look"><svg><use href="#i-look"/></svg><span>视觉云台<small>原地跟踪红色标志</small></span><svg><use href="#i-arrow"/></svg></button>
+<button data-mode="explore"><svg><use href="#i-map"/></svg><span>探索与建图<small>ToF 扫描 · BFS 搜索前沿</small></span><svg><use href="#i-arrow"/></svg></button>
+<button data-mode="mission"><svg><use href="#i-target"/></svg><span>寻找红色标志<small>探索、靠近、停在标志前</small></span><svg><use href="#i-arrow"/></svg></button>
+</div>
+</div>
+<div id="voice" class="pane" hidden>
+<div class="paneHead"><h2>中文口令</h2><span id="voiceStatus">离线识别</span></div>
+<button id="record" class="primary"><svg><use href="#i-mic"/></svg>开始录音</button>
+<label class="file" for="audio">选择或录制音频 · 最长 8 秒</label><input type="file" id="audio" accept="audio/*" hidden>
+<form id="wordForm"><input id="word" maxlength="48" placeholder="输入口令或使用键盘听写" aria-label="口令"><button type="submit" aria-label="执行口令"><svg><use href="#i-go"/></svg></button></form>
+<div class="samples"><button>向前走</button><button>左转</button><button>右转</button><button>执行综合任务</button><button>沿线行驶</button><button>打开云台</button><button>寻找红色标志</button><button>开始探索</button><button>停止</button></div>
+<button type="button" id="confirmVoice" hidden></button>
+<p class="tip" id="transcript" aria-live="polite">轻点示例可填入口令，按箭头执行。</p>
+</div>
+<div id="brain" class="pane" hidden>
+<div class="paneHead"><h2>本机推理</h2><span>仅使用仿真图像</span></div>
+<select id="provider" aria-label="推理方式">
+<option value="rua">RUA · 本地技能编排</option>
+<option value="vla">VLA · 小型模仿策略</option>
+<option value="vlm">VLM · SmolVLM 256M</option>
+<option value="rule">规则 · 色块对照</option></select>
+<label id="fusionWrap"><input type="checkbox" id="fusion" checked>联动 VLM 识别与 VLA 动作</label>
+<p id="backendText"></p>
+<form id="agentForm"><textarea rows="2" maxlength="128" id="prompt" aria-label="PC 任务">寻找红色标志并靠近后停稳</textarea>
+<div class="samples" id="targets"><button type="button">红色</button><button type="button">绿色</button><button type="button">蓝色</button></div>
+<button class="primary" type="submit">启动任务<svg><use href="#i-go"/></svg></button></form>
+<p class="tip" id="timing"></p></div>
+</section>
+</div>
+<div class="stats">
+<div><span>位移 X / Y</span><strong id="pos">0.00 / 0.00</strong><small>m</small></div>
+<div><span>航向</span><strong id="yaw">0</strong><small>°</small></div>
+<div><span>前方深度</span><strong id="range">—</strong><small>m</small></div>
+<div><span>云台偏航 / 俯仰</span><strong id="angles">0 / 0</strong><small>°</small></div>
+<div><span>巡线圈数</span><strong id="laps">0</strong><small>圈</small></div>
+</div>
+<div class="lower">
+<section class="card mapping">
+<div class="paneHead"><h2>ToF 占用地图</h2><div class="exports"><button id="review" class="plain" title="停车后导出可交互的离线地图"><svg><use href="#i-down"/></svg>复盘</button><button id="saveCloud" class="plain"><svg><use href="#i-down"/></svg>点云</button><button id="saveMap" class="plain"><svg><use href="#i-down"/></svg>地图</button></div></div>
+<div class="mapbody"><canvas id="map" width="400" height="400" aria-label="点击地图选择导航目标"></canvas>
+<div><p id="coverage"></p>
+<div class="legend"><span>可通行</span><span>障碍物</span><span>保护区</span><span>规划路径</span></div>
+<p id="point">点地图选择导航目标</p><button id="goto" disabled>导航到此处</button>
+</div></div>
+</section>
+<section class="card sensors">
+<div class="paneHead"><h2>视觉反馈</h2><span>仿真传感器</span></div>
+<div class="feed"><button data-preview="rgb"><img id="rgb" alt="头部相机"><span>头部 RGB</span></button><button data-preview="depth"><img id="depth" alt="深度图"><span>ToF 100 × 100</span></button></div>
+<div class="activity"><h3>任务记录</h3><ol id="log"></ol></div>
+</section>
+</div>
+<footer><span>MicroDuck · 桌面仿真</span><span id="simInfo">实机未接入</span><button id="exitService" hidden>关闭服务</button></footer>
+</main>
+<dialog id="pairing"><button id="close" aria-label="关闭"><svg><use href="#i-close"/></svg></button>
+<h2>连接手机</h2><img id="qr" hidden alt="临时配对二维码"><p id="pairHint"></p></dialog>
+<div role="status" id="toast" hidden></div>
+</body></html>

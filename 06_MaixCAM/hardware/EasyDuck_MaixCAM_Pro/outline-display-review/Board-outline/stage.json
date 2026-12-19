@@ -1,0 +1,24 @@
+{
+  "blank": false,
+  "captureKind": "board-fitted-viewport-png",
+  "dataFiles": [
+    "components.json",
+    "tracks.json",
+    "vias.json",
+    "pours.json",
+    "nets.json",
+    "drc.json"
+  ],
+  "drcPassKnown": true,
+  "drcPassed": false,
+  "fitApi": "eda.pcb_Document.zoomToBoardOutline",
+  "fitMode": "board",
+  "frameColors": 94,
+  "frameContent": 0.9431969870327994,
+  "objectLevelExport": false,
+  "sha256": "43b2063e50e64ba5b6ebd5cfea5a8d6062d45a04e0f82a1e4d2bdf0d88e40435",
+  "sha256Source": "cli-artifact",
+  "snapshot": "D:\\资料\\MicroDuck\\06_MaixCAM\\hardware\\EasyDuck_MaixCAM_Pro\\outline-display-review\\Board-outline\\snapshot.png",
+  "stage": "Board-outline",
+  "stale": false
+}

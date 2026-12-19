@@ -1,0 +1,15 @@
+[
+  {
+    "description": "电感值:4.7uH;精度:±20%;额定电流:24A;饱和电流(Isat):25.4A;",
+    "footprintName": "IND-SMD_L11.3-W10.0_XAL1010-332ME",
+    "lcsc": "C19271849",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "Coilcraft(线艺)",
+    "manufacturerId": "XAL1010-472MED",
+    "name": "XAL1010-472MED",
+    "score": 3,
+    "symbolName": "XAL1010-472MED",
+    "uuid": "914e186323b74fa5b735ec357ef86746",
+    "value": "4.7uH"
+  }
+]

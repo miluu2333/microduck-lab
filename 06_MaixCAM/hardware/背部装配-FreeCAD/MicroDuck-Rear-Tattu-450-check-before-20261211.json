@@ -1,0 +1,61 @@
+{
+  "sku_reference": "TA-95C-450-2S1P-L-XT30, 62.5 x 16.2 x 14.7 mm nominal",
+  "nominal_battery_length_width_thickness_mm": [
+    62.5,
+    16.2,
+    14.7
+  ],
+  "trial_block_length_width_thickness_mm": [
+    64,
+    17.6,
+    16
+  ],
+  "slot_width_depth_mm": [
+    18.7,
+    17.0
+  ],
+  "slot_guide_height_mm": 49.0,
+  "modeled_battery_above_tray_mm": 14.3,
+  "battery_to_fan_mm": 1.5,
+  "carrier_to_fan_mm": 1.0,
+  "insertion_tilt_back_deg": 14.036,
+  "extraction_travel_mm": 85,
+  "fan_shift_world_x_y_z_mm": [
+    -1.5,
+    0.0,
+    -19.0
+  ],
+  "fan_crossbar_new_mounts": 4,
+  "added_tray_collision_mm3": {
+    "RobotMesh01": 0.0,
+    "RobotMesh08": 0.0,
+    "RobotMesh02": 0.0,
+    "FanEnvelope": 0.0,
+    "FanRotor": 0.0,
+    "FanBar1": 0.0,
+    "FanBar2": 0.0,
+    "ExtensionPCB": 0.0,
+    "LayoutJ6": 0.0
+  },
+  "battery_sweep_collision_mm3": {
+    "RobotMesh01": 0.0,
+    "RobotMesh08": 0.0,
+    "RobotMesh02": 0.0,
+    "FanEnvelope": 0.0,
+    "FanRotor": 0.0,
+    "FanBar1": 0.0,
+    "FanBar2": 0.0,
+    "ExtensionPCB": 0.0,
+    "LayoutJ6": 0.0,
+    "Tray": 0.0,
+    "RobotMesh42": 0.0,
+    "RobotMesh48": 0.0,
+    "RobotMesh50": 0.0
+  },
+  "original_pcb_hole_pattern": "56.478 \u00d7 41.074 mm, 4 \u00d7 \u00d83.2; axis X",
+  "strap_slots_mm": [
+    12,
+    2.4
+  ],
+  "fit_state": "CAD with reference dimensions; verify actual cell, leads and plugs before final print."
+}

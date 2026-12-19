@@ -1,0 +1,15 @@
+{
+  "policy": "alpha_sitstand.onnx",
+  "policy_sha256": "a6f102d9fd655782ba85bfffe18175c34621da719cffcdd673be7982a06fc254",
+  "control_hz": 50,
+  "frames": 450,
+  "bam": true,
+  "start_z_m": 0.11672090983158942,
+  "hold_z_m": 0.11652837785021475,
+  "end_z_m": 0.11649009103901575,
+  "stable_height_profile": false,
+  "schedule": {
+    "down_requested_s": 1.0,
+    "up_requested_s": 5.0
+  }
+}

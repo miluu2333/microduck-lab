@@ -1,0 +1,1 @@
+第二轮紧急验收，当前工作目录rl_v1。上轮完成状态不等于验收。只写 team/judge/ 下文件。只使用内建文件工具，不调用shell、不读凭据和无关内容、不联网、不改系统、不运行训练、不碰其他组或集成目录。先写ACK2.md再立刻改代码，分小块写，每次不超过120行。主控执行测试，不得声称已实测。交付REVIEW2.md列实际修改、复现测试与剩余风险。具体问题：主控回归3项失败：test_no_vision_declaration_fails、test_off_road_shift_fails_mask、test_perfect_lap_on_real_route_passes。严格要求视觉声明和逐帧有效性，不得因早退漏报越界；查采样终点差分和终点重复，核对二维49.415546米。禁止放宽门槛、删测试或替换原赛道。

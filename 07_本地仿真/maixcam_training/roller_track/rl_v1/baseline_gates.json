@@ -1,0 +1,82 @@
+{
+  "source": "../moving.npz",
+  "note": "Old Swizzle baseline; single trials, not candidate data",
+  "cases": [
+    {
+      "trace": 1,
+      "case": "left",
+      "friction": 0.0015,
+      "overshoot_deg": 8.39,
+      "entry_s": 0.24,
+      "mae_final_deg": 1.74,
+      "forward_m": 1.094,
+      "pass_step": false
+    },
+    {
+      "trace": 2,
+      "case": "right",
+      "friction": 0.0015,
+      "overshoot_deg": 11.12,
+      "entry_s": 2.46,
+      "mae_final_deg": 1.26,
+      "forward_m": 1.177,
+      "pass_step": false
+    },
+    {
+      "trace": 6,
+      "case": "vision",
+      "friction": 0.0015,
+      "initial_cm": 5.0,
+      "entry_s": 2.32,
+      "p95_cm": 5.23,
+      "end_cm": 1.41
+    },
+    {
+      "trace": 7,
+      "case": "vision",
+      "friction": 0.0015,
+      "initial_cm": -5.0,
+      "entry_s": 3.7,
+      "p95_cm": 7.11,
+      "end_cm": 5.08
+    },
+    {
+      "trace": 11,
+      "case": "left",
+      "friction": 0.003,
+      "overshoot_deg": 9.17,
+      "entry_s": 3.16,
+      "mae_final_deg": 2.54,
+      "forward_m": 0.556,
+      "pass_step": false
+    },
+    {
+      "trace": 12,
+      "case": "right",
+      "friction": 0.003,
+      "overshoot_deg": 5.24,
+      "entry_s": 0.4,
+      "mae_final_deg": 1.95,
+      "forward_m": 0.506,
+      "pass_step": false
+    },
+    {
+      "trace": 16,
+      "case": "vision",
+      "friction": 0.003,
+      "initial_cm": 5.0,
+      "entry_s": 2.3,
+      "p95_cm": 5.27,
+      "end_cm": -1.73
+    },
+    {
+      "trace": 17,
+      "case": "vision",
+      "friction": 0.003,
+      "initial_cm": -5.0,
+      "entry_s": null,
+      "p95_cm": 5.57,
+      "end_cm": 2.09
+    }
+  ]
+}

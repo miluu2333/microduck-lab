@@ -1,0 +1,19 @@
+{
+  "id": "req_86",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-07T04:49:19.7711194Z",
+  "ok": true,
+  "result": {
+    "pageUuid": "16beb76fd48a74ce"
+  },
+  "context": {
+    "projectUuid": "a4b16487bf9f45ee9432eb75375280d4",
+    "projectName": "微型双足机器人 - EasyDuck",
+    "documentUuid": "16beb76fd48a74ce",
+    "documentType": "schematic",
+    "tabId": "16beb76fd48a74ce@a4b16487bf9f45ee9432eb75375280d4"
+  },
+  "seq": 51,
+  "seqAbandoned": 0
+}

@@ -1,0 +1,66 @@
+{
+  "id": "req_2104",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-07T07:46:45.3473069Z",
+  "ok": true,
+  "result": {
+    "count": 3,
+    "dx": 0,
+    "dy": 75,
+    "geometryGuard": {
+      "passed": true,
+      "phase": "readback",
+      "preexistingFindings": 0,
+      "readbackAttempts": 1,
+      "scope": "pin-exit-direction/wire-through-body"
+    },
+    "movedComponents": [
+      {
+        "designator": "R8",
+        "from": {
+          "x": 665,
+          "y": 550
+        },
+        "primitiveId": "a88bb3dd8d4ef97a",
+        "to": {
+          "x": 665,
+          "y": 625
+        }
+      }
+    ],
+    "movedFlags": [
+      {
+        "kind": "netflag",
+        "net": "GND",
+        "newPrimitiveId": "90d31260792208f2",
+        "oldPrimitiveId": "696371ea39a2bea2"
+      }
+    ],
+    "movedWires": [
+      {
+        "net": "GND",
+        "newPrimitiveId": "ff76e8ca7d616097",
+        "oldPrimitiveId": "3e4579571ad9482c"
+      }
+    ]
+  },
+  "context": {
+    "projectUuid": "a4b16487bf9f45ee9432eb75375280d4",
+    "projectName": "微型双足机器人 - EasyDuck",
+    "documentUuid": "16beb76fd48a74ce",
+    "documentType": "schematic",
+    "tabId": "16beb76fd48a74ce@a4b16487bf9f45ee9432eb75375280d4"
+  },
+  "seq": 1826,
+  "seqAbandoned": 6,
+  "abandonedIds": [
+    "req_1406",
+    "req_1469",
+    "req_2048",
+    "req_2060",
+    "req_2070",
+    "req_2075"
+  ]
+}
+✓ 电气自检:网表逐引脚不变

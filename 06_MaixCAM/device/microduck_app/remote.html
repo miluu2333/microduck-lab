@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7f3e9">
+<title>Micro Duck · Wi-Fi 遥控</title>
+<style>
+:root{color-scheme:light;--paper:#f7f3e9;--card:#fffdf7;--ink:#27213e;--muted:#635a72;--accent:#584181;--border:#ded5e7;--alarm:#9d3041}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px "Atkinson Hyperlegible Next","Microsoft YaHei",system-ui,sans-serif}
+main{max-width:530px;margin:auto;padding:max(20px,env(safe-area-inset-top)) 18px max(20px,env(safe-area-inset-bottom))}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1{font-size:22px;margin:0;letter-spacing:-.02em}
+.pill{border-radius:20px;background:#eee8f6;color:var(--accent);font-size:13px;font-weight:bold;padding:6px 10px;text-align:center}
+section{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:14px;margin-top:14px}
+label{display:block;font-size:14px;color:var(--muted);margin-bottom:7px}
+form{display:grid;gap:7px}
+.connect{display:flex;gap:8px}
+input,button{min-height:44px;font:inherit;border-radius:12px}
+input{width:100%;min-width:0;border:1px solid var(--border);padding:8px 12px;background:white;color:var(--ink)}
+button{border:0;background:var(--accent);color:white;padding:8px 14px;font-weight:bold;cursor:pointer;white-space:nowrap}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,input:focus-visible{outline:3px solid #8e72c1;outline-offset:2px}
+.pad-card{text-align:center;padding:12px 12px 14px}
+.readout{display:flex;justify-content:center;gap:20px;font:13px "IBM Plex Mono",monospace;color:var(--muted);font-variant-numeric:tabular-nums}
+.stick{position:relative;width:min(100%,290px,calc(100dvh - 260px));min-width:172px;aspect-ratio:1;margin:9px auto;
+border:1px solid #cbbddc;border-radius:50%;touch-action:none;user-select:none;background:#f0e9f7;
+background-image:linear-gradient(0deg,transparent calc(50% - .5px),#d6c9e2 50%,transparent calc(50% + .5px)),linear-gradient(90deg,transparent calc(50% - .5px),#d6c9e2 50%,transparent calc(50% + .5px))}
+.stick[aria-disabled=true]{opacity:.55}
+.stick span{position:absolute;font-size:13px;color:var(--accent);pointer-events:none}
+.up{top:12px;left:50%;transform:translateX(-50%)}.down{bottom:12px;left:50%;transform:translateX(-50%)}
+.left{left:13px;top:50%;transform:translateY(-50%)}.right{right:13px;top:50%;transform:translateY(-50%)}
+.stick .knob{width:24%;aspect-ratio:1;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--accent);border-radius:50%;box-shadow:0 3px 0 #37264f}
+p{font-size:13px;margin:8px 0 0;line-height:1.55;color:var(--muted)}
+.stop{width:100%;margin-top:12px;background:var(--alarm);min-height:48px}
+#stop-warning{color:var(--alarm);font-weight:bold}
+</style>
+<main>
+  <header><h1>Micro Duck</h1><span class="pill" id="status" role="status">等待连接</span></header>
+  <section id="connection">
+    <form id="pair">
+      <label for="code">板端屏幕显示的连接码</label>
+      <div class="connect"><input id="code" type="password" spellcheck="false" autocomplete="off" autocapitalize="none" required><button id="connect">连接</button></div>
+    </form>
+    <p id="hint">在鸭子触屏上打开「手机遥控」，然后点「启动」。</p>
+    <p id="command-link" hidden></p>
+    <p id="stop-warning" role="alert" hidden>停车未确认。此页面已停用摇杆，请在板端核对状态或重试停车。</p>
+  </section>
+  <section class="pad-card">
+    <div class="readout"><span>前进 <b id="forward">0%</b></span><span>转向 <b id="turn">0%</b></span></div>
+    <div class="stick" id="stick" aria-label="触控摇杆，上推前进，下拉后退，左拉左转，右拉右转" aria-disabled="true">
+      <span class="up">前</span><span class="down">后</span><span class="left">左</span><span class="right">右</span><span class="knob" id="knob"></span>
+    </div>
+    <p>按住并拖动，松手停车。</p>
+    <button class="stop" id="stop" disabled>停车并锁定遥控</button>
+  </section>
+</main>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+const stick = byId("stick"), knob = byId("knob"), stop = byId("stop");
+const demo = location.protocol === "file:";
+const random = new Uint32Array(4);
+crypto.getRandomValues(random);
+const client = [...random].map(n => n.toString(16).padStart(8, "0")).join("");
+let key = "", state, sequence = 0, pointer = null, sending = false, polling = false;
+let forward = 0, turn = 0, generation = 0, pairing = false, stopping = false, demoLocked = false;
+// A failed POST must not re-enable the same session on the next 100 ms poll.
+let stopSession = null, stopConfirmed = false;
+
+function canDrive() {
+  return !stopping && state?.mode === "remote" && state.remote_locked === false &&
+    state.session !== stopSession;
+}
+
+function render(message) {
+  const ready = canDrive();
+  const uncertain = stopSession !== null && !stopConfirmed && !stopping;
+  const retry = uncertain && state?.mode === "remote" && state.session === stopSession;
+  byId("status").textContent = message || (uncertain ? "停车未确认" :
+    ready ? (pointer === null ? "已连接" : "控制中") :
+    state?.remote_locked || stopConfirmed ? "遥控已锁定" : key ? "等待板端启动" : "等待连接");
+  byId("stop-warning").hidden = !uncertain;
+  const linkText = {
+    unconfigured:"步态接口未配置 · 摇杆仅预览",
+    unavailable:"步态接口当前无法投递",
+    enqueued:"已投递到步态套接字 · 舵机状态待确认",
+  }[state?.command_link];
+  byId("command-link").hidden = !linkText;
+  byId("command-link").textContent = linkText || "";
+  stick.setAttribute("aria-disabled", String(!ready));
+  stop.disabled = !ready && !retry;
+  stop.textContent = retry ? "重试停车并锁定遥控" : "停车并锁定遥控";
+  byId("forward").textContent = `${Math.round(forward * 100)}%`;
+  byId("turn").textContent = `${Math.round(turn * 100)}%`;
+  knob.style.left = `${50 - turn * 32}%`;
+  knob.style.top = `${50 - forward * 32}%`;
+}
+
+async function request(path, data, lastChance = false) {
+  if (demo) {
+    if (path === "/remote/stop") demoLocked = true;
+    return {ok:true,mode:"remote",session:1,last_seq:sequence,board_time:performance.now()/1000,remote_locked:demoLocked};
+  }
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 450);
+  const headers = {Authorization:`Bearer ${key}`};
+  const options = {headers, cache:"no-store", signal:controller.signal, keepalive:lastChance};
+  if (data) {
+    headers["Content-Type"] = "application/json";
+    options.method = "POST";
+    options.body = JSON.stringify(data);
+  }
+  try {
+    const response = await fetch(path, options);
+    if (!response.ok) throw new Error(String(response.status));
+    return await response.json();
+  } finally {
+    clearTimeout(timeout);
+  }
+}
+
+function applyState(next) {
+  if (!Number.isSafeInteger(next.session) || typeof next.remote_locked !== "boolean" ||
+      !Number.isSafeInteger(next.last_seq) || !Number.isFinite(next.board_time)) {
+    throw new Error("invalid state");
+  }
+  if (next.session !== stopSession) {
+    stopSession = null;
+    stopConfirmed = false;
+  } else if (next.remote_locked) {
+    stopConfirmed = true;
+  }
+  state = next;
+  sequence = Math.max(sequence, next.last_seq);
+  render();
+}
+
+async function poll() {
+  if (!key || polling || pointer !== null || document.hidden || pairing || stopping) return;
+  polling = true;
+  const current = generation;
+  try {
+    const next = await request("/state");
+    if (current === generation && pointer === null) applyState(next);
+  } catch (error) {
+    if (current !== generation || pointer !== null) return;
+    if (error.message === "401") key = "";
+    state = undefined;
+    render(error.message === "401" ? "连接码错误" : "连接中断");
+  } finally {
+    polling = false;
+  }
+}
+
+function command(held, session = state.session) {
+  return {session, seq:++sequence, held, client, board_time:state.board_time,
+    forward:held ? forward : 0, turn:held ? turn : 0};
+}
+
+function release(send = true) {
+  if (pointer === null) return;
+  const id = pointer;
+  pointer = null;
+  generation++;
+  if (stick.hasPointerCapture(id)) stick.releasePointerCapture(id);
+  forward = turn = 0;
+  render();
+  if (send && state) request("/remote", command(false), true).catch(() => {});
+}
+
+async function tick() {
+  if (pointer === null || !state || sending) return;
+  sending = true;
+  const current = generation;
+  try {
+    const next = await request("/remote", command(true));
+    if (current === generation) {
+      state.board_time = next.board_time;
+      state.command_link = next.command_link;
+      render();
+    }
+  } catch {
+    if (current !== generation) return;
+    release();
+    state = undefined;
+    render("控制已释放");
+  } finally {
+    sending = false;
+  }
+}
+
+function position(event) {
+  const rect = stick.getBoundingClientRect();
+  const x = (event.clientX - rect.left - rect.width / 2) / (rect.width * .34);
+  const y = (event.clientY - rect.top - rect.height / 2) / (rect.height * .34);
+  const length = Math.hypot(x,y);
+  const output = length < .14 ? 0 : Math.min(1,(length - .14) / .86) / length;
+  forward = -y * output;
+  turn = -x * output;
+  render();
+}
+
+byId("pair").addEventListener("submit", async event => {
+  event.preventDefault();
+  if (pairing || stopping) return;
+  release();
+  generation++;
+  pairing = true;
+  state = undefined;
+  key = byId("code").value.trim();
+  byId("code").value = "";
+  byId("connect").disabled = true;
+  render("连接中");
+  try {
+    applyState(await request("/state"));
+  } catch (error) {
+    key = "";
+    render(error.message === "401" ? "连接码错误" : "连接失败");
+  } finally {
+    pairing = false;
+    byId("connect").disabled = false;
+  }
+});
+stick.addEventListener("pointerdown", event => {
+  if (pointer !== null || !canDrive()) return;
+  event.preventDefault();
+  pointer = event.pointerId;
+  generation++;
+  stick.setPointerCapture(pointer);
+  position(event);
+  tick();
+});
+stick.addEventListener("pointermove", event => {
+  if (event.pointerId === pointer) position(event);
+});
+for (const name of ["pointerup","pointercancel","lostpointercapture"]) {
+  stick.addEventListener(name, event => { if (event.pointerId === pointer) release(); });
+}
+for (const name of ["pagehide","blur","offline"]) window.addEventListener(name, () => release());
+document.addEventListener("visibilitychange", () => { if (document.hidden) release(); else poll(); });
+stop.addEventListener("click", async () => {
+  if (stopping || pairing || stop.disabled || !state) return;
+  const session = state.session;
+  release();
+  generation++;
+  stopSession = session;
+  stopConfirmed = false;
+  stopping = true;
+  byId("connect").disabled = true;
+  state = undefined;
+  render("停车中");
+  try {
+    const reply = await request("/remote/stop", {session}, true);
+    stopConfirmed = reply.ok === true;
+  } catch {
+    stopConfirmed = false;
+  } finally {
+    stopping = false;
+    byId("connect").disabled = false;
+    render();
+  }
+});
+setInterval(tick, 65);
+setInterval(poll, 100);
+if (demo) {
+  key = "preview";
+  byId("pair").hidden = true;
+  byId("pair").style.display = "none";
+  byId("hint").textContent = "离线预览 · 拖动摇杆体验操作";
+  applyState({mode:"remote",session:1,last_seq:0,board_time:performance.now()/1000,remote_locked:false});
+}
+</script>
+</html>

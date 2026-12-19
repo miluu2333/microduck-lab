@@ -1,0 +1,207 @@
+{
+  "J1": {
+    "uuid": "e69216a0f1d64f67b3c35e5bc74cee9a",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+  },
+  "J2": {
+    "uuid": "8a849e89fbcc43b3bbc24951d674425e",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+  },
+  "U1": {
+    "description": "输入类型:-;工作电压:1.65V~5.5V;元件数:2;每个元件位数:1;灌电流(IOL):32mA;拉电流(IOH):32mA;",
+    "footprintName": "VSSOP-8_L2.3-W2.0-P0.50-LS3.1-BR",
+    "lcsc": "C10430",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "TI(德州仪器)",
+    "manufacturerId": "SN74LVC2G241DCUR",
+    "name": "SN74LVC2G241DCUR",
+    "symbolName": "SN74LVC2G241DCU",
+    "uuid": "c9008d703c684051a6fb1d7f9da2e464"
+  },
+  "C1": {
+    "description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+    "footprintName": "C0603",
+    "lcsc": "C5137636",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "FOJAN(富捷)",
+    "manufacturerId": "FCC0603B104K500CT",
+    "name": "FCC0603B104K500CT",
+    "symbolName": "FCC0603B104K500CT",
+    "uuid": "c08af16bd6d9407784faf534e042c211",
+    "value": "100nF"
+  },
+  "R1": {
+    "description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+    "footprintName": "R0603",
+    "lcsc": "C25804",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "manufacturerId": "0603WAF1002T5E",
+    "name": "0603WAF1002T5E",
+    "symbolName": "0603WAF1002T5E",
+    "uuid": "b948db94476e4027ac8953235755ec96",
+    "value": "10kΩ"
+  },
+  "R2": {
+    "description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+    "footprintName": "R0603",
+    "lcsc": "C25804",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "manufacturerId": "0603WAF1002T5E",
+    "name": "0603WAF1002T5E",
+    "symbolName": "0603WAF1002T5E",
+    "uuid": "b948db94476e4027ac8953235755ec96",
+    "value": "10kΩ"
+  },
+  "R3": {
+    "description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+    "footprintName": "R0603",
+    "lcsc": "C25804",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "manufacturerId": "0603WAF1002T5E",
+    "name": "0603WAF1002T5E",
+    "symbolName": "0603WAF1002T5E",
+    "uuid": "b948db94476e4027ac8953235755ec96",
+    "value": "10kΩ"
+  },
+  "R4": {
+    "description": "电阻类型:厚膜电阻;阻值:47Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+    "footprintName": "R0603",
+    "lcsc": "C23182",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "manufacturerId": "0603WAF470JT5E",
+    "name": "0603WAF470JT5E",
+    "symbolName": "0603WAF470JT5E",
+    "uuid": "30c556c386a243b7a67095bdcfdddb7e",
+    "value": "47Ω"
+  },
+  "C2": {
+    "description": "容值:220uF;精度:±20%;额定电压:25V;纹波电流:120mA@120Hz;",
+    "footprintName": "CAP-SMD_BD6.3-L6.6-W6.6-LS7.3-FD-H7.7",
+    "lcsc": "C46550404",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "JIERR(捷而瑞)",
+    "manufacturerId": "JVJ25V220M6x8",
+    "name": "JVJ25V220M6x8",
+    "symbolName": "JVJ25V220M6X8",
+    "uuid": "1d30ff9843be46828fa6b1a0090bf157",
+    "value": "220uF"
+  },
+  "J3": {
+    "description": "插针结构:1x3P;间距:2mm;安装方式:弯插;总PIN数:3P;排数:1;每排PIN数:3;额定电流:4A;触头材质:黄铜;触头镀层:锡;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;",
+    "footprintName": "CONN-TH_3P-P2.00_TE_292253-3",
+    "lcsc": "C532003",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "TE Connectivity(泰科电子)",
+    "manufacturerId": "292253-3",
+    "name": "292253-3",
+    "symbolName": "292253-3",
+    "uuid": "49962a33143a44c794864ea4664437b2"
+  },
+  "J4": {
+    "description": "插针结构:1x3P;间距:2mm;安装方式:弯插;总PIN数:3P;排数:1;每排PIN数:3;额定电流:4A;触头材质:黄铜;触头镀层:锡;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;",
+    "footprintName": "CONN-TH_3P-P2.00_TE_292253-3",
+    "lcsc": "C532003",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "TE Connectivity(泰科电子)",
+    "manufacturerId": "292253-3",
+    "name": "292253-3",
+    "symbolName": "292253-3",
+    "uuid": "49962a33143a44c794864ea4664437b2"
+  },
+  "J5": {
+    "description": "插针结构:1x3P;间距:2mm;安装方式:弯插;总PIN数:3P;排数:1;每排PIN数:3;额定电流:4A;触头材质:黄铜;触头镀层:锡;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;",
+    "footprintName": "CONN-TH_3P-P2.00_TE_292253-3",
+    "lcsc": "C532003",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "TE Connectivity(泰科电子)",
+    "manufacturerId": "292253-3",
+    "name": "292253-3",
+    "symbolName": "292253-3",
+    "uuid": "49962a33143a44c794864ea4664437b2"
+  },
+  "J6": {
+    "description": "",
+    "footprintName": "CONN-TH_XT30UPB-M",
+    "lcsc": "C428721",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "AMASS(艾迈斯)",
+    "manufacturerId": "XT30UPB-M",
+    "name": "XT30UPB-M",
+    "score": 3,
+    "symbolName": "XT30UPB-M",
+    "uuid": "3f9541a2713b41608da77bb8349e6578"
+  },
+  "J7": {
+    "description": "插针结构:1x2P;间距:2.54mm;安装方式:弯插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;额定电流:3A;触头材质:黄铜;工作温度:-25℃~+85℃;",
+    "footprintName": "CONN-TH_2P-P2.50_WAFER-XH254WZ-2A",
+    "lcsc": "C7432691",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "HANBO(汉博)",
+    "manufacturerId": "WAFER-XH254WZ-2A",
+    "name": "WAFER-XH254WZ-2A",
+    "symbolName": "WAFER-XH254WZ-2A",
+    "uuid": "8854f3c677ba4a72addf78851a79162f"
+  },
+  "J8": {
+    "description": "插针结构:1x2P;间距:2.54mm;安装方式:弯插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;额定电流:3A;触头材质:黄铜;工作温度:-25℃~+85℃;",
+    "footprintName": "CONN-TH_2P-P2.50_WAFER-XH254WZ-2A",
+    "lcsc": "C7432691",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "HANBO(汉博)",
+    "manufacturerId": "WAFER-XH254WZ-2A",
+    "name": "WAFER-XH254WZ-2A",
+    "symbolName": "WAFER-XH254WZ-2A",
+    "uuid": "8854f3c677ba4a72addf78851a79162f"
+  },
+  "J9": {
+    "description": "插针结构:1x2P;间距:2.54mm;安装方式:弯插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;额定电流:3A;触头材质:黄铜;工作温度:-25℃~+85℃;",
+    "footprintName": "CONN-TH_2P-P2.50_WAFER-XH254WZ-2A",
+    "lcsc": "C7432691",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "HANBO(汉博)",
+    "manufacturerId": "WAFER-XH254WZ-2A",
+    "name": "WAFER-XH254WZ-2A",
+    "symbolName": "WAFER-XH254WZ-2A",
+    "uuid": "8854f3c677ba4a72addf78851a79162f"
+  },
+  "U2": {
+    "description": "输出极性:正极;工作电压:6V;输出电压:3.3V;输出电压:3.3V;输出电流:300mA;电源纹波抑制比(PSRR):-;输出类型:固定;",
+    "footprintName": "SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR",
+    "lcsc": "C2897477",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "YONGYUTAI(永裕泰)",
+    "manufacturerId": "XC6206P332MR",
+    "name": "XC6206P332MR",
+    "score": 3,
+    "symbolName": "XC6206P332MR_C2897477",
+    "uuid": "691bbfbb24ca43e9a52043411440b6d0"
+  },
+  "C3": {
+    "description": "容值:1uF;精度:±10%;额定电压:50V;温度系数:X5R;",
+    "footprintName": "C0603",
+    "lcsc": "C15849",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "SAMSUNG(三星)",
+    "manufacturerId": "CL10A105KB8NNNC",
+    "name": "CL10A105KB8NNNC",
+    "symbolName": "CL10A105KB8NNNC",
+    "uuid": "f4744ff7405a46a48e360c2c6fadeca3",
+    "value": "1uF"
+  },
+  "C4": {
+    "description": "容值:1uF;精度:±10%;额定电压:50V;温度系数:X5R;",
+    "footprintName": "C0603",
+    "lcsc": "C15849",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "SAMSUNG(三星)",
+    "manufacturerId": "CL10A105KB8NNNC",
+    "name": "CL10A105KB8NNNC",
+    "symbolName": "CL10A105KB8NNNC",
+    "uuid": "f4744ff7405a46a48e360c2c6fadeca3",
+    "value": "1uF"
+  }
+}

@@ -1,0 +1,1 @@
+logs/rsl_rl/microduck_maixcam_posture/2026-12-10_02-35-04_turnrate_20261210-023420/model_270.pt

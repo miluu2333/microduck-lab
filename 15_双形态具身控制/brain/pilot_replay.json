@@ -1,0 +1,249 @@
+[
+  {
+    "engine": "quick",
+    "provider": "rua",
+    "fusion": true,
+    "form": "walk",
+    "steps": 873,
+    "pose": {
+      "t": 17.459999999999717,
+      "x": 1.3128275292615466,
+      "y": 0.32692754397328166,
+      "yaw": 0.25893755970507865,
+      "height": 0.12,
+      "fallen": false,
+      "form": "walk",
+      "pan": 0.0,
+      "tilt": 0.0,
+      "vx": 0.0,
+      "turn": 0.0,
+      "contact": false
+    },
+    "cmd": [
+      0.0,
+      0.0
+    ],
+    "mode": "idle",
+    "trace": [
+      {
+        "step": 1,
+        "reason": "已接管，等待新帧",
+        "cmd": [
+          0.0,
+          0.0
+        ],
+        "backend": ""
+      },
+      {
+        "step": 437,
+        "reason": "推理已超时，等待新帧",
+        "cmd": [
+          0.0,
+          0.0
+        ],
+        "backend": "local_skills+SmolVLM+mini_vla"
+      },
+      {
+        "step": 443,
+        "reason": "技能编排 · SmolVLM 确认 · 模仿策略对准",
+        "cmd": [
+          0.0,
+          0.38519986867904665
+        ],
+        "backend": "local_skills+SmolVLM+mini_vla"
+      },
+      {
+        "step": 484,
+        "reason": "技能编排 · SmolVLM 确认 · 模仿策略靠近",
+        "cmd": [
+          0.19822229146957399,
+          0.09650512039661409
+        ],
+        "backend": "local_skills+SmolVLM+mini_vla"
+      },
+      {
+        "step": 873,
+        "reason": "技能编排 · 已靠近红色标志，停车",
+        "cmd": [
+          0.0,
+          0.0
+        ],
+        "backend": "local_skills+SmolVLM+mini_vla"
+      }
+    ]
+  },
+  {
+    "engine": "quick",
+    "provider": "rua",
+    "fusion": true,
+    "form": "roll",
+    "steps": 473,
+    "pose": {
+      "t": 9.459999999999887,
+      "x": 1.3034693188103321,
+      "y": 0.3237872623578568,
+      "yaw": 0.2598560677960516,
+      "height": 0.1385,
+      "fallen": false,
+      "form": "roll",
+      "pan": 0.0,
+      "tilt": 0.0,
+      "vx": 0.0,
+      "turn": 0.0,
+      "contact": false
+    },
+    "cmd": [
+      0.0,
+      0.0
+    ],
+    "mode": "idle",
+    "trace": [
+      {
+        "step": 1,
+        "reason": "已接管，等待新帧",
+        "cmd": [
+          0.0,
+          0.0
+        ],
+        "backend": ""
+      },
+      {
+        "step": 4,
+        "reason": "技能编排 · SmolVLM 确认 · 模仿策略对准",
+        "cmd": [
+          0.0,
+          0.3846209615468979
+        ],
+        "backend": "local_skills+SmolVLM+mini_vla"
+      },
+      {
+        "step": 43,
+        "reason": "技能编排 · SmolVLM 确认 · 模仿策略靠近",
+        "cmd": [
+          0.16477320194244385,
+          0.10187917277216912
+        ],
+        "backend": "local_skills+SmolVLM+mini_vla"
+      },
+      {
+        "step": 473,
+        "reason": "技能编排 · 已靠近红色标志，停车",
+        "cmd": [
+          0.0,
+          0.0
+        ],
+        "backend": "local_skills+SmolVLM+mini_vla"
+      }
+    ]
+  },
+  {
+    "engine": "quick",
+    "provider": "vla",
+    "fusion": false,
+    "form": "walk",
+    "steps": 431,
+    "pose": {
+      "t": 8.619999999999905,
+      "x": 1.3390921591825844,
+      "y": 0.3302571747539951,
+      "yaw": 0.2684684207448367,
+      "height": 0.12,
+      "fallen": false,
+      "form": "walk",
+      "pan": 0.0,
+      "tilt": 0.0,
+      "vx": 0.0,
+      "turn": 0.0,
+      "contact": false
+    },
+    "cmd": [
+      0.0,
+      0.0
+    ],
+    "mode": "idle",
+    "trace": [
+      {
+        "step": 1,
+        "reason": "已接管，等待新帧",
+        "cmd": [
+          0.0,
+          0.0
+        ],
+        "backend": ""
+      },
+      {
+        "step": 2,
+        "reason": "视觉模仿策略 · 靠近红色标志",
+        "cmd": [
+          0.06543810367584228,
+          0.38519986867904665
+        ],
+        "backend": "mini_vla"
+      },
+      {
+        "step": 431,
+        "reason": "标志已对准并停稳",
+        "cmd": [
+          0.0,
+          0.0
+        ],
+        "backend": "mini_vla"
+      }
+    ]
+  },
+  {
+    "engine": "quick",
+    "provider": "vla",
+    "fusion": false,
+    "form": "roll",
+    "steps": 491,
+    "pose": {
+      "t": 9.81999999999988,
+      "x": 1.3343935581231725,
+      "y": 0.32938325761276305,
+      "yaw": 0.26869539937734566,
+      "height": 0.1385,
+      "fallen": false,
+      "form": "roll",
+      "pan": 0.0,
+      "tilt": 0.0,
+      "vx": 0.0,
+      "turn": 0.0,
+      "contact": false
+    },
+    "cmd": [
+      0.0,
+      0.0
+    ],
+    "mode": "idle",
+    "trace": [
+      {
+        "step": 1,
+        "reason": "已接管，等待新帧",
+        "cmd": [
+          0.0,
+          0.0
+        ],
+        "backend": ""
+      },
+      {
+        "step": 2,
+        "reason": "视觉模仿策略 · 靠近红色标志",
+        "cmd": [
+          0.048067623376846315,
+          0.3846209615468979
+        ],
+        "backend": "mini_vla"
+      },
+      {
+        "step": 491,
+        "reason": "标志已对准并停稳",
+        "cmd": [
+          0.0,
+          0.0
+        ],
+        "backend": "mini_vla"
+      }
+    ]
+  }
+]

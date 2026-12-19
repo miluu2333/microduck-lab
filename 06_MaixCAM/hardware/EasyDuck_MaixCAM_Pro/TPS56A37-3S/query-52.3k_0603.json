@@ -1,0 +1,41 @@
+[
+  {
+    "description": "电阻类型:薄膜电阻;阻值:52.3kΩ;精度:±0.1%;功率:100mW;工作电压:100V;温度系数:±25ppm/℃;",
+    "footprintName": "R0603",
+    "lcsc": "C47116067",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "RESI(开步睿思)",
+    "manufacturerId": "PTFR0603B52K3P9",
+    "name": "PTFR0603B52K3P9",
+    "score": 6,
+    "symbolName": "PTFR0603B52K3P9",
+    "uuid": "fb6eabeaf95148409d5dc653bbfdccea",
+    "value": "52.3kΩ"
+  },
+  {
+    "description": "电阻类型:薄膜电阻;阻值:52.3kΩ;精度:±0.5%;功率:100mW;工作电压:75V;温度系数:±25ppm/℃;",
+    "footprintName": "R0603",
+    "lcsc": "C862758",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "YAGEO(国巨)",
+    "manufacturerId": "RT0603DRD0752K3L",
+    "name": "RT0603DRD0752K3L",
+    "score": 6,
+    "symbolName": "RT0603DRD0752K3L",
+    "uuid": "05630052a2394e8cb659444ebdab17a6",
+    "value": "52.3kΩ"
+  },
+  {
+    "description": "电阻类型:厚膜电阻;阻值:52.3kΩ;精度:±1%;功率:100mW;最大工作电压:75V;温度系数:±100ppm/℃;",
+    "footprintName": "R0603",
+    "lcsc": "C303855",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "manufacturerId": "0603SAF5232T5E",
+    "name": "0603SAF5232T5E",
+    "score": 6,
+    "symbolName": "0603SAF5232T5E",
+    "uuid": "9b09342a02e34cc081c8b705f5346fd2",
+    "value": "52.3kΩ"
+  }
+]

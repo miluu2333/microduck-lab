@@ -1,0 +1,94 @@
+{
+  "checkpoint": "/mnt/d/资料/MicroDuck/04_预训练策略/velstand.onnx",
+  "seed": 1907,
+  "tests": {
+    "stand@0.27": {
+      "trials": 6,
+      "completed": 6,
+      "duration_s": 3.96,
+      "mean_tracked_s": 3.9599997997283936,
+      "joint_rmse_deg": 0.24834837019443512,
+      "xy_rmse_cm": 0.098018117249012,
+      "height_terminations": 0,
+      "tilt_terminations": 0,
+      "errors_are_pre_failure": true
+    },
+    "stand@0.40": {
+      "trials": 6,
+      "completed": 6,
+      "duration_s": 3.96,
+      "mean_tracked_s": 3.9599997997283936,
+      "joint_rmse_deg": 0.2377549707889557,
+      "xy_rmse_cm": 0.10004348307847977,
+      "height_terminations": 0,
+      "tilt_terminations": 0,
+      "errors_are_pre_failure": true
+    },
+    "walk_slow@0.27": {
+      "trials": 6,
+      "completed": 6,
+      "duration_s": 7.96,
+      "mean_tracked_s": 7.960000038146973,
+      "joint_rmse_deg": 7.796570301055908,
+      "xy_rmse_cm": 22.484643936157227,
+      "height_terminations": 0,
+      "tilt_terminations": 0,
+      "errors_are_pre_failure": true
+    },
+    "walk_slow@0.40": {
+      "trials": 6,
+      "completed": 6,
+      "duration_s": 7.96,
+      "mean_tracked_s": 7.960000038146973,
+      "joint_rmse_deg": 6.888910293579102,
+      "xy_rmse_cm": 7.7681169509887695,
+      "height_terminations": 0,
+      "tilt_terminations": 0,
+      "errors_are_pre_failure": true
+    },
+    "turn_left@0.27": {
+      "trials": 6,
+      "completed": 6,
+      "duration_s": 7.96,
+      "mean_tracked_s": 7.960000038146973,
+      "joint_rmse_deg": 8.112786293029785,
+      "xy_rmse_cm": 20.413599014282227,
+      "height_terminations": 0,
+      "tilt_terminations": 0,
+      "errors_are_pre_failure": true
+    },
+    "turn_left@0.40": {
+      "trials": 6,
+      "completed": 6,
+      "duration_s": 7.96,
+      "mean_tracked_s": 7.960000038146973,
+      "joint_rmse_deg": 6.586074352264404,
+      "xy_rmse_cm": 19.693002700805664,
+      "height_terminations": 0,
+      "tilt_terminations": 0,
+      "errors_are_pre_failure": true
+    },
+    "turn_right@0.27": {
+      "trials": 6,
+      "completed": 6,
+      "duration_s": 7.96,
+      "mean_tracked_s": 7.960000038146973,
+      "joint_rmse_deg": 8.248360633850098,
+      "xy_rmse_cm": 20.1267032623291,
+      "height_terminations": 0,
+      "tilt_terminations": 0,
+      "errors_are_pre_failure": true
+    },
+    "turn_right@0.40": {
+      "trials": 6,
+      "completed": 6,
+      "duration_s": 7.96,
+      "mean_tracked_s": 7.960000038146973,
+      "joint_rmse_deg": 6.9506916999816895,
+      "xy_rmse_cm": 8.949045181274414,
+      "height_terminations": 0,
+      "tilt_terminations": 0,
+      "errors_are_pre_failure": true
+    }
+  }
+}

@@ -1,0 +1,962 @@
+[
+  {
+    "file": "Huihui_Desktop_red_marker_0_-3.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": -3,
+    "text": "寻找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Huihui_Desktop_red_marker_0_-1.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": -1,
+    "text": "寻找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Huihui_Desktop_red_marker_0_0.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 0,
+    "text": "寻找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Huihui_Desktop_red_marker_0_1.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 1,
+    "text": "寻找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Huihui_Desktop_red_marker_0_3.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 3,
+    "text": "寻找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Huihui_Desktop_red_marker_1_-3.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": -3,
+    "text": "找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Huihui_Desktop_red_marker_1_-1.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": -1,
+    "text": "找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Huihui_Desktop_red_marker_1_0.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 0,
+    "text": "找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Huihui_Desktop_red_marker_1_1.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 1,
+    "text": "找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Huihui_Desktop_red_marker_1_3.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 3,
+    "text": "找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Huihui_Desktop_stop_0_-3.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": -3,
+    "text": "停止",
+    "label": "stop"
+  },
+  {
+    "file": "Huihui_Desktop_stop_0_-1.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": -1,
+    "text": "停止",
+    "label": "stop"
+  },
+  {
+    "file": "Huihui_Desktop_stop_0_0.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 0,
+    "text": "停止",
+    "label": "stop"
+  },
+  {
+    "file": "Huihui_Desktop_stop_0_1.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 1,
+    "text": "停止",
+    "label": "stop"
+  },
+  {
+    "file": "Huihui_Desktop_stop_0_3.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 3,
+    "text": "停止",
+    "label": "stop"
+  },
+  {
+    "file": "Huihui_Desktop_stop_1_-3.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": -3,
+    "text": "停止探索",
+    "label": "stop"
+  },
+  {
+    "file": "Huihui_Desktop_stop_1_-1.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": -1,
+    "text": "停止探索",
+    "label": "stop"
+  },
+  {
+    "file": "Huihui_Desktop_stop_1_0.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 0,
+    "text": "停止探索",
+    "label": "stop"
+  },
+  {
+    "file": "Huihui_Desktop_stop_1_1.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 1,
+    "text": "停止探索",
+    "label": "stop"
+  },
+  {
+    "file": "Huihui_Desktop_stop_1_3.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 3,
+    "text": "停止探索",
+    "label": "stop"
+  },
+  {
+    "file": "Huihui_Desktop_status_0_-3.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": -3,
+    "text": "查询状态",
+    "label": "status"
+  },
+  {
+    "file": "Huihui_Desktop_status_0_-1.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": -1,
+    "text": "查询状态",
+    "label": "status"
+  },
+  {
+    "file": "Huihui_Desktop_status_0_0.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 0,
+    "text": "查询状态",
+    "label": "status"
+  },
+  {
+    "file": "Huihui_Desktop_status_0_1.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 1,
+    "text": "查询状态",
+    "label": "status"
+  },
+  {
+    "file": "Huihui_Desktop_status_0_3.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 3,
+    "text": "查询状态",
+    "label": "status"
+  },
+  {
+    "file": "Huihui_Desktop_status_1_-3.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": -3,
+    "text": "报告状态",
+    "label": "status"
+  },
+  {
+    "file": "Huihui_Desktop_status_1_-1.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": -1,
+    "text": "报告状态",
+    "label": "status"
+  },
+  {
+    "file": "Huihui_Desktop_status_1_0.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 0,
+    "text": "报告状态",
+    "label": "status"
+  },
+  {
+    "file": "Huihui_Desktop_status_1_1.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 1,
+    "text": "报告状态",
+    "label": "status"
+  },
+  {
+    "file": "Huihui_Desktop_status_1_3.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 3,
+    "text": "报告状态",
+    "label": "status"
+  },
+  {
+    "file": "Huihui_Desktop_reject_0_0.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 0,
+    "text": "不要找红色标志",
+    "label": "reject"
+  },
+  {
+    "file": "Huihui_Desktop_reject_1_0.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 0,
+    "text": "今天下雨",
+    "label": "reject"
+  },
+  {
+    "file": "Huihui_Desktop_reject_2_0.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 0,
+    "text": "不要停止探索",
+    "label": "reject"
+  },
+  {
+    "file": "Huihui_Desktop_reject_3_0.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 0,
+    "text": "检查蓝色标志",
+    "label": "reject"
+  },
+  {
+    "file": "Huihui_Desktop_reject_4_0.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 0,
+    "text": "如果我说停止怎么办",
+    "label": "reject"
+  },
+  {
+    "file": "Huihui_Desktop_reject_5_0.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 0,
+    "text": "取消寻找红色标志",
+    "label": "reject"
+  },
+  {
+    "file": "Huihui_Desktop_reject_6_0.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 0,
+    "text": "我要回家",
+    "label": "reject"
+  },
+  {
+    "file": "Huihui_Desktop_reject_7_0.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 0,
+    "text": "不要查询状态",
+    "label": "reject"
+  },
+  {
+    "file": "Huihui_Desktop_reject_8_0.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 0,
+    "text": "请解释寻找红色标志",
+    "label": "reject"
+  },
+  {
+    "file": "Huihui_Desktop_reject_9_0.wav",
+    "speaker": "Huihui Desktop",
+    "split": "train",
+    "rate": 0,
+    "text": "你找到红色标志了吗",
+    "label": "reject"
+  },
+  {
+    "file": "Kangkang_red_marker_0_-3.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": -3,
+    "text": "寻找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Kangkang_red_marker_0_-1.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": -1,
+    "text": "寻找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Kangkang_red_marker_0_0.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 0,
+    "text": "寻找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Kangkang_red_marker_0_1.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 1,
+    "text": "寻找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Kangkang_red_marker_0_3.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 3,
+    "text": "寻找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Kangkang_red_marker_1_-3.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": -3,
+    "text": "找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Kangkang_red_marker_1_-1.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": -1,
+    "text": "找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Kangkang_red_marker_1_0.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 0,
+    "text": "找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Kangkang_red_marker_1_1.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 1,
+    "text": "找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Kangkang_red_marker_1_3.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 3,
+    "text": "找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Kangkang_stop_0_-3.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": -3,
+    "text": "停止",
+    "label": "stop"
+  },
+  {
+    "file": "Kangkang_stop_0_-1.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": -1,
+    "text": "停止",
+    "label": "stop"
+  },
+  {
+    "file": "Kangkang_stop_0_0.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 0,
+    "text": "停止",
+    "label": "stop"
+  },
+  {
+    "file": "Kangkang_stop_0_1.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 1,
+    "text": "停止",
+    "label": "stop"
+  },
+  {
+    "file": "Kangkang_stop_0_3.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 3,
+    "text": "停止",
+    "label": "stop"
+  },
+  {
+    "file": "Kangkang_stop_1_-3.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": -3,
+    "text": "停止探索",
+    "label": "stop"
+  },
+  {
+    "file": "Kangkang_stop_1_-1.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": -1,
+    "text": "停止探索",
+    "label": "stop"
+  },
+  {
+    "file": "Kangkang_stop_1_0.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 0,
+    "text": "停止探索",
+    "label": "stop"
+  },
+  {
+    "file": "Kangkang_stop_1_1.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 1,
+    "text": "停止探索",
+    "label": "stop"
+  },
+  {
+    "file": "Kangkang_stop_1_3.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 3,
+    "text": "停止探索",
+    "label": "stop"
+  },
+  {
+    "file": "Kangkang_status_0_-3.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": -3,
+    "text": "查询状态",
+    "label": "status"
+  },
+  {
+    "file": "Kangkang_status_0_-1.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": -1,
+    "text": "查询状态",
+    "label": "status"
+  },
+  {
+    "file": "Kangkang_status_0_0.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 0,
+    "text": "查询状态",
+    "label": "status"
+  },
+  {
+    "file": "Kangkang_status_0_1.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 1,
+    "text": "查询状态",
+    "label": "status"
+  },
+  {
+    "file": "Kangkang_status_0_3.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 3,
+    "text": "查询状态",
+    "label": "status"
+  },
+  {
+    "file": "Kangkang_status_1_-3.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": -3,
+    "text": "报告状态",
+    "label": "status"
+  },
+  {
+    "file": "Kangkang_status_1_-1.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": -1,
+    "text": "报告状态",
+    "label": "status"
+  },
+  {
+    "file": "Kangkang_status_1_0.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 0,
+    "text": "报告状态",
+    "label": "status"
+  },
+  {
+    "file": "Kangkang_status_1_1.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 1,
+    "text": "报告状态",
+    "label": "status"
+  },
+  {
+    "file": "Kangkang_status_1_3.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 3,
+    "text": "报告状态",
+    "label": "status"
+  },
+  {
+    "file": "Kangkang_reject_0_0.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 0,
+    "text": "不要找红色标志",
+    "label": "reject"
+  },
+  {
+    "file": "Kangkang_reject_1_0.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 0,
+    "text": "今天下雨",
+    "label": "reject"
+  },
+  {
+    "file": "Kangkang_reject_2_0.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 0,
+    "text": "不要停止探索",
+    "label": "reject"
+  },
+  {
+    "file": "Kangkang_reject_3_0.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 0,
+    "text": "检查蓝色标志",
+    "label": "reject"
+  },
+  {
+    "file": "Kangkang_reject_4_0.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 0,
+    "text": "如果我说停止怎么办",
+    "label": "reject"
+  },
+  {
+    "file": "Kangkang_reject_5_0.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 0,
+    "text": "取消寻找红色标志",
+    "label": "reject"
+  },
+  {
+    "file": "Kangkang_reject_6_0.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 0,
+    "text": "我要回家",
+    "label": "reject"
+  },
+  {
+    "file": "Kangkang_reject_7_0.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 0,
+    "text": "不要查询状态",
+    "label": "reject"
+  },
+  {
+    "file": "Kangkang_reject_8_0.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 0,
+    "text": "请解释寻找红色标志",
+    "label": "reject"
+  },
+  {
+    "file": "Kangkang_reject_9_0.wav",
+    "speaker": "Kangkang",
+    "split": "train",
+    "rate": 0,
+    "text": "你找到红色标志了吗",
+    "label": "reject"
+  },
+  {
+    "file": "Yaoyao_red_marker_0_-3.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": -3,
+    "text": "寻找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Yaoyao_red_marker_0_-1.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": -1,
+    "text": "寻找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Yaoyao_red_marker_0_0.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 0,
+    "text": "寻找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Yaoyao_red_marker_0_1.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 1,
+    "text": "寻找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Yaoyao_red_marker_0_3.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 3,
+    "text": "寻找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Yaoyao_red_marker_1_-3.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": -3,
+    "text": "找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Yaoyao_red_marker_1_-1.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": -1,
+    "text": "找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Yaoyao_red_marker_1_0.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 0,
+    "text": "找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Yaoyao_red_marker_1_1.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 1,
+    "text": "找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Yaoyao_red_marker_1_3.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 3,
+    "text": "找红色标志",
+    "label": "red_marker"
+  },
+  {
+    "file": "Yaoyao_stop_0_-3.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": -3,
+    "text": "停止",
+    "label": "stop"
+  },
+  {
+    "file": "Yaoyao_stop_0_-1.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": -1,
+    "text": "停止",
+    "label": "stop"
+  },
+  {
+    "file": "Yaoyao_stop_0_0.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 0,
+    "text": "停止",
+    "label": "stop"
+  },
+  {
+    "file": "Yaoyao_stop_0_1.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 1,
+    "text": "停止",
+    "label": "stop"
+  },
+  {
+    "file": "Yaoyao_stop_0_3.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 3,
+    "text": "停止",
+    "label": "stop"
+  },
+  {
+    "file": "Yaoyao_stop_1_-3.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": -3,
+    "text": "停止探索",
+    "label": "stop"
+  },
+  {
+    "file": "Yaoyao_stop_1_-1.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": -1,
+    "text": "停止探索",
+    "label": "stop"
+  },
+  {
+    "file": "Yaoyao_stop_1_0.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 0,
+    "text": "停止探索",
+    "label": "stop"
+  },
+  {
+    "file": "Yaoyao_stop_1_1.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 1,
+    "text": "停止探索",
+    "label": "stop"
+  },
+  {
+    "file": "Yaoyao_stop_1_3.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 3,
+    "text": "停止探索",
+    "label": "stop"
+  },
+  {
+    "file": "Yaoyao_status_0_-3.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": -3,
+    "text": "查询状态",
+    "label": "status"
+  },
+  {
+    "file": "Yaoyao_status_0_-1.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": -1,
+    "text": "查询状态",
+    "label": "status"
+  },
+  {
+    "file": "Yaoyao_status_0_0.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 0,
+    "text": "查询状态",
+    "label": "status"
+  },
+  {
+    "file": "Yaoyao_status_0_1.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 1,
+    "text": "查询状态",
+    "label": "status"
+  },
+  {
+    "file": "Yaoyao_status_0_3.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 3,
+    "text": "查询状态",
+    "label": "status"
+  },
+  {
+    "file": "Yaoyao_status_1_-3.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": -3,
+    "text": "报告状态",
+    "label": "status"
+  },
+  {
+    "file": "Yaoyao_status_1_-1.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": -1,
+    "text": "报告状态",
+    "label": "status"
+  },
+  {
+    "file": "Yaoyao_status_1_0.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 0,
+    "text": "报告状态",
+    "label": "status"
+  },
+  {
+    "file": "Yaoyao_status_1_1.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 1,
+    "text": "报告状态",
+    "label": "status"
+  },
+  {
+    "file": "Yaoyao_status_1_3.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 3,
+    "text": "报告状态",
+    "label": "status"
+  },
+  {
+    "file": "Yaoyao_reject_0_0.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 0,
+    "text": "不要找红色标志",
+    "label": "reject"
+  },
+  {
+    "file": "Yaoyao_reject_1_0.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 0,
+    "text": "今天下雨",
+    "label": "reject"
+  },
+  {
+    "file": "Yaoyao_reject_2_0.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 0,
+    "text": "不要停止探索",
+    "label": "reject"
+  },
+  {
+    "file": "Yaoyao_reject_3_0.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 0,
+    "text": "检查蓝色标志",
+    "label": "reject"
+  },
+  {
+    "file": "Yaoyao_reject_4_0.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 0,
+    "text": "如果我说停止怎么办",
+    "label": "reject"
+  },
+  {
+    "file": "Yaoyao_reject_5_0.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 0,
+    "text": "取消寻找红色标志",
+    "label": "reject"
+  },
+  {
+    "file": "Yaoyao_reject_6_0.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 0,
+    "text": "我要回家",
+    "label": "reject"
+  },
+  {
+    "file": "Yaoyao_reject_7_0.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 0,
+    "text": "不要查询状态",
+    "label": "reject"
+  },
+  {
+    "file": "Yaoyao_reject_8_0.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 0,
+    "text": "请解释寻找红色标志",
+    "label": "reject"
+  },
+  {
+    "file": "Yaoyao_reject_9_0.wav",
+    "speaker": "Yaoyao",
+    "split": "test",
+    "rate": 0,
+    "text": "你找到红色标志了吗",
+    "label": "reject"
+  }
+]

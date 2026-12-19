@@ -1,0 +1,430 @@
+{
+  "mode": "equal",
+  "weights_g": {
+    "MainPCB": 15,
+    "ExtensionPCB": 17,
+    "FanEnvelope": 5
+  },
+  "sha256": {
+    "locomotion.py": "ea6796b050d22085d2b9c197737718522cab403387215113219adf4d14d05d52",
+    "senses.py": "e885819ee53acd057c7adfb40629e87b677c936c77aba378d8e72441bb70a80f",
+    "arena.py": "5bed72bd61141d87fceebe1c55a0ac41b85889aa983fa8283a9351fc8f1c1edb"
+  },
+  "mujoco": "4.0.1",
+  "trials": {
+    "walk": {
+      "old": {
+        "total_g": 779.2431799999999,
+        "trunk_g": 261.224,
+        "com_mm": [
+          -6.5541288636191295,
+          -0.01514274919688253,
+          137.86122580835752
+        ],
+        "trunk_local_mm": [
+          -34.8166,
+          -0.028034999999999997,
+          3.83931
+        ],
+        "principal_kg_m2": [
+          0.000295906,
+          0.000256665,
+          0.000154836
+        ],
+        "start_pose": [
+          0.0,
+          0.0,
+          0.12,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nactuators": 14,
+        "turn": [
+          {
+            "form": "walk",
+            "vin": 6.0,
+            "wz": 0.55,
+            "target_deg": 94.5,
+            "at_05": 14.4,
+            "at_1": 24.0,
+            "at_2": 55.1,
+            "at_3": 91.0,
+            "shift_mm": 74.8,
+            "release_deg": 7.3,
+            "peak_shift_mm": 90.1,
+            "fallen": false
+          },
+          {
+            "form": "walk",
+            "vin": 6.0,
+            "wz": -0.55,
+            "target_deg": -94.5,
+            "at_05": -12.9,
+            "at_1": -22.0,
+            "at_2": -68.9,
+            "at_3": -86.7,
+            "shift_mm": 66.5,
+            "release_deg": 0.7,
+            "peak_shift_mm": 67.1,
+            "fallen": false
+          },
+          {
+            "form": "walk",
+            "vin": 6.0,
+            "wz": 0.3,
+            "target_deg": 51.6,
+            "at_05": 7.5,
+            "at_1": 14.6,
+            "at_2": 24.7,
+            "at_3": 39.1,
+            "shift_mm": 9.5,
+            "release_deg": 10.6,
+            "peak_shift_mm": 83.4,
+            "fallen": false
+          },
+          {
+            "form": "walk",
+            "vin": 6.0,
+            "wz": -0.3,
+            "target_deg": -51.6,
+            "at_05": -7.1,
+            "at_1": -13.1,
+            "at_2": -23.1,
+            "at_3": -43.1,
+            "shift_mm": 28.5,
+            "release_deg": -3.2,
+            "peak_shift_mm": 41.6,
+            "fallen": false
+          }
+        ],
+        "line": {
+          "outcome": "lap",
+          "t_s": 30.0,
+          "heading_rad": 6.3802,
+          "max_mm": 128.2,
+          "rms_mm": 51.95
+        }
+      },
+      "new": {
+        "total_g": 779.2431799999999,
+        "trunk_g": 261.224,
+        "com_mm": [
+          -6.922989647232277,
+          0.046317528196882556,
+          137.8705098198647
+        ],
+        "trunk_local_mm": [
+          -35.916928645147465,
+          0.15530382797905234,
+          3.867004632384466
+        ],
+        "principal_kg_m2": [
+          0.00032207718127113177,
+          0.0002828604913107898,
+          0.00015535765741848097
+        ],
+        "start_pose": [
+          0.0,
+          0.0,
+          0.12,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nactuators": 14,
+        "turn": [
+          {
+            "form": "walk",
+            "vin": 6.0,
+            "wz": 0.55,
+            "target_deg": 94.5,
+            "at_05": 14.4,
+            "at_1": 23.9,
+            "at_2": 59.4,
+            "at_3": 84.9,
+            "shift_mm": 41.7,
+            "release_deg": 2.3,
+            "peak_shift_mm": 50.1,
+            "fallen": false
+          },
+          {
+            "form": "walk",
+            "vin": 6.0,
+            "wz": -0.55,
+            "target_deg": -94.5,
+            "at_05": -12.8,
+            "at_1": -22.2,
+            "at_2": -67.0,
+            "at_3": -86.4,
+            "shift_mm": 67.6,
+            "release_deg": 7.1,
+            "peak_shift_mm": 73.9,
+            "fallen": false
+          },
+          {
+            "form": "walk",
+            "vin": 6.0,
+            "wz": 0.3,
+            "target_deg": 51.6,
+            "at_05": 7.4,
+            "at_1": 14.6,
+            "at_2": 24.7,
+            "at_3": 39.0,
+            "shift_mm": 13.5,
+            "release_deg": 6.8,
+            "peak_shift_mm": 62.8,
+            "fallen": false
+          },
+          {
+            "form": "walk",
+            "vin": 6.0,
+            "wz": -0.3,
+            "target_deg": -51.6,
+            "at_05": -7.0,
+            "at_1": -12.9,
+            "at_2": -23.1,
+            "at_3": -37.4,
+            "shift_mm": 58.8,
+            "release_deg": 0.6,
+            "peak_shift_mm": 80.1,
+            "fallen": false
+          }
+        ],
+        "line": {
+          "outcome": "lap",
+          "t_s": 30.5,
+          "heading_rad": 6.3313,
+          "max_mm": 132.43,
+          "rms_mm": 58.43
+        }
+      },
+      "delta": {
+        "com_delta_mm": [
+          -0.36886078361314745,
+          0.061460277393765084,
+          0.009284011507190826
+        ],
+        "trunk_delta_mm": [
+          -1.1003286451474636,
+          0.18333882797905235,
+          0.02769463238446601
+        ],
+        "inertia_pct": [
+          8.84442399651637,
+          10.206101849021021,
+          0.3369096453544218
+        ]
+      }
+    },
+    "roll": {
+      "old": {
+        "total_g": 778.82962,
+        "trunk_g": 261.224,
+        "com_mm": [
+          -6.506078505986991,
+          -0.02296449351293226,
+          155.9606639047813
+        ],
+        "trunk_local_mm": [
+          -34.81657693702612,
+          -0.02803502876158801,
+          3.839308225454757
+        ],
+        "principal_kg_m2": [
+          0.00029590553182180806,
+          0.0002566645857879654,
+          0.0001548360657069989
+        ],
+        "start_pose": [
+          0.0,
+          0.0,
+          0.1385,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nactuators": 14,
+        "turn": [
+          {
+            "form": "roll",
+            "vin": 6.0,
+            "wz": 0.55,
+            "target_deg": 94.5,
+            "at_05": 19.0,
+            "at_1": 31.5,
+            "at_2": 71.1,
+            "at_3": 91.6,
+            "shift_mm": 24.3,
+            "release_deg": -4.0,
+            "peak_shift_mm": 26.6,
+            "fallen": false
+          },
+          {
+            "form": "roll",
+            "vin": 6.0,
+            "wz": -0.55,
+            "target_deg": -94.5,
+            "at_05": -17.8,
+            "at_1": -30.8,
+            "at_2": -67.5,
+            "at_3": -97.4,
+            "shift_mm": 35.9,
+            "release_deg": -1.1,
+            "peak_shift_mm": 41.4,
+            "fallen": false
+          },
+          {
+            "form": "roll",
+            "vin": 6.0,
+            "wz": 0.3,
+            "target_deg": 51.6,
+            "at_05": 11.7,
+            "at_1": 16.7,
+            "at_2": 30.6,
+            "at_3": 47.3,
+            "shift_mm": 18.8,
+            "release_deg": -2.5,
+            "peak_shift_mm": 19.2,
+            "fallen": false
+          },
+          {
+            "form": "roll",
+            "vin": 6.0,
+            "wz": -0.3,
+            "target_deg": -51.6,
+            "at_05": -12.4,
+            "at_1": -17.7,
+            "at_2": -29.2,
+            "at_3": -50.5,
+            "shift_mm": 21.1,
+            "release_deg": 0.7,
+            "peak_shift_mm": 22.1,
+            "fallen": false
+          }
+        ],
+        "line": {
+          "outcome": "lap",
+          "t_s": 54.9,
+          "heading_rad": 6.4682,
+          "max_mm": 119.13,
+          "rms_mm": 41.69
+        }
+      },
+      "new": {
+        "total_g": 778.82962,
+        "trunk_g": 261.224,
+        "com_mm": [
+          -6.875135155373284,
+          0.03852841940427244,
+          155.96995284611612
+        ],
+        "trunk_local_mm": [
+          -35.91690558217358,
+          0.15530379921746434,
+          3.8670028578392235
+        ],
+        "principal_kg_m2": [
+          0.0003220767254725228,
+          0.00028286009042325885,
+          0.0001553577239944298
+        ],
+        "start_pose": [
+          0.0,
+          0.0,
+          0.1385,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nactuators": 14,
+        "turn": [
+          {
+            "form": "roll",
+            "vin": 6.0,
+            "wz": 0.55,
+            "target_deg": 94.5,
+            "at_05": 18.8,
+            "at_1": 31.4,
+            "at_2": 70.9,
+            "at_3": 97.0,
+            "shift_mm": 30.6,
+            "release_deg": -0.9,
+            "peak_shift_mm": 32.9,
+            "fallen": false
+          },
+          {
+            "form": "roll",
+            "vin": 6.0,
+            "wz": -0.55,
+            "target_deg": -94.5,
+            "at_05": -15.9,
+            "at_1": -28.0,
+            "at_2": -61.4,
+            "at_3": -99.0,
+            "shift_mm": 37.3,
+            "release_deg": 0.9,
+            "peak_shift_mm": 37.9,
+            "fallen": false
+          },
+          {
+            "form": "roll",
+            "vin": 6.0,
+            "wz": 0.3,
+            "target_deg": 51.6,
+            "at_05": 11.5,
+            "at_1": 17.3,
+            "at_2": 30.6,
+            "at_3": 47.1,
+            "shift_mm": 19.0,
+            "release_deg": -2.3,
+            "peak_shift_mm": 20.3,
+            "fallen": false
+          },
+          {
+            "form": "roll",
+            "vin": 6.0,
+            "wz": -0.3,
+            "target_deg": -51.6,
+            "at_05": -12.1,
+            "at_1": -17.2,
+            "at_2": -30.4,
+            "at_3": -47.7,
+            "shift_mm": 21.0,
+            "release_deg": 3.5,
+            "peak_shift_mm": 21.1,
+            "fallen": false
+          }
+        ],
+        "line": {
+          "outcome": "lap",
+          "t_s": 51.4,
+          "heading_rad": 6.2368,
+          "max_mm": 86.43,
+          "rms_mm": 37.27
+        }
+      },
+      "delta": {
+        "com_delta_mm": [
+          -0.3690566493862937,
+          0.061492912917204705,
+          0.009288941334801848
+        ],
+        "trunk_delta_mm": [
+          -1.1003286451474565,
+          0.18333882797905235,
+          0.027694632384466455
+        ],
+        "inertia_pct": [
+          8.844442173684941,
+          10.206123511302767,
+          0.33691006358818054
+        ]
+      }
+    }
+  }
+}

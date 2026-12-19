@@ -1,0 +1,32 @@
+{
+  "length_m": 49.41554635873828,
+  "target_seconds": 24.70777317936914,
+  "approx_only": "point mass, centerline curvature, no acceleration or terrain limits; not a lap result",
+  "rows": [
+    {
+      "mu": 0.18,
+      "fraction_limited_below_2": 0.5844,
+      "average_with_3mps_cap": 1.5499409971096048
+    },
+    {
+      "mu": 0.22,
+      "fraction_limited_below_2": 0.564,
+      "average_with_3mps_cap": 1.680187328717145
+    },
+    {
+      "mu": 0.3,
+      "fraction_limited_below_2": 0.504,
+      "average_with_3mps_cap": 1.8942689164905455
+    },
+    {
+      "mu": 0.45,
+      "fraction_limited_below_2": 0.37,
+      "average_with_3mps_cap": 2.192970272349104
+    },
+    {
+      "mu": 0.6,
+      "fraction_limited_below_2": 0.2448,
+      "average_with_3mps_cap": 2.411179706683635
+    }
+  ]
+}

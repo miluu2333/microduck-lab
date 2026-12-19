@@ -1,0 +1,139 @@
+{
+  "activePages": [
+    {
+      "name": "MaixCAM H2-H3 · ToF预留",
+      "parentSchematicUuid": "e5cbce4be36ece02",
+      "uuid": "432d64cc00b9a43e"
+    },
+    {
+      "name": "HD1910M TTL",
+      "parentSchematicUuid": "e5cbce4be36ece02",
+      "uuid": "31f5d04248f75875"
+    },
+    {
+      "name": "外接 ToF · UART2 预留 · 磁吸 USB 电源",
+      "parentSchematicUuid": "e5cbce4be36ece02",
+      "uuid": "1f1beee7d10234d3"
+    },
+    {
+      "name": "7V4 左腿 · TPS56A37",
+      "parentSchematicUuid": "e5cbce4be36ece02",
+      "uuid": "16beb76fd48a74ce"
+    },
+    {
+      "name": "7V4 右腿 · TPS56A37",
+      "parentSchematicUuid": "e5cbce4be36ece02",
+      "uuid": "4700b65b0f49c798"
+    },
+    {
+      "name": "7V4 头颈 · TPS56A37",
+      "parentSchematicUuid": "e5cbce4be36ece02",
+      "uuid": "a36eb9afa6a79e0a"
+    }
+  ],
+  "nativeLdoPowerMarkerProof": {
+    "U2:1": {
+      "net": "GND",
+      "pin": [
+        255,
+        -265
+      ],
+      "marker": [
+        215,
+        -265
+      ]
+    },
+    "U2:2": {
+      "net": "+3V3_LOGIC",
+      "pin": [
+        255,
+        -255
+      ],
+      "marker": [
+        205,
+        -255
+      ]
+    },
+    "U2:3": {
+      "net": "MAG_5V_IN",
+      "pin": [
+        335,
+        -260
+      ],
+      "marker": [
+        365,
+        -260
+      ]
+    },
+    "C3:1": {
+      "net": "GND",
+      "pin": [
+        135,
+        -260
+      ],
+      "marker": [
+        110,
+        -260
+      ]
+    },
+    "C3:2": {
+      "net": "MAG_5V_IN",
+      "pin": [
+        175,
+        -260
+      ],
+      "marker": [
+        195,
+        -260
+      ]
+    },
+    "C4:1": {
+      "net": "GND",
+      "pin": [
+        415,
+        -260
+      ],
+      "marker": [
+        385,
+        -260
+      ]
+    },
+    "C4:2": {
+      "net": "+3V3_LOGIC",
+      "pin": [
+        455,
+        -260
+      ],
+      "marker": [
+        510,
+        -260
+      ]
+    }
+  },
+  "powerPagesBridgeCheck": {
+    "LEFT": {
+      "trees": 0,
+      "bridges": 0,
+      "orphans": 0,
+      "orphanFlags": 0,
+      "orphanTrees": 0,
+      "wireTreesTotal": 22
+    },
+    "RIGHT": {
+      "trees": 0,
+      "bridges": 0,
+      "orphans": 0,
+      "orphanFlags": 0,
+      "orphanTrees": 0,
+      "wireTreesTotal": 20
+    },
+    "HEAD": {
+      "trees": 0,
+      "bridges": 0,
+      "orphans": 0,
+      "orphanFlags": 0,
+      "orphanTrees": 0,
+      "wireTreesTotal": 19
+    }
+  }
+}

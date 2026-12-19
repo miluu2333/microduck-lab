@@ -1,0 +1,3196 @@
+[
+ {
+  "text": "%s",
+  "count": 39,
+  "calls": [
+   "ImGui::Text",
+   "ImGui::SetItemTooltip",
+   "ImGui::SetTooltip"
+  ],
+  "where": [
+   "\\app.cc:1465",
+   "\\app.cc:1649"
+  ]
+ },
+ {
+  "text": "##",
+  "count": 8,
+  "calls": [
+   "ImGui::InputText",
+   "ImGui::BeginCombo",
+   "ImGui::InputInt",
+   "ImGui::InputFloat",
+   "ImGui::InputDouble",
+   "ImGui::InputScalarN"
+  ],
+  "where": [
+   "\\ux\\imgui_widgets.h:326",
+   "\\ux\\imgui_widgets.h:367"
+  ]
+ },
+ {
+  "text": "Help",
+  "count": 4,
+  "calls": [
+   "ImGui::Begin",
+   "ImGui::Text",
+   "ImGui::BeginMenu",
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:1368",
+   "\\app.cc:1920"
+  ]
+ },
+ {
+  "text": "Profiler",
+  "count": 4,
+  "calls": [
+   "ImGui::Begin",
+   "ImGui::Text",
+   "ImGui::MenuItem",
+   "ImGui::DockBuilderDockWindow"
+  ],
+  "where": [
+   "\\app.cc:1319",
+   "\\app.cc:1922"
+  ]
+ },
+ {
+  "text": "%d",
+  "count": 3,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1466",
+   "\\ux\\gui.cc:2177"
+  ]
+ },
+ {
+  "text": "Camera",
+  "count": 3,
+  "calls": [
+   "ImGui::SeparatorText",
+   "ImGui::Text",
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\app.cc:1936",
+   "\\app.cc:2004"
+  ]
+ },
+ {
+  "text": "Center of Mass",
+  "count": 3,
+  "calls": [
+   "ImGui::CalcTextSize",
+   "ImGui::Text",
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\app.cc:1910",
+   "\\app.cc:2005"
+  ]
+ },
+ {
+  "text": "Console",
+  "count": 3,
+  "calls": [
+   "ImGui::Begin",
+   "ImGui::MenuItem",
+   "ImGui::DockBuilderDockWindow"
+  ],
+  "where": [
+   "\\app.cc:1327",
+   "\\app.cc:2286"
+  ]
+ },
+ {
+  "text": "Could not initialize COM.",
+  "count": 3,
+  "calls": [
+   "SetError"
+  ],
+  "where": [
+   "\\ux\\file_dialog_win.cc:212",
+   "\\ux\\file_dialog_win.cc:222"
+  ]
+ },
+ {
+  "text": "FileDialog",
+  "count": 3,
+  "calls": [
+   "ImGui::BeginPopupModal",
+   "ImGui::IsPopupOpen",
+   "ImGui::OpenPopup"
+  ],
+  "where": [
+   "\\app.cc:2373",
+   "\\app.cc:2420"
+  ]
+ },
+ {
+  "text": "Inertia",
+  "count": 3,
+  "calls": [
+   "ImGui::Text",
+   "ImGui::SliderInt",
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\app.cc:2011",
+   "\\ux\\gui.cc:1682"
+  ]
+ },
+ {
+  "text": "Inspector",
+  "count": 3,
+  "calls": [
+   "ImGui::Begin",
+   "ImGui::MenuItem",
+   "ImGui::DockBuilderDockWindow"
+  ],
+  "where": [
+   "\\app.cc:1305",
+   "\\app.cc:2250"
+  ]
+ },
+ {
+  "text": "Light",
+  "count": 3,
+  "calls": [
+   "ImGui::Text",
+   "ImGui::MenuItem",
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\app.cc:2014",
+   "\\ux\\gui.cc:960"
+  ]
+ },
+ {
+  "text": "Options",
+  "count": 3,
+  "calls": [
+   "ImGui::Begin",
+   "ImGui::MenuItem",
+   "ImGui::DockBuilderDockWindow"
+  ],
+  "where": [
+   "\\app.cc:1293",
+   "\\app.cc:2247"
+  ]
+ },
+ {
+  "text": "Plugins",
+  "count": 3,
+  "calls": [
+   "ImGui::BeginMenu"
+  ],
+  "where": [
+   "\\app.cc:1489",
+   "\\app.cc:1509"
+  ]
+ },
+ {
+  "text": "Simulation",
+  "count": 3,
+  "calls": [
+   "ImGui::SeparatorText",
+   "ImGui::BeginMenu",
+   "SectionHeader"
+  ],
+  "where": [
+   "\\app.cc:1928",
+   "\\app.cc:2183"
+  ]
+ },
+ {
+  "text": "Value",
+  "count": 3,
+  "calls": [
+   "ImGui::TableSetupColumn",
+   "ImGui::InputText"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1446",
+   "\\ux\\gui.cc:1511"
+  ]
+ },
+ {
+  "text": "##PipCamera",
+  "count": 2,
+  "calls": [
+   "ImGui::BeginCombo"
+  ],
+  "where": [
+   "\\ux\\picture_gui.cc:47",
+   "\\ux\\picture_gui.cc:120"
+  ]
+ },
+ {
+  "text": "%.3f",
+  "count": 2,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:2164",
+   "\\ux\\gui.cc:2170"
+  ]
+ },
+ {
+  "text": "%f",
+  "count": 2,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\imgui_widgets.h:405",
+   "\\ux\\imgui_widgets.h:413"
+  ]
+ },
+ {
+  "text": "(%d)",
+  "count": 2,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1766",
+   "\\app.cc:1889"
+  ]
+ },
+ {
+  "text": "Actuator",
+  "count": 2,
+  "calls": [
+   "ImGui::Text",
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\app.cc:2001",
+   "\\ux\\gui.cc:1740"
+  ]
+ },
+ {
+  "text": "Auto Connect",
+  "count": 2,
+  "calls": [
+   "ImGui::Text",
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\app.cc:2002",
+   "\\ux\\gui.cc:1747"
+  ]
+ },
+ {
+  "text": "Body Tree",
+  "count": 2,
+  "calls": [
+   "ImGui::Text",
+   "SectionHeader"
+  ],
+  "where": [
+   "\\app.cc:2003",
+   "\\ux\\gui_spec.cc:228"
+  ]
+ },
+ {
+  "text": "BodyAddChild",
+  "count": 2,
+  "calls": [
+   "ImGui::OpenPopupOnItemClick",
+   "ImGui::BeginPopupContextItem"
+  ],
+  "where": [
+   "\\ux\\gui_spec.cc:95",
+   "\\ux\\gui_spec.cc:98"
+  ]
+ },
+ {
+  "text": "Clear",
+  "count": 2,
+  "calls": [
+   "ImGui::MenuItem",
+   "ImGui::Button"
+  ],
+  "where": [
+   "\\ux\\console.cc:253",
+   "\\ux\\object_launcher_plugin.cc:63"
+  ]
+ },
+ {
+  "text": "Constraint",
+  "count": 2,
+  "calls": [
+   "ImGui::Text",
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\app.cc:2006",
+   "\\ux\\gui.cc:1754"
+  ]
+ },
+ {
+  "text": "Contact Force",
+  "count": 2,
+  "calls": [
+   "ImGui::Text",
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\app.cc:2007",
+   "\\ux\\gui.cc:1749"
+  ]
+ },
+ {
+  "text": "Contact Point",
+  "count": 2,
+  "calls": [
+   "ImGui::Text",
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\app.cc:2008",
+   "\\ux\\gui.cc:1748"
+  ]
+ },
+ {
+  "text": "Could not create dialog.",
+  "count": 2,
+  "calls": [
+   "SetError"
+  ],
+  "where": [
+   "\\ux\\file_dialog_win.cc:141",
+   "\\ux\\file_dialog_win.cc:147"
+  ]
+ },
+ {
+  "text": "Dockspace",
+  "count": 2,
+  "calls": [
+   "ImGui::DockBuilderDockWindow",
+   "ImGui::Begin"
+  ],
+  "where": [
+   "\\ux\\gui.cc:288",
+   "\\ux\\gui.cc:321"
+  ]
+ },
+ {
+  "text": "Editor (\\xEF\\x83\\x83)",
+  "count": 2,
+  "calls": [
+   "ImGui::Begin",
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:1312",
+   "\\app.cc:2253"
+  ]
+ },
+ {
+  "text": "Explorer",
+  "count": 2,
+  "calls": [
+   "ImGui::Begin",
+   "ImGui::DockBuilderDockWindow"
+  ],
+  "where": [
+   "\\app.cc:1300",
+   "\\ux\\gui.cc:290"
+  ]
+ },
+ {
+  "text": "Filament",
+  "count": 2,
+  "calls": [
+   "ImGui::MenuItem",
+   "ImGui::Begin"
+  ],
+  "where": [
+   "\\app.cc:1490",
+   "\\app.cc:1498"
+  ]
+ },
+ {
+  "text": "File",
+  "count": 2,
+  "calls": [
+   "ImGui::BeginMenu",
+   "ImGui::Checkbox"
+  ],
+  "where": [
+   "\\app.cc:2147",
+   "\\ux\\console.cc:273"
+  ]
+ },
+ {
+  "text": "Flags",
+  "count": 2,
+  "calls": [
+   "ImGui::SeparatorText",
+   "SectionHeader"
+  ],
+  "where": [
+   "\\app.cc:1999",
+   "\\ux\\gui.cc:1599"
+  ]
+ },
+ {
+  "text": "Index",
+  "count": 2,
+  "calls": [
+   "ImGui::TableSetupColumn",
+   "ImGui::InputInt"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1444",
+   "\\ux\\gui.cc:1502"
+  ]
+ },
+ {
+  "text": "Info",
+  "count": 2,
+  "calls": [
+   "ImGui::Text",
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:1921",
+   "\\app.cc:2273"
+  ]
+ },
+ {
+  "text": "Joint",
+  "count": 2,
+  "calls": [
+   "ImGui::Text",
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\app.cc:2013",
+   "\\ux\\gui.cc:1739"
+  ]
+ },
+ {
+  "text": "Physics",
+  "count": 2,
+  "calls": [
+   "SectionHeader",
+   "ImGui::Button"
+  ],
+  "where": [
+   "\\app.cc:1570",
+   "\\ux\\gui.cc:1405"
+  ]
+ },
+ {
+  "text": "Picture-in-Picture",
+  "count": 2,
+  "calls": [
+   "ImGui::Begin",
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:1337",
+   "\\app.cc:2291"
+  ]
+ },
+ {
+  "text": "Range Finder",
+  "count": 2,
+  "calls": [
+   "ImGui::Text",
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\app.cc:2018",
+   "\\ux\\gui.cc:1753"
+  ]
+ },
+ {
+  "text": "Root",
+  "count": 2,
+  "calls": [
+   "ImGui::GetID"
+  ],
+  "where": [
+   "\\ux\\gui.cc:224",
+   "\\ux\\gui.cc:261"
+  ]
+ },
+ {
+  "text": "Solver",
+  "count": 2,
+  "calls": [
+   "ImGui::Combo",
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1546",
+   "\\ux\\gui.cc:2147"
+  ]
+ },
+ {
+  "text": "SpecAddElement",
+  "count": 2,
+  "calls": [
+   "ImGui::OpenPopupOnItemClick",
+   "ImGui::BeginPopupContextItem"
+  ],
+  "where": [
+   "\\app.cc:1835",
+   "\\app.cc:1837"
+  ]
+ },
+ {
+  "text": "State",
+  "count": 2,
+  "calls": [
+   "SectionHeader",
+   "ImGui::BeginTable"
+  ],
+  "where": [
+   "\\app.cc:1722",
+   "\\ux\\gui.cc:1439"
+  ]
+ },
+ {
+  "text": "StatusBar",
+  "count": 2,
+  "calls": [
+   "ImGui::Begin"
+  ],
+  "where": [
+   "\\app.cc:1286",
+   "\\ux\\gui.cc:351"
+  ]
+ },
+ {
+  "text": "Style Editor",
+  "count": 2,
+  "calls": [
+   "ImGui::Begin",
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:1480",
+   "\\app.cc:2346"
+  ]
+ },
+ {
+  "text": "Toggle Fullscreen",
+  "count": 2,
+  "calls": [
+   "ImGui::CalcTextSize",
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1908",
+   "\\app.cc:1923"
+  ]
+ },
+ {
+  "text": "ToolBar",
+  "count": 2,
+  "calls": [
+   "ImGui::Begin"
+  ],
+  "where": [
+   "\\app.cc:1275",
+   "\\ux\\gui.cc:339"
+  ]
+ },
+ {
+  "text": "Visualization",
+  "count": 2,
+  "calls": [
+   "SectionHeader",
+   "ImGui::SeparatorText"
+  ],
+  "where": [
+   "\\app.cc:1671",
+   "\\app.cc:1951"
+  ]
+ },
+ {
+  "text": "[%zu values]",
+  "count": 2,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\imgui_widgets.cc:307",
+   "\\ux\\imgui_widgets.cc:317"
+  ]
+ },
+ {
+  "text": "[empty]",
+  "count": 2,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\imgui_widgets.cc:305",
+   "\\ux\\imgui_widgets.cc:315"
+  ]
+ },
+ {
+  "text": "\\xE2\\x80\\x94",
+  "count": 2,
+  "calls": [
+   "ImGui::Selectable"
+  ],
+  "where": [
+   "\\app.cc:2207",
+   "\\ux\\gui.cc:877"
+  ]
+ },
+ {
+  "text": "labels",
+  "count": 2,
+  "calls": [
+   "ImGui::Begin",
+   "ImGui::BeginChild"
+  ],
+  "where": [
+   "\\ux\\imgui_widgets.cc:547",
+   "\\ux\\imgui_widgets.cc:548"
+  ]
+ },
+ {
+  "text": " + ",
+  "count": 1,
+  "calls": [
+   "ImGui::Button"
+  ],
+  "where": [
+   "\\app.cc:1834"
+  ]
+ },
+ {
+  "text": " Keyframe",
+  "count": 1,
+  "calls": [
+   "ImGui::CalcTextSize"
+  ],
+  "where": [
+   "\\ux\\gui.cc:744"
+  ]
+ },
+ {
+  "text": "##ActuatorGroupsTable",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginTable"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1626"
+  ]
+ },
+ {
+  "text": "##Camera",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginCombo"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1087"
+  ]
+ },
+ {
+  "text": "##CommonSignatures",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginTable"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1403"
+  ]
+ },
+ {
+  "text": "##ConsoleContext",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginPopupContextWindow"
+  ],
+  "where": [
+   "\\ux\\console.cc:252"
+  ]
+ },
+ {
+  "text": "##ConsoleTable",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginTable"
+  ],
+  "where": [
+   "\\ux\\console.cc:233"
+  ]
+ },
+ {
+  "text": "##Filename",
+  "count": 1,
+  "calls": [
+   "ImGui::InputText"
+  ],
+  "where": [
+   "\\ux\\file_dialog.cc:37"
+  ]
+ },
+ {
+  "text": "##Frame",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginCombo"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1018"
+  ]
+ },
+ {
+  "text": "##Gizmo",
+  "count": 1,
+  "calls": [
+   "ImGui::InvisibleButton"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1152"
+  ]
+ },
+ {
+  "text": "##Key",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginCombo"
+  ],
+  "where": [
+   "\\app.cc:2206"
+  ]
+ },
+ {
+  "text": "##Label",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginCombo"
+  ],
+  "where": [
+   "\\ux\\gui.cc:995"
+  ]
+ },
+ {
+  "text": "##ModelElementsTable",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginTable"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1772"
+  ]
+ },
+ {
+  "text": "##Overlay",
+  "count": 1,
+  "calls": [
+   "ImGui::Begin"
+  ],
+  "where": [
+   "\\app.cc:1462"
+  ]
+ },
+ {
+  "text": "##PhysicsFlagsTable",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginTable"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1600"
+  ]
+ },
+ {
+  "text": "##PipMode",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginCombo"
+  ],
+  "where": [
+   "\\ux\\picture_gui.cc:59"
+  ]
+ },
+ {
+  "text": "##PropertiesTable",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginTable"
+  ],
+  "where": [
+   "\\ux\\imgui_widgets.cc:124"
+  ]
+ },
+ {
+  "text": "##RenderFlagsTable",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginTable"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1784"
+  ]
+ },
+ {
+  "text": "##Scrubber",
+  "count": 1,
+  "calls": [
+   "ImGui::InvisibleButton"
+  ],
+  "where": [
+   "\\ux\\gui.cc:604"
+  ]
+ },
+ {
+  "text": "##SpecEditorHeader",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginTable"
+  ],
+  "where": [
+   "\\app.cc:1806"
+  ]
+ },
+ {
+  "text": "##Speed",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginCombo"
+  ],
+  "where": [
+   "\\ux\\gui.cc:424"
+  ]
+ },
+ {
+  "text": "##StateSignature",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginTable"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1389"
+  ]
+ },
+ {
+  "text": "##StatusBarTable",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginTable"
+  ],
+  "where": [
+   "\\app.cc:2123"
+  ]
+ },
+ {
+  "text": "##ToolBarTable",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginTable"
+  ],
+  "where": [
+   "\\app.cc:2062"
+  ]
+ },
+ {
+  "text": "##ViewGizmo",
+  "count": 1,
+  "calls": [
+   "ImGui::Begin"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1145"
+  ]
+ },
+ {
+  "text": "##empty",
+  "count": 1,
+  "calls": [
+   "ImGui::InvisibleButton"
+  ],
+  "where": [
+   "\\ux\\imgui_widgets.cc:401"
+  ]
+ },
+ {
+  "text": "##value",
+  "count": 1,
+  "calls": [
+   "ImGui::DragFloat"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1475"
+  ]
+ },
+ {
+  "text": "$spec$",
+  "count": 1,
+  "calls": [
+   "ImGui::PushID"
+  ],
+  "where": [
+   "\\ux\\gui_spec.cc:243"
+  ]
+ },
+ {
+  "text": "%-9.3f",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:2162"
+  ]
+ },
+ {
+  "text": "%.1f %.1f",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:2173"
+  ]
+ },
+ {
+  "text": "%.1f (%d it)",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:2165"
+  ]
+ },
+ {
+  "text": "%.1f%% of %s",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:2168"
+  ]
+ },
+ {
+  "text": "%.2f ms",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:2167"
+  ]
+ },
+ {
+  "text": "%0.1f",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:2166"
+  ]
+ },
+ {
+  "text": "%d (%d con)",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:2163"
+  ]
+ },
+ {
+  "text": "%lld",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\imgui_widgets.h:421"
+  ]
+ },
+ {
+  "text": "%s+-",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1967"
+  ]
+ },
+ {
+  "text": "%s+=",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1966"
+  ]
+ },
+ {
+  "text": "%s+A",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1980"
+  ]
+ },
+ {
+  "text": "%s+C",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1975"
+  ]
+ },
+ {
+  "text": "%s+L-Drag",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1989"
+  ]
+ },
+ {
+  "text": "%s+R-Dblclick",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1985"
+  ]
+ },
+ {
+  "text": "%s+R-Drag",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1990"
+  ]
+ },
+ {
+  "text": "%s[%d]",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1469"
+  ]
+ },
+ {
+  "text": "(%s)",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\imgui_widgets.cc:140"
+  ]
+ },
+ {
+  "text": "0-5",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1994"
+  ]
+ },
+ {
+  "text": "88.8 \\xC2\\xB5s",
+  "count": 1,
+  "calls": [
+   "ImGui::CalcTextSize"
+  ],
+  "where": [
+   "\\ux\\gui.cc:563"
+  ]
+ },
+ {
+  "text": "88.8 ms",
+  "count": 1,
+  "calls": [
+   "ImGui::CalcTextSize"
+  ],
+  "where": [
+   "\\ux\\gui.cc:563"
+  ]
+ },
+ {
+  "text": "Act. Negative",
+  "count": 1,
+  "calls": [
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1741"
+  ]
+ },
+ {
+  "text": "Act. Positive",
+  "count": 1,
+  "calls": [
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1742"
+  ]
+ },
+ {
+  "text": "Activation",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:2000"
+  ]
+ },
+ {
+  "text": "Active",
+  "count": 1,
+  "calls": [
+   "ImGui::Combo"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1660"
+  ]
+ },
+ {
+  "text": "Actuator Groups",
+  "count": 1,
+  "calls": [
+   "SectionHeader"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1625"
+  ]
+ },
+ {
+  "text": "Algorithmic Parameters",
+  "count": 1,
+  "calls": [
+   "SectionHeader"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1548"
+  ]
+ },
+ {
+  "text": "Align",
+  "count": 1,
+  "calls": [
+   "ImGui::Button"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1674"
+  ]
+ },
+ {
+  "text": "Align Camera",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1940"
+  ]
+ },
+ {
+  "text": "Ambient",
+  "count": 1,
+  "calls": [
+   "ImGui::ColorEdit3"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1661"
+  ]
+ },
+ {
+  "text": "Assets",
+  "count": 1,
+  "calls": [
+   "SectionHeader"
+  ],
+  "where": [
+   "\\ux\\gui_spec.cc:263"
+  ]
+ },
+ {
+  "text": "BV Active",
+  "count": 1,
+  "calls": [
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1759"
+  ]
+ },
+ {
+  "text": "Bksp",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1970"
+  ]
+ },
+ {
+  "text": "Bounding Vol.",
+  "count": 1,
+  "calls": [
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1758"
+  ]
+ },
+ {
+  "text": "CPU",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:2146"
+  ]
+ },
+ {
+  "text": "Cancel",
+  "count": 1,
+  "calls": [
+   "ImGui::Button"
+  ],
+  "where": [
+   "\\ux\\file_dialog.cc:45"
+  ]
+ },
+ {
+  "text": "Center Camera",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1944"
+  ]
+ },
+ {
+  "text": "Classic",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\ux\\gui.cc:972"
+  ]
+ },
+ {
+  "text": "Clear All",
+  "count": 1,
+  "calls": [
+   "ImGui::Button"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1905"
+  ]
+ },
+ {
+  "text": "Colors",
+  "count": 1,
+  "calls": [
+   "ImGui::TreeNodeEx"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1734"
+  ]
+ },
+ {
+  "text": "Compile and Reload",
+  "count": 1,
+  "calls": [
+   "ImGui::Button"
+  ],
+  "where": [
+   "\\app.cc:1828"
+  ]
+ },
+ {
+  "text": "Cone",
+  "count": 1,
+  "calls": [
+   "ImGui::Combo"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1540"
+  ]
+ },
+ {
+  "text": "Contact Friction",
+  "count": 1,
+  "calls": [
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1750"
+  ]
+ },
+ {
+  "text": "Contact Gap",
+  "count": 1,
+  "calls": [
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1752"
+  ]
+ },
+ {
+  "text": "Contact Override",
+  "count": 1,
+  "calls": [
+   "SectionHeader"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1617"
+  ]
+ },
+ {
+  "text": "Contact Split",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:2009"
+  ]
+ },
+ {
+  "text": "Contact Torque",
+  "count": 1,
+  "calls": [
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1751"
+  ]
+ },
+ {
+  "text": "Controls",
+  "count": 1,
+  "calls": [
+   "SectionHeader"
+  ],
+  "where": [
+   "\\app.cc:1698"
+  ]
+ },
+ {
+  "text": "ControlsGui",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginChild"
+  ],
+  "where": [
+   "\\app.cc:1697"
+  ]
+ },
+ {
+  "text": "Convex Hull",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:2010"
+  ]
+ },
+ {
+  "text": "Copy",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2227"
+  ]
+ },
+ {
+  "text": "Copy All",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\ux\\console.cc:256"
+  ]
+ },
+ {
+  "text": "Copy Keyframe",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1935"
+  ]
+ },
+ {
+  "text": "Could not get file path for selected.",
+  "count": 1,
+  "calls": [
+   "SetError"
+  ],
+  "where": [
+   "\\ux\\file_dialog_win.cc:157"
+  ]
+ },
+ {
+  "text": "Could not set path.",
+  "count": 1,
+  "calls": [
+   "SetError"
+  ],
+  "where": [
+   "\\ux\\file_dialog_win.cc:144"
+  ]
+ },
+ {
+  "text": "Crank Broken",
+  "count": 1,
+  "calls": [
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1756"
+  ]
+ },
+ {
+  "text": "Ctrl+R-Dblclick",
+  "count": 1,
+  "calls": [
+   "ImGui::CalcTextSize"
+  ],
+  "where": [
+   "\\app.cc:1909"
+  ]
+ },
+ {
+  "text": "Cycle Frames",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1952"
+  ]
+ },
+ {
+  "text": "Cycle Labels",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1953"
+  ]
+ },
+ {
+  "text": "Dark",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\ux\\gui.cc:966"
+  ]
+ },
+ {
+  "text": "Dblclick",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1987"
+  ]
+ },
+ {
+  "text": "Diffuse",
+  "count": 1,
+  "calls": [
+   "ImGui::ColorEdit3"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1662"
+  ]
+ },
+ {
+  "text": "Disable gravity and passive springs,\\n",
+  "count": 1,
+  "calls": [
+   "ImGui::SetItemTooltip"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1584"
+  ]
+ },
+ {
+  "text": "Editor",
+  "count": 1,
+  "calls": [
+   "ImGui::DockBuilderDockWindow"
+  ],
+  "where": [
+   "\\ux\\gui.cc:291"
+  ]
+ },
+ {
+  "text": "Elements",
+  "count": 1,
+  "calls": [
+   "SectionHeader"
+  ],
+  "where": [
+   "\\ux\\gui_spec.cc:246"
+  ]
+ },
+ {
+  "text": "Energy",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:2152"
+  ]
+ },
+ {
+  "text": "Esc",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1977"
+  ]
+ },
+ {
+  "text": "F1",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1960"
+  ]
+ },
+ {
+  "text": "F11",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1963"
+  ]
+ },
+ {
+  "text": "F2",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1961"
+  ]
+ },
+ {
+  "text": "F3",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1962"
+  ]
+ },
+ {
+  "text": "F6",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1992"
+  ]
+ },
+ {
+  "text": "F7",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1993"
+  ]
+ },
+ {
+  "text": "FPS",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:2148"
+  ]
+ },
+ {
+  "text": "Field",
+  "count": 1,
+  "calls": [
+   "ImGui::InputText"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1501"
+  ]
+ },
+ {
+  "text": "Filament OpenGL",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2301"
+  ]
+ },
+ {
+  "text": "Filament OpenGL Headless",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2305"
+  ]
+ },
+ {
+  "text": "Filament OpenGL Software",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2309"
+  ]
+ },
+ {
+  "text": "Filament Vulkan",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2313"
+  ]
+ },
+ {
+  "text": "Filament Vulkan Software",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2317"
+  ]
+ },
+ {
+  "text": "File dialog box show failed.",
+  "count": 1,
+  "calls": [
+   "SetError"
+  ],
+  "where": [
+   "\\ux\\file_dialog_win.cc:182"
+  ]
+ },
+ {
+  "text": "Filename",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\file_dialog.cc:34"
+  ]
+ },
+ {
+  "text": "Flex layer",
+  "count": 1,
+  "calls": [
+   "ImGui::SliderInt"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1656"
+  ]
+ },
+ {
+  "text": "Fog",
+  "count": 1,
+  "calls": [
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1735"
+  ]
+ },
+ {
+  "text": "Font Bigger",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1926"
+  ]
+ },
+ {
+  "text": "Font Smaller",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1927"
+  ]
+ },
+ {
+  "text": "Force",
+  "count": 1,
+  "calls": [
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1737"
+  ]
+ },
+ {
+  "text": "Free Camera",
+  "count": 1,
+  "calls": [
+   "SectionHeader"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1666"
+  ]
+ },
+ {
+  "text": "Frustum",
+  "count": 1,
+  "calls": [
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1757"
+  ]
+ },
+ {
+  "text": "Full Physics",
+  "count": 1,
+  "calls": [
+   "ImGui::Button"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1409"
+  ]
+ },
+ {
+  "text": "Full Screen",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2268"
+  ]
+ },
+ {
+  "text": "FwdInv",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:2155"
+  ]
+ },
+ {
+  "text": "GPU",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:2149"
+  ]
+ },
+ {
+  "text": "Geom Group",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1954"
+  ]
+ },
+ {
+  "text": "GetDisplayName for IShellItem failed.",
+  "count": 1,
+  "calls": [
+   "SetError"
+  ],
+  "where": [
+   "\\ux\\file_dialog_win.cc:164"
+  ]
+ },
+ {
+  "text": "GetOptions for IFileDialog failed.",
+  "count": 1,
+  "calls": [
+   "SetError"
+  ],
+  "where": [
+   "\\ux\\file_dialog_win.cc:238"
+  ]
+ },
+ {
+  "text": "Global",
+  "count": 1,
+  "calls": [
+   "SectionHeader"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1679"
+  ]
+ },
+ {
+  "text": "Graphics Mode (Experimental)",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginMenu"
+  ],
+  "where": [
+   "\\app.cc:2299"
+  ]
+ },
+ {
+  "text": "GroupsGui",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginChild"
+  ],
+  "where": [
+   "\\app.cc:1663"
+  ]
+ },
+ {
+  "text": "Haze",
+  "count": 1,
+  "calls": [
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1736"
+  ]
+ },
+ {
+  "text": "Headlight",
+  "count": 1,
+  "calls": [
+   "SectionHeader"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1658"
+  ]
+ },
+ {
+  "text": "ImGui Demo",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2350"
+  ]
+ },
+ {
+  "text": "ImPlot Demo",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2353"
+  ]
+ },
+ {
+  "text": "Integration",
+  "count": 1,
+  "calls": [
+   "ImGui::Button"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1417"
+  ]
+ },
+ {
+  "text": "Integrator",
+  "count": 1,
+  "calls": [
+   "ImGui::Combo"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1537"
+  ]
+ },
+ {
+  "text": "Island",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:2012"
+  ]
+ },
+ {
+  "text": "Islands",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:2158"
+  ]
+ },
+ {
+  "text": "Jacobian",
+  "count": 1,
+  "calls": [
+   "ImGui::Combo"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1543"
+  ]
+ },
+ {
+  "text": "Joints",
+  "count": 1,
+  "calls": [
+   "SectionHeader"
+  ],
+  "where": [
+   "\\app.cc:1691"
+  ]
+ },
+ {
+  "text": "JointsGui",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginChild"
+  ],
+  "where": [
+   "\\app.cc:1690"
+  ]
+ },
+ {
+  "text": "Keyframe",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginCombo"
+  ],
+  "where": [
+   "\\ux\\gui.cc:876"
+  ]
+ },
+ {
+  "text": "Keyframes",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginMenu"
+  ],
+  "where": [
+   "\\app.cc:2200"
+  ]
+ },
+ {
+  "text": "L-Drag",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1981"
+  ]
+ },
+ {
+  "text": "Launch (Enter)",
+  "count": 1,
+  "calls": [
+   "ImGui::Button"
+  ],
+  "where": [
+   "\\ux\\object_launcher_plugin.cc:59"
+  ]
+ },
+ {
+  "text": "Left",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1971"
+  ]
+ },
+ {
+  "text": "Log",
+  "count": 1,
+  "calls": [
+   "ImGui::TableSetupColumn"
+  ],
+  "where": [
+   "\\ux\\console.cc:302"
+  ]
+ },
+ {
+  "text": "Logging",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginMenu"
+  ],
+  "where": [
+   "\\ux\\console.cc:265"
+  ]
+ },
+ {
+  "text": "Mapping",
+  "count": 1,
+  "calls": [
+   "SectionHeader"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1695"
+  ]
+ },
+ {
+  "text": "Memory",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:2150"
+  ]
+ },
+ {
+  "text": "Mesh Tree",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:2015"
+  ]
+ },
+ {
+  "text": "Model Elements",
+  "count": 1,
+  "calls": [
+   "ImGui::TreeNodeEx"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1771"
+  ]
+ },
+ {
+  "text": "Move Object",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1950"
+  ]
+ },
+ {
+  "text": "Name",
+  "count": 1,
+  "calls": [
+   "ImGui::TableSetupColumn"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1445"
+  ]
+ },
+ {
+  "text": "Next Camera",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1939"
+  ]
+ },
+ {
+  "text": "No mjData loaded.",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1680"
+  ]
+ },
+ {
+  "text": "No mjSpec loaded.",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1731"
+  ]
+ },
+ {
+  "text": "No model loaded",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:2129"
+  ]
+ },
+ {
+  "text": "Noise rate",
+  "count": 1,
+  "calls": [
+   "ImGui::SliderFloat"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1838"
+  ]
+ },
+ {
+  "text": "Noise scale",
+  "count": 1,
+  "calls": [
+   "ImGui::SliderFloat"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1837"
+  ]
+ },
+ {
+  "text": "OK",
+  "count": 1,
+  "calls": [
+   "ImGui::Button"
+  ],
+  "where": [
+   "\\ux\\file_dialog.cc:40"
+  ]
+ },
+ {
+  "text": "Open Model File",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2149"
+  ]
+ },
+ {
+  "text": "Orbit Camera",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1941"
+  ]
+ },
+ {
+  "text": "Pan Camera",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1942"
+  ]
+ },
+ {
+  "text": "Pause",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2184"
+  ]
+ },
+ {
+  "text": "Paused",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:2131"
+  ]
+ },
+ {
+  "text": "Perturb Force",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:2016"
+  ]
+ },
+ {
+  "text": "Perturb Object",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:2017"
+  ]
+ },
+ {
+  "text": "PgUp",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1988"
+  ]
+ },
+ {
+  "text": "Physical Parameters",
+  "count": 1,
+  "calls": [
+   "SectionHeader"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1566"
+  ]
+ },
+ {
+  "text": "PhysicsGui",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginChild"
+  ],
+  "where": [
+   "\\app.cc:1569"
+  ]
+ },
+ {
+  "text": "Prev Camera",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1938"
+  ]
+ },
+ {
+  "text": "Print Data",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2166"
+  ]
+ },
+ {
+  "text": "Print Model",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2163"
+  ]
+ },
+ {
+  "text": "Properties",
+  "count": 1,
+  "calls": [
+   "ImGui::DockBuilderDockWindow"
+  ],
+  "where": [
+   "\\ux\\gui.cc:293"
+  ]
+ },
+ {
+  "text": "Quality",
+  "count": 1,
+  "calls": [
+   "SectionHeader"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1687"
+  ]
+ },
+ {
+  "text": "Quit",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2176"
+  ]
+ },
+ {
+  "text": "R-Dblclick",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1984"
+  ]
+ },
+ {
+  "text": "Reload",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2195"
+  ]
+ },
+ {
+  "text": "Render Flags",
+  "count": 1,
+  "calls": [
+   "ImGui::TreeNodeEx"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1783"
+  ]
+ },
+ {
+  "text": "Rendering",
+  "count": 1,
+  "calls": [
+   "SectionHeader"
+  ],
+  "where": [
+   "\\app.cc:1577"
+  ]
+ },
+ {
+  "text": "RenderingGui",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginChild"
+  ],
+  "where": [
+   "\\app.cc:1576"
+  ]
+ },
+ {
+  "text": "RenderingSection",
+  "count": 1,
+  "calls": [
+   "ImGui::PushID"
+  ],
+  "where": [
+   "\\app.cc:1578"
+  ]
+ },
+ {
+  "text": "Reset",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2192"
+  ]
+ },
+ {
+  "text": "Reset Config",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2241"
+  ]
+ },
+ {
+  "text": "Reset Sim",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1930"
+  ]
+ },
+ {
+  "text": "Right",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1972"
+  ]
+ },
+ {
+  "text": "Rotate Object",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1949"
+  ]
+ },
+ {
+  "text": "Running",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:2133"
+  ]
+ },
+ {
+  "text": "Save",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2223"
+  ]
+ },
+ {
+  "text": "Save Config",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2238"
+  ]
+ },
+ {
+  "text": "Save MJB",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2156"
+  ]
+ },
+ {
+  "text": "Save Screenshot",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2159"
+  ]
+ },
+ {
+  "text": "Save XML",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2153"
+  ]
+ },
+ {
+  "text": "Scale",
+  "count": 1,
+  "calls": [
+   "SectionHeader"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1712"
+  ]
+ },
+ {
+  "text": "Scale Inertia",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:2019"
+  ]
+ },
+ {
+  "text": "Scroll",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1983"
+  ]
+ },
+ {
+  "text": "Select",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1947"
+  ]
+ },
+ {
+  "text": "Select Parent",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1948"
+  ]
+ },
+ {
+  "text": "Select Point",
+  "count": 1,
+  "calls": [
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1746"
+  ]
+ },
+ {
+  "text": "Selection",
+  "count": 1,
+  "calls": [
+   "ImGui::SeparatorText"
+  ],
+  "where": [
+   "\\app.cc:1946"
+  ]
+ },
+ {
+  "text": "Sensor",
+  "count": 1,
+  "calls": [
+   "SectionHeader"
+  ],
+  "where": [
+   "\\app.cc:1708"
+  ]
+ },
+ {
+  "text": "SensorGui",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginChild"
+  ],
+  "where": [
+   "\\app.cc:1707"
+  ]
+ },
+ {
+  "text": "SetOptions for IFileDialog failed.",
+  "count": 1,
+  "calls": [
+   "SetError"
+  ],
+  "where": [
+   "\\ux\\file_dialog_win.cc:241"
+  ]
+ },
+ {
+  "text": "Sh+0-5",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1995"
+  ]
+ },
+ {
+  "text": "Sh+Tab",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1965"
+  ]
+ },
+ {
+  "text": "Shape",
+  "count": 1,
+  "calls": [
+   "ImGui::Combo"
+  ],
+  "where": [
+   "\\ux\\object_launcher_plugin.cc:56"
+  ]
+ },
+ {
+  "text": "SimSection",
+  "count": 1,
+  "calls": [
+   "ImGui::PushID"
+  ],
+  "where": [
+   "\\ux\\gui.cc:741"
+  ]
+ },
+ {
+  "text": "SimulationGui",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginChild"
+  ],
+  "where": [
+   "\\ux\\gui.cc:739"
+  ]
+ },
+ {
+  "text": "Site Group",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1955"
+  ]
+ },
+ {
+  "text": "Size",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:2145"
+  ]
+ },
+ {
+  "text": "Skin",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:2020"
+  ]
+ },
+ {
+  "text": "Slider Crank",
+  "count": 1,
+  "calls": [
+   "ImGui::ColorEdit4"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1755"
+  ]
+ },
+ {
+  "text": "Spc",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1969"
+  ]
+ },
+ {
+  "text": "SpecEditor",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginChild"
+  ],
+  "where": [
+   "\\app.cc:1805"
+  ]
+ },
+ {
+  "text": "Specular",
+  "count": 1,
+  "calls": [
+   "ImGui::ColorEdit3"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1663"
+  ]
+ },
+ {
+  "text": "Speed",
+  "count": 1,
+  "calls": [
+   "ImGui::SliderInt"
+  ],
+  "where": [
+   "\\ux\\gui.cc:821"
+  ]
+ },
+ {
+  "text": "Speed Down",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1934"
+  ]
+ },
+ {
+  "text": "Speed Up",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1933"
+  ]
+ },
+ {
+  "text": "StateGui",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginChild"
+  ],
+  "where": [
+   "\\app.cc:1721"
+  ]
+ },
+ {
+  "text": "Static Body",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:2021"
+  ]
+ },
+ {
+  "text": "Status Bar",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2265"
+  ]
+ },
+ {
+  "text": "Step Back",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1931"
+  ]
+ },
+ {
+  "text": "Step Forward",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1932"
+  ]
+ },
+ {
+  "text": "Tab",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1964"
+  ]
+ },
+ {
+  "text": "Tendon",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:2022"
+  ]
+ },
+ {
+  "text": "Terminal",
+  "count": 1,
+  "calls": [
+   "ImGui::Checkbox"
+  ],
+  "where": [
+   "\\ux\\console.cc:269"
+  ]
+ },
+ {
+  "text": "Texture",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:2023"
+  ]
+ },
+ {
+  "text": "Theme",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginMenu"
+  ],
+  "where": [
+   "\\ux\\gui.cc:959"
+  ]
+ },
+ {
+  "text": "Threads",
+  "count": 1,
+  "calls": [
+   "ImGui::SliderInt"
+  ],
+  "where": [
+   "\\ux\\gui.cc:927"
+  ]
+ },
+ {
+  "text": "Time",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\gui.cc:2144"
+  ]
+ },
+ {
+  "text": "Toggle Left UI",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1924"
+  ]
+ },
+ {
+  "text": "Toggle Pause",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1929"
+  ]
+ },
+ {
+  "text": "Toggle Right UI",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1925"
+  ]
+ },
+ {
+  "text": "Toolbar",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2259"
+  ]
+ },
+ {
+  "text": "Topics",
+  "count": 1,
+  "calls": [
+   "ImGui::SeparatorText"
+  ],
+  "where": [
+   "\\ux\\console.cc:277"
+  ]
+ },
+ {
+  "text": "Track Camera",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1945"
+  ]
+ },
+ {
+  "text": "Transparent",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:2024"
+  ]
+ },
+ {
+  "text": "Tree depth",
+  "count": 1,
+  "calls": [
+   "ImGui::SliderInt"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1655"
+  ]
+ },
+ {
+  "text": "Tumble Camera",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1937"
+  ]
+ },
+ {
+  "text": "Unload",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2171"
+  ]
+ },
+ {
+  "text": "User",
+  "count": 1,
+  "calls": [
+   "ImGui::Button"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1413"
+  ]
+ },
+ {
+  "text": "View",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginMenu"
+  ],
+  "where": [
+   "\\app.cc:2237"
+  ]
+ },
+ {
+  "text": "View Gizmo",
+  "count": 1,
+  "calls": [
+   "ImGui::MenuItem"
+  ],
+  "where": [
+   "\\app.cc:2262"
+  ]
+ },
+ {
+  "text": "View from %s%s",
+  "count": 1,
+  "calls": [
+   "ImGui::SetTooltip"
+  ],
+  "where": [
+   "\\ux\\gui.cc:1281"
+  ]
+ },
+ {
+  "text": "Visibility Groups",
+  "count": 1,
+  "calls": [
+   "SectionHeader"
+  ],
+  "where": [
+   "\\app.cc:1664"
+  ]
+ },
+ {
+  "text": "VisualizationGui",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginChild"
+  ],
+  "where": [
+   "\\app.cc:1670"
+  ]
+ },
+ {
+  "text": "Watch",
+  "count": 1,
+  "calls": [
+   "SectionHeader"
+  ],
+  "where": [
+   "\\app.cc:1715"
+  ]
+ },
+ {
+  "text": "WatchGui",
+  "count": 1,
+  "calls": [
+   "ImGui::BeginChild"
+  ],
+  "where": [
+   "\\app.cc:1714"
+  ]
+ },
+ {
+  "text": "Windows & UI",
+  "count": 1,
+  "calls": [
+   "ImGui::SeparatorText"
+  ],
+  "where": [
+   "\\app.cc:1919"
+  ]
+ },
+ {
+  "text": "Wireframe",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:2025"
+  ]
+ },
+ {
+  "text": "Zoom Camera",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1943"
+  ]
+ },
+ {
+  "text": "[Sh+]R-Drag",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:1982"
+  ]
+ },
+ {
+  "text": "\\\\",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\app.cc:2045"
+  ]
+ },
+ {
+  "text": "false",
+  "count": 1,
+  "calls": [
+   "ImGui::Selectable"
+  ],
+  "where": [
+   "\\ux\\imgui_widgets.h:372"
+  ]
+ },
+ {
+  "text": "nan",
+  "count": 1,
+  "calls": [
+   "ImGui::Text"
+  ],
+  "where": [
+   "\\ux\\imgui_widgets.cc:191"
+  ]
+ },
+ {
+  "text": "true",
+  "count": 1,
+  "calls": [
+   "ImGui::Selectable"
+  ],
+  "where": [
+   "\\ux\\imgui_widgets.h:368"
+  ]
+ }
+]

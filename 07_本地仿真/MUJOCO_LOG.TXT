@@ -1,0 +1,12 @@
+WARNING Sat Nov 28 21:14:09 2026: Must provide extension or content_type to mjp_findDecoder.
+
+WARNING Sat Nov 28 22:33:04 2026: Must provide extension or content_type to mjp_findDecoder.
+
+ERROR Sat Nov 28 22:36:33 2026: ParseXML: Error opening file 'D:\资料\MicroDuck\01_官方仓库\microduck_rl\src\mjlab_microduck\robot\microduck\scene.xml'
+
+ERROR Sat Nov 28 22:37:29 2026: ParseXML: Error opening file 'D:\资料\MicroDuck\_variants\model\scene.xml'
+
+ERROR Sat Nov 28 22:37:51 2026: ParseXML: Error opening file 'D:\MicroDuck\_variants\model\scene.xml'
+
+ERROR Sat Nov 28 22:38:16 2026: ParseXML: Error opening file 'D:\资料\MicroDuck\07_本地仿真\_variants\model\scene.xml'
+

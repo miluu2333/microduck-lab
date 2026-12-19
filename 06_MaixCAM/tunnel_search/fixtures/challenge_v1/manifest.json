@@ -1,0 +1,102 @@
+[
+  {
+    "text": "停止以后再找红色标志",
+    "label": "reject",
+    "file": "challenge_0.wav"
+  },
+  {
+    "text": "请不要寻找红色标志",
+    "label": "reject",
+    "file": "challenge_1.wav"
+  },
+  {
+    "text": "寻找红色标志是什么意思",
+    "label": "reject",
+    "file": "challenge_2.wav"
+  },
+  {
+    "text": "停止了吗",
+    "label": "reject",
+    "file": "challenge_3.wav"
+  },
+  {
+    "text": "查询动态",
+    "label": "reject",
+    "file": "challenge_4.wav"
+  },
+  {
+    "text": "寻找蓝色标志",
+    "label": "reject",
+    "file": "challenge_5.wav"
+  },
+  {
+    "text": "找红色纸",
+    "label": "reject",
+    "file": "challenge_6.wav"
+  },
+  {
+    "text": "不要停止",
+    "label": "reject",
+    "file": "challenge_7.wav"
+  },
+  {
+    "text": "查询状态之前先别动",
+    "label": "reject",
+    "file": "challenge_8.wav"
+  },
+  {
+    "text": "重复一遍停止探索",
+    "label": "reject",
+    "file": "challenge_9.wav"
+  },
+  {
+    "text": "请勿寻找红色标志",
+    "label": "reject",
+    "file": "challenge_10.wav"
+  },
+  {
+    "text": "寻找黄色标志",
+    "label": "reject",
+    "file": "challenge_11.wav"
+  },
+  {
+    "text": "前进十米",
+    "label": "reject",
+    "file": "challenge_12.wav"
+  },
+  {
+    "text": "今天天气不错",
+    "label": "reject",
+    "file": "challenge_13.wav"
+  },
+  {
+    "text": "停止播放音乐",
+    "label": "reject",
+    "file": "challenge_14.wav"
+  },
+  {
+    "text": "报告生态",
+    "label": "reject",
+    "file": "challenge_15.wav"
+  },
+  {
+    "text": "找红色标志了吗",
+    "label": "reject",
+    "file": "challenge_16.wav"
+  },
+  {
+    "text": "不许动",
+    "label": "reject",
+    "file": "challenge_17.wav"
+  },
+  {
+    "text": "找红色帽子",
+    "label": "reject",
+    "file": "challenge_18.wav"
+  },
+  {
+    "text": "寻找红字标志",
+    "label": "reject",
+    "file": "challenge_19.wav"
+  }
+]

@@ -1,0 +1,244 @@
+{
+  "walk": {
+    "frames": 300,
+    "fallen": false,
+    "checks": 38,
+    "minimum_mm_frame_body_geom": {
+      "battery12": [
+        3.458,
+        63,
+        "upper_leg_right",
+        88
+      ],
+      "shoe12": [
+        2.654,
+        56,
+        "upper_leg_right",
+        86
+      ],
+      "deck12": [
+        1.021,
+        237,
+        "leg_2",
+        91
+      ],
+      "strap12": [
+        2.137,
+        49,
+        "upper_leg_right",
+        88
+      ],
+      "battery14": [
+        3.458,
+        63,
+        "upper_leg_right",
+        88
+      ],
+      "shoe14": [
+        4.493,
+        187,
+        "leg_2",
+        91
+      ],
+      "deck14": [
+        2.79,
+        71,
+        "leg_2",
+        91
+      ],
+      "strap14": [
+        2.169,
+        49,
+        "upper_leg_right",
+        88
+      ],
+      "battery16": [
+        3.5,
+        63,
+        "upper_leg_right",
+        88
+      ],
+      "shoe16": [
+        6.646,
+        71,
+        "upper_leg_right",
+        86
+      ],
+      "deck16": [
+        4.458,
+        63,
+        "upper_leg_right",
+        88
+      ],
+      "strap16": [
+        2.195,
+        49,
+        "upper_leg_right",
+        88
+      ],
+      "battery18": [
+        3.529,
+        48,
+        "upper_leg_right",
+        88
+      ],
+      "shoe18": [
+        7.903,
+        62,
+        "upper_leg_right",
+        88
+      ],
+      "deck18": [
+        4.458,
+        63,
+        "upper_leg_right",
+        88
+      ],
+      "strap18": [
+        2.21,
+        49,
+        "upper_leg_right",
+        88
+      ]
+    },
+    "contact_frames": {
+      "battery12": 0,
+      "shoe12": 0,
+      "deck12": 0,
+      "strap12": 0,
+      "battery14": 0,
+      "shoe14": 0,
+      "deck14": 0,
+      "strap14": 0,
+      "battery16": 0,
+      "shoe16": 0,
+      "deck16": 0,
+      "strap16": 0,
+      "battery18": 0,
+      "shoe18": 0,
+      "deck18": 0,
+      "strap18": 0
+    }
+  },
+  "roll": {
+    "frames": 300,
+    "fallen": false,
+    "checks": 48,
+    "minimum_mm_frame_body_geom": {
+      "battery12": [
+        7.096,
+        47,
+        "upper_leg_left",
+        44
+      ],
+      "shoe12": [
+        12.038,
+        47,
+        "upper_leg_left",
+        44
+      ],
+      "deck12": [
+        10.085,
+        47,
+        "upper_leg_left",
+        44
+      ],
+      "strap12": [
+        5.415,
+        47,
+        "upper_leg_left",
+        44
+      ],
+      "battery14": [
+        7.096,
+        47,
+        "upper_leg_left",
+        44
+      ],
+      "shoe14": [
+        12.073,
+        47,
+        "upper_leg_left",
+        44
+      ],
+      "deck14": [
+        9.162,
+        47,
+        "upper_leg_left",
+        44
+      ],
+      "strap14": [
+        5.419,
+        47,
+        "upper_leg_left",
+        44
+      ],
+      "battery16": [
+        7.096,
+        47,
+        "upper_leg_left",
+        44
+      ],
+      "shoe16": [
+        12.401,
+        47,
+        "upper_leg_left",
+        44
+      ],
+      "deck16": [
+        8.439,
+        47,
+        "upper_leg_left",
+        44
+      ],
+      "strap16": [
+        5.423,
+        47,
+        "upper_leg_left",
+        44
+      ],
+      "battery18": [
+        7.123,
+        47,
+        "upper_leg_left",
+        44
+      ],
+      "shoe18": [
+        13.043,
+        47,
+        "upper_leg_left",
+        44
+      ],
+      "deck18": [
+        8.104,
+        47,
+        "upper_leg_left",
+        44
+      ],
+      "strap18": [
+        5.424,
+        47,
+        "upper_leg_left",
+        44
+      ]
+    },
+    "contact_frames": {
+      "battery12": 0,
+      "shoe12": 0,
+      "deck12": 0,
+      "strap12": 0,
+      "battery14": 0,
+      "shoe14": 0,
+      "deck14": 0,
+      "strap14": 0,
+      "battery16": 0,
+      "shoe16": 0,
+      "deck16": 0,
+      "strap16": 0,
+      "battery18": 0,
+      "shoe18": 0,
+      "deck18": 0,
+      "strap18": 0
+    }
+  }
+}

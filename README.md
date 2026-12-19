@@ -1,0 +1,20 @@
+# MicroDuck 实验室
+
+2026-12-20 的工程存档。先看 [个人知识库](https://github.com/miluu2333/engineering-knowledge-base) 里的推导、实验记录和项目边界，再按这里的路径定位源码。各目录的测试日期、仿真条件和硬件版本不同。
+
+| 需要复核的问题 | 入口 |
+|---|---|
+| 机身的指令在哪里解析？ | [板端应用](06_MaixCAM/device/microduck_app) · [入口](06_MaixCAM/device/microduck_app/main.py) · [通信协议](06_MaixCAM/protocol.py) |
+| 舵机、串口和实时控制怎样配合？ | [servo_rt](06_MaixCAM/servo_rt) · [桥接](06_MaixCAM/servo_bridge) · [台架](06_MaixCAM/device/bench) |
+| 如何在电脑上复查仿真？ | [装配模型与实验](07_本地仿真/maixcam_training) · [仿真场景](07_本地仿真/maixcam_training/scene_maixcam.xml) · [奖励调试](07_本地仿真/reward_gui) |
+| 视觉、建图与机器人行为怎样连接？ | [深度视觉](14_深度视觉建图) · [双形态控制](15_双形态具身控制) · [隧道搜寻](06_MaixCAM/tunnel_search) |
+| 怎样追踪训练的本地改动？ | [单腿训练覆盖文件](01_官方仓库/microduck_rl) · [独立复刻](运控论文复现/03_核心算法复刻) · [报告](运控论文复现/04_笔记与报告) |
+| 哪些设计可以恢复？ | [背架、打印件与检查工具](06_MaixCAM/hardware) · [电路版本与辅助程序](硬件版本) · [J2/J7 工程](硬件版本/2026-12-17/MaixCAM-Pro-J2复位) |
+| 怎样查看整理过的资料范围？ | [文件清单与验证说明](存档说明.md) |
+
+### 使用边界
+
+- 单腿训练目录保存相对上游 [microduck_rl 固定版本](https://github.com/pollen-robotics/microduck_rl/tree/0daab160d3fb1c2cbaba16a4a19052f36709dd9e) 的本地改动及辅助脚本。需要完整工程时在对应上游版本中对照合并。MuJoCo Studio 仅存翻译、补丁和构建入口。
+- 随附板端选用的 velstand 模型、仿真网格和部分评估结果。大模型、全部中间权重、运行环境、原始相机与语音数据、重复的渲染帧和整机发布包保留在原电脑或上游。
+- 电路副本清理了编辑账号元数据。接线、供电、关节限位和零位以对应版本复核为准。历史测试通过不代表当前实物通过验收。
+- 本次是归档与文件核验，未运行训练、实机控制或投板。

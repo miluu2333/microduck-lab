@@ -1,0 +1,1038 @@
+{
+  "test": "arena.camera + ideal planar integration, offline only",
+  "tokenizer": "verified",
+  "sha256_files": 10,
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.5.5",
+    "opencv": "5.1.0",
+    "onnxruntime": "1.32.0"
+  },
+  "status": {
+    "rule": {
+      "backend": "rgb_rule",
+      "available": true,
+      "configured": true,
+      "description": "RGB 色块定位与几何控制"
+    },
+    "vla": {
+      "backend": "mini_vla",
+      "available": true,
+      "configured": true,
+      "description": "本机视觉语言模板条件模仿策略"
+    },
+    "rua": {
+      "backend": "local_skills",
+      "available": true,
+      "configured": true,
+      "description": "本机技能编排，可联动 SmolVLM 和 mini_vla，未运行小米模型",
+      "fusion_available": true
+    },
+    "vlm": {
+      "backend": "SmolVLM-256M-Q4",
+      "available": true,
+      "configured": true,
+      "description": "本机 ONNX 视觉问答确认颜色，几何控制"
+    }
+  },
+  "colour_questions": [
+    {
+      "expected": "red",
+      "yaw": 0.0,
+      "result": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.0,
+        "ttl_ms": 0,
+        "reason": "推理已超时，等待新帧",
+        "backend": "SmolVLM-256M-Q4",
+        "ok": false,
+        "vlm": {
+          "answer": "red",
+          "score": 0.99435,
+          "greedy_token": 2382,
+          "answer_token": 2382,
+          "inference_ms": 1438.0,
+          "cached": false
+        },
+        "bbox": [
+          98,
+          93,
+          25,
+          25
+        ],
+        "skill": "align",
+        "elapsed_ms": 2094.0
+      }
+    },
+    {
+      "expected": "red",
+      "yaw": 0.0,
+      "result": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.44529487545746377,
+        "ttl_ms": 983,
+        "reason": "SmolVLM red · 对准红色标志",
+        "backend": "SmolVLM-256M-Q4",
+        "ok": true,
+        "vlm": {
+          "answer": "red",
+          "score": 0.99435,
+          "greedy_token": 2382,
+          "answer_token": 2382,
+          "inference_ms": 1438.0,
+          "cached": true
+        },
+        "bbox": [
+          98,
+          93,
+          25,
+          25
+        ],
+        "skill": "align",
+        "elapsed_ms": 0.0
+      }
+    },
+    {
+      "expected": "green",
+      "yaw": -1.8,
+      "result": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.0,
+        "ttl_ms": 0,
+        "reason": "推理已超时，等待新帧",
+        "backend": "SmolVLM-256M-Q4",
+        "ok": false,
+        "vlm": {
+          "answer": "green",
+          "score": 0.87936,
+          "greedy_token": 2654,
+          "answer_token": 2654,
+          "inference_ms": 1594.0,
+          "cached": false
+        },
+        "bbox": [
+          162,
+          96,
+          33,
+          34
+        ],
+        "skill": "align",
+        "elapsed_ms": 1594.0
+      }
+    },
+    {
+      "expected": "green",
+      "yaw": -1.8,
+      "result": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": -0.17185455221474383,
+        "ttl_ms": 983,
+        "reason": "SmolVLM green · 对准绿色标志",
+        "backend": "SmolVLM-256M-Q4",
+        "ok": true,
+        "vlm": {
+          "answer": "green",
+          "score": 0.87936,
+          "greedy_token": 2654,
+          "answer_token": 2654,
+          "inference_ms": 1594.0,
+          "cached": true
+        },
+        "bbox": [
+          162,
+          96,
+          33,
+          34
+        ],
+        "skill": "align",
+        "elapsed_ms": 0.0
+      }
+    },
+    {
+      "expected": "blue",
+      "yaw": 3.141592653589793,
+      "result": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.0,
+        "ttl_ms": 0,
+        "reason": "推理已超时，等待新帧",
+        "backend": "SmolVLM-256M-Q4",
+        "ok": false,
+        "vlm": {
+          "answer": "blue",
+          "score": 0.98248,
+          "greedy_token": 4461,
+          "answer_token": 4461,
+          "inference_ms": 1406.0,
+          "cached": false
+        },
+        "bbox": [
+          115,
+          98,
+          29,
+          28
+        ],
+        "skill": "align",
+        "elapsed_ms": 1421.0
+      }
+    },
+    {
+      "expected": "blue",
+      "yaw": 3.141592653589793,
+      "result": {
+        "vx": 0.0,
+        "vy": 0.0,
+        "wz": 0.2827149485617838,
+        "ttl_ms": 983,
+        "reason": "SmolVLM blue · 对准蓝色标志",
+        "backend": "SmolVLM-256M-Q4",
+        "ok": true,
+        "vlm": {
+          "answer": "blue",
+          "score": 0.98248,
+          "greedy_token": 4461,
+          "answer_token": 4461,
+          "inference_ms": 1406.0,
+          "cached": true
+        },
+        "bbox": [
+          115,
+          98,
+          29,
+          28
+        ],
+        "skill": "align",
+        "elapsed_ms": 0.0
+      }
+    }
+  ],
+  "rollouts": [
+    {
+      "provider": "fusion",
+      "form": "walk",
+      "steps": 86,
+      "dropped": 0,
+      "pose": [
+        1.3061,
+        0.3223,
+        0.2626
+      ],
+      "trace": [
+        {
+          "step": 0,
+          "result": {
+            "vx": 0.0,
+            "vy": 0.0,
+            "wz": 0.38519986867904665,
+            "ttl_ms": 319,
+            "reason": "技能编排 · SmolVLM 确认 · 模仿策略对准",
+            "backend": "local_skills+SmolVLM+mini_vla",
+            "ok": true,
+            "vlm": {
+              "answer": "red",
+              "score": 0.99435,
+              "greedy_token": 2382,
+              "answer_token": 2382,
+              "inference_ms": 1438.0,
+              "cached": true
+            },
+            "bbox": [
+              98,
+              93,
+              25,
+              25
+            ],
+            "policy": "mini_vla",
+            "tools": [
+              "observe",
+              "SmolVLM",
+              "mini_vla",
+              "align"
+            ],
+            "skill": "align",
+            "elapsed_ms": 31.0
+          }
+        },
+        {
+          "step": 8,
+          "result": {
+            "vx": 0.19548341035842898,
+            "vy": 0.0,
+            "wz": 0.10254591256380081,
+            "ttl_ms": 334,
+            "reason": "技能编排 · SmolVLM 确认 · 模仿策略靠近",
+            "backend": "local_skills+SmolVLM+mini_vla",
+            "ok": true,
+            "vlm": {
+              "answer": "red",
+              "score": 0.99435,
+              "greedy_token": 2382,
+              "answer_token": 2382,
+              "inference_ms": 1438.0,
+              "cached": true
+            },
+            "bbox": [
+              133,
+              94,
+              24,
+              24
+            ],
+            "policy": "mini_vla",
+            "tools": [
+              "observe",
+              "SmolVLM",
+              "mini_vla",
+              "approach"
+            ],
+            "skill": "approach",
+            "elapsed_ms": 16.0
+          }
+        },
+        {
+          "step": 85,
+          "result": {
+            "vx": 0.0,
+            "vy": 0.0,
+            "wz": 0.0,
+            "ttl_ms": 983,
+            "reason": "技能编排 · 已靠近红色标志，停车",
+            "backend": "local_skills+SmolVLM+mini_vla",
+            "ok": true,
+            "vlm": {
+              "answer": "red",
+              "score": 0.99435,
+              "greedy_token": 2382,
+              "answer_token": 2382,
+              "inference_ms": 1438.0,
+              "cached": true
+            },
+            "bbox": [
+              114,
+              29,
+              80,
+              84
+            ],
+            "tools": [
+              "observe",
+              "SmolVLM",
+              "hold"
+            ],
+            "skill": "hold",
+            "elapsed_ms": 16.0
+          }
+        }
+      ]
+    },
+    {
+      "provider": "fusion",
+      "form": "roll",
+      "steps": 95,
+      "dropped": 0,
+      "pose": [
+        1.3021,
+        0.3211,
+        0.2646
+      ],
+      "trace": [
+        {
+          "step": 0,
+          "result": {
+            "vx": 0.0,
+            "vy": 0.0,
+            "wz": 0.3846209615468979,
+            "ttl_ms": 334,
+            "reason": "技能编排 · SmolVLM 确认 · 模仿策略对准",
+            "backend": "local_skills+SmolVLM+mini_vla",
+            "ok": true,
+            "vlm": {
+              "answer": "red",
+              "score": 0.99435,
+              "greedy_token": 2382,
+              "answer_token": 2382,
+              "inference_ms": 1438.0,
+              "cached": true
+            },
+            "bbox": [
+              98,
+              93,
+              25,
+              25
+            ],
+            "policy": "mini_vla",
+            "tools": [
+              "observe",
+              "SmolVLM",
+              "mini_vla",
+              "align"
+            ],
+            "skill": "align",
+            "elapsed_ms": 16.0
+          }
+        },
+        {
+          "step": 8,
+          "result": {
+            "vx": 0.16602405309677126,
+            "vy": 0.0,
+            "wz": 0.09935801401734352,
+            "ttl_ms": 350,
+            "reason": "技能编排 · SmolVLM 确认 · 模仿策略靠近",
+            "backend": "local_skills+SmolVLM+mini_vla",
+            "ok": true,
+            "vlm": {
+              "answer": "red",
+              "score": 0.99435,
+              "greedy_token": 2382,
+              "answer_token": 2382,
+              "inference_ms": 1438.0,
+              "cached": true
+            },
+            "bbox": [
+              133,
+              94,
+              24,
+              24
+            ],
+            "policy": "mini_vla",
+            "tools": [
+              "observe",
+              "SmolVLM",
+              "mini_vla",
+              "approach"
+            ],
+            "skill": "approach",
+            "elapsed_ms": 0.0
+          }
+        },
+        {
+          "step": 94,
+          "result": {
+            "vx": 0.0,
+            "vy": 0.0,
+            "wz": 0.0,
+            "ttl_ms": 984,
+            "reason": "技能编排 · 已靠近红色标志，停车",
+            "backend": "local_skills+SmolVLM+mini_vla",
+            "ok": true,
+            "vlm": {
+              "answer": "red",
+              "score": 0.99435,
+              "greedy_token": 2382,
+              "answer_token": 2382,
+              "inference_ms": 1438.0,
+              "cached": true
+            },
+            "bbox": [
+              114,
+              30,
+              80,
+              83
+            ],
+            "tools": [
+              "observe",
+              "SmolVLM",
+              "hold"
+            ],
+            "skill": "hold",
+            "elapsed_ms": 15.0
+          }
+        }
+      ]
+    },
+    {
+      "provider": "vlm",
+      "form": "walk",
+      "steps": 69,
+      "dropped": 0,
+      "pose": [
+        1.298,
+        0.34,
+        0.2645
+      ],
+      "trace": [
+        {
+          "step": 0,
+          "result": {
+            "vx": 0.0,
+            "vy": 0.0,
+            "wz": 0.44529487545746377,
+            "ttl_ms": 984,
+            "reason": "SmolVLM red · 对准红色标志",
+            "backend": "SmolVLM-256M-Q4",
+            "ok": true,
+            "vlm": {
+              "answer": "red",
+              "score": 0.99435,
+              "greedy_token": 2382,
+              "answer_token": 2382,
+              "inference_ms": 1438.0,
+              "cached": true
+            },
+            "bbox": [
+              98,
+              93,
+              25,
+              25
+            ],
+            "skill": "align",
+            "elapsed_ms": 16.0
+          }
+        },
+        {
+          "step": 7,
+          "result": {
+            "vx": 0.22,
+            "vy": 0.0,
+            "wz": 0.08828424995267345,
+            "ttl_ms": 983,
+            "reason": "SmolVLM red · 靠近红色标志",
+            "backend": "SmolVLM-256M-Q4",
+            "ok": true,
+            "vlm": {
+              "answer": "red",
+              "score": 0.99435,
+              "greedy_token": 2382,
+              "answer_token": 2382,
+              "inference_ms": 1438.0,
+              "cached": true
+            },
+            "bbox": [
+              135,
+              94,
+              24,
+              24
+            ],
+            "skill": "approach",
+            "elapsed_ms": 16.0
+          }
+        },
+        {
+          "step": 68,
+          "result": {
+            "vx": 0.0,
+            "vy": 0.0,
+            "wz": 0.0,
+            "ttl_ms": 984,
+            "reason": "SmolVLM red · 已靠近红色标志，停车",
+            "backend": "SmolVLM-256M-Q4",
+            "ok": true,
+            "vlm": {
+              "answer": "red",
+              "score": 0.99435,
+              "greedy_token": 2382,
+              "answer_token": 2382,
+              "inference_ms": 1438.0,
+              "cached": true
+            },
+            "bbox": [
+              120,
+              30,
+              81,
+              83
+            ],
+            "skill": "hold",
+            "elapsed_ms": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "provider": "vlm",
+      "form": "roll",
+      "steps": 72,
+      "dropped": 0,
+      "pose": [
+        1.2999,
+        0.3408,
+        0.264
+      ],
+      "trace": [
+        {
+          "step": 0,
+          "result": {
+            "vx": 0.0,
+            "vy": 0.0,
+            "wz": 0.44529487545746377,
+            "ttl_ms": 984,
+            "reason": "SmolVLM red · 对准红色标志",
+            "backend": "SmolVLM-256M-Q4",
+            "ok": true,
+            "vlm": {
+              "answer": "red",
+              "score": 0.99435,
+              "greedy_token": 2382,
+              "answer_token": 2382,
+              "inference_ms": 1438.0,
+              "cached": true
+            },
+            "bbox": [
+              98,
+              93,
+              25,
+              25
+            ],
+            "skill": "align",
+            "elapsed_ms": 15.0
+          }
+        },
+        {
+          "step": 7,
+          "result": {
+            "vx": 0.21,
+            "vy": 0.0,
+            "wz": 0.08828424995267345,
+            "ttl_ms": 983,
+            "reason": "SmolVLM red · 靠近红色标志",
+            "backend": "SmolVLM-256M-Q4",
+            "ok": true,
+            "vlm": {
+              "answer": "red",
+              "score": 0.99435,
+              "greedy_token": 2382,
+              "answer_token": 2382,
+              "inference_ms": 1438.0,
+              "cached": true
+            },
+            "bbox": [
+              135,
+              94,
+              24,
+              24
+            ],
+            "skill": "approach",
+            "elapsed_ms": 0.0
+          }
+        },
+        {
+          "step": 71,
+          "result": {
+            "vx": 0.0,
+            "vy": 0.0,
+            "wz": 0.0,
+            "ttl_ms": 983,
+            "reason": "SmolVLM red · 已靠近红色标志，停车",
+            "backend": "SmolVLM-256M-Q4",
+            "ok": true,
+            "vlm": {
+              "answer": "red",
+              "score": 0.99435,
+              "greedy_token": 2382,
+              "answer_token": 2382,
+              "inference_ms": 1438.0,
+              "cached": true
+            },
+            "bbox": [
+              120,
+              29,
+              81,
+              84
+            ],
+            "skill": "hold",
+            "elapsed_ms": 16.0
+          }
+        }
+      ]
+    },
+    {
+      "provider": "vla",
+      "form": "walk",
+      "steps": 86,
+      "dropped": 0,
+      "pose": [
+        1.3345,
+        0.326,
+        0.2746
+      ],
+      "trace": [
+        {
+          "step": 0,
+          "result": {
+            "vx": 0.06543810367584228,
+            "vy": 0.0,
+            "wz": 0.38519986867904665,
+            "ttl_ms": 350,
+            "reason": "视觉模仿策略 · 靠近红色标志",
+            "backend": "mini_vla",
+            "ok": true,
+            "elapsed_ms": 0.0
+          }
+        },
+        {
+          "step": 85,
+          "result": {
+            "vx": 0.0,
+            "vy": 0.0,
+            "wz": 0.0,
+            "ttl_ms": 334,
+            "reason": "标志已对准并停稳",
+            "backend": "mini_vla",
+            "ok": true,
+            "skill": "hold",
+            "elapsed_ms": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "provider": "vla",
+      "form": "roll",
+      "steps": 101,
+      "dropped": 0,
+      "pose": [
+        1.3392,
+        0.328,
+        0.2705
+      ],
+      "trace": [
+        {
+          "step": 0,
+          "result": {
+            "vx": 0.048067623376846315,
+            "vy": 0.0,
+            "wz": 0.3846209615468979,
+            "ttl_ms": 350,
+            "reason": "视觉模仿策略 · 靠近红色标志",
+            "backend": "mini_vla",
+            "ok": true,
+            "elapsed_ms": 0.0
+          }
+        },
+        {
+          "step": 100,
+          "result": {
+            "vx": 0.0,
+            "vy": 0.0,
+            "wz": 0.0,
+            "ttl_ms": 350,
+            "reason": "标志已对准并停稳",
+            "backend": "mini_vla",
+            "ok": true,
+            "skill": "hold",
+            "elapsed_ms": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "provider": "rua",
+      "form": "walk",
+      "steps": 69,
+      "dropped": 0,
+      "pose": [
+        1.298,
+        0.34,
+        0.2645
+      ],
+      "trace": [
+        {
+          "step": 0,
+          "result": {
+            "vx": 0.0,
+            "vy": 0.0,
+            "wz": 0.44529487545746377,
+            "ttl_ms": 985,
+            "reason": "技能编排 · 对准红色标志",
+            "backend": "local_skills",
+            "ok": true,
+            "bbox": [
+              98,
+              93,
+              25,
+              25
+            ],
+            "tools": [
+              "observe",
+              "align"
+            ],
+            "skill": "align",
+            "elapsed_ms": 15.0
+          }
+        },
+        {
+          "step": 7,
+          "result": {
+            "vx": 0.22,
+            "vy": 0.0,
+            "wz": 0.08828424995267345,
+            "ttl_ms": 1000,
+            "reason": "技能编排 · 靠近红色标志",
+            "backend": "local_skills",
+            "ok": true,
+            "bbox": [
+              135,
+              94,
+              24,
+              24
+            ],
+            "tools": [
+              "observe",
+              "approach"
+            ],
+            "skill": "approach",
+            "elapsed_ms": 0.0
+          }
+        },
+        {
+          "step": 68,
+          "result": {
+            "vx": 0.0,
+            "vy": 0.0,
+            "wz": 0.0,
+            "ttl_ms": 1000,
+            "reason": "技能编排 · 已靠近红色标志，停车",
+            "backend": "local_skills",
+            "ok": true,
+            "bbox": [
+              120,
+              30,
+              81,
+              83
+            ],
+            "tools": [
+              "observe",
+              "hold"
+            ],
+            "skill": "hold",
+            "elapsed_ms": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "provider": "rua",
+      "form": "roll",
+      "steps": 72,
+      "dropped": 0,
+      "pose": [
+        1.2999,
+        0.3408,
+        0.264
+      ],
+      "trace": [
+        {
+          "step": 0,
+          "result": {
+            "vx": 0.0,
+            "vy": 0.0,
+            "wz": 0.44529487545746377,
+            "ttl_ms": 983,
+            "reason": "技能编排 · 对准红色标志",
+            "backend": "local_skills",
+            "ok": true,
+            "bbox": [
+              98,
+              93,
+              25,
+              25
+            ],
+            "tools": [
+              "observe",
+              "align"
+            ],
+            "skill": "align",
+            "elapsed_ms": 0.0
+          }
+        },
+        {
+          "step": 7,
+          "result": {
+            "vx": 0.21,
+            "vy": 0.0,
+            "wz": 0.08828424995267345,
+            "ttl_ms": 1000,
+            "reason": "技能编排 · 靠近红色标志",
+            "backend": "local_skills",
+            "ok": true,
+            "bbox": [
+              135,
+              94,
+              24,
+              24
+            ],
+            "tools": [
+              "observe",
+              "approach"
+            ],
+            "skill": "approach",
+            "elapsed_ms": 0.0
+          }
+        },
+        {
+          "step": 71,
+          "result": {
+            "vx": 0.0,
+            "vy": 0.0,
+            "wz": 0.0,
+            "ttl_ms": 984,
+            "reason": "技能编排 · 已靠近红色标志，停车",
+            "backend": "local_skills",
+            "ok": true,
+            "bbox": [
+              120,
+              29,
+              81,
+              84
+            ],
+            "tools": [
+              "observe",
+              "hold"
+            ],
+            "skill": "hold",
+            "elapsed_ms": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "provider": "rule",
+      "form": "walk",
+      "steps": 69,
+      "dropped": 0,
+      "pose": [
+        1.298,
+        0.34,
+        0.2645
+      ],
+      "trace": [
+        {
+          "step": 0,
+          "result": {
+            "vx": 0.0,
+            "vy": 0.0,
+            "wz": 0.44529487545746377,
+            "ttl_ms": 984,
+            "reason": "对准红色标志",
+            "backend": "rgb_rule",
+            "ok": true,
+            "bbox": [
+              98,
+              93,
+              25,
+              25
+            ],
+            "skill": "align",
+            "elapsed_ms": 15.0
+          }
+        },
+        {
+          "step": 7,
+          "result": {
+            "vx": 0.22,
+            "vy": 0.0,
+            "wz": 0.08828424995267345,
+            "ttl_ms": 1000,
+            "reason": "靠近红色标志",
+            "backend": "rgb_rule",
+            "ok": true,
+            "bbox": [
+              135,
+              94,
+              24,
+              24
+            ],
+            "skill": "approach",
+            "elapsed_ms": 0.0
+          }
+        },
+        {
+          "step": 68,
+          "result": {
+            "vx": 0.0,
+            "vy": 0.0,
+            "wz": 0.0,
+            "ttl_ms": 985,
+            "reason": "已靠近红色标志，停车",
+            "backend": "rgb_rule",
+            "ok": true,
+            "bbox": [
+              120,
+              30,
+              81,
+              83
+            ],
+            "skill": "hold",
+            "elapsed_ms": 15.0
+          }
+        }
+      ]
+    },
+    {
+      "provider": "rule",
+      "form": "roll",
+      "steps": 72,
+      "dropped": 0,
+      "pose": [
+        1.2999,
+        0.3408,
+        0.264
+      ],
+      "trace": [
+        {
+          "step": 0,
+          "result": {
+            "vx": 0.0,
+            "vy": 0.0,
+            "wz": 0.44529487545746377,
+            "ttl_ms": 983,
+            "reason": "对准红色标志",
+            "backend": "rgb_rule",
+            "ok": true,
+            "bbox": [
+              98,
+              93,
+              25,
+              25
+            ],
+            "skill": "align",
+            "elapsed_ms": 16.0
+          }
+        },
+        {
+          "step": 7,
+          "result": {
+            "vx": 0.21,
+            "vy": 0.0,
+            "wz": 0.08828424995267345,
+            "ttl_ms": 1000,
+            "reason": "靠近红色标志",
+            "backend": "rgb_rule",
+            "ok": true,
+            "bbox": [
+              135,
+              94,
+              24,
+              24
+            ],
+            "skill": "approach",
+            "elapsed_ms": 0.0
+          }
+        },
+        {
+          "step": 71,
+          "result": {
+            "vx": 0.0,
+            "vy": 0.0,
+            "wz": 0.0,
+            "ttl_ms": 985,
+            "reason": "已靠近红色标志，停车",
+            "backend": "rgb_rule",
+            "ok": true,
+            "bbox": [
+              120,
+              29,
+              81,
+              84
+            ],
+            "skill": "hold",
+            "elapsed_ms": 0.0
+          }
+        }
+      ]
+    }
+  ]
+}

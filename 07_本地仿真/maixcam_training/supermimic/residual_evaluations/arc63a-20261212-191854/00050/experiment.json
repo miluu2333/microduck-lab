@@ -1,0 +1,32 @@
+{
+  "mode": "train",
+  "clips": [
+    "stand",
+    "walk_slow",
+    "turn_left",
+    "turn_right"
+  ],
+  "envs": 64,
+  "steps": 51,
+  "seed": 910,
+  "device": "cpu",
+  "bc_steps": 0,
+  "teacher_baseline": false,
+  "residual": true,
+  "architecture": "6.3A",
+  "root_velocity_reward": false,
+  "residual_limit": 0.045,
+  "save_every": 50,
+  "resume": "/mnt/d/\u8d44\u6599/MicroDuck/07_\u672c\u5730\u4eff\u771f/maixcam_training/supermimic/checkpoints/residual_908/00400",
+  "push_test": false,
+  "push_speed": 0.12,
+  "run": null,
+  "out": null,
+  "reference_shas": [
+    "ea19f51e36d0483a2cfe0e19622a0a2e8fce7ce1d64717fce5af509f97df5f45",
+    "a8827c7b5ebcbf0380016012da93d7e67364b7902a5731875afe2f1bf17da870",
+    "994aeb982187045cecad5493d4d66604bd1b54f98562494aafb260d77cea6b00",
+    "15ec0442d88bf0cf16dd5514f85afd59776b84f80141cec519d9c495ba8f9176"
+  ],
+  "teacher_sha256": "ce894d30b3343036d499bfac1102bdaa58d59a21c1b58401ecb70fb6a2f63e0a"
+}

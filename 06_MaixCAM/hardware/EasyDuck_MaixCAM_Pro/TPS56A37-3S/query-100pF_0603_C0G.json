@@ -1,0 +1,41 @@
+[
+  {
+    "description": "容值:100pF;精度:±5%;额定电压:25V;温度系数:C0G;",
+    "footprintName": "C0603",
+    "lcsc": "C49326289",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "AIDE(爱迪电容)",
+    "manufacturerId": "0603C0G101J250NT",
+    "name": "0603C0G101J250NT",
+    "score": 9,
+    "symbolName": "0603C0G101J250NT",
+    "uuid": "3f57b2c45aa44771a94ea578e990e961",
+    "value": "100pF"
+  },
+  {
+    "description": "容值:100pF;精度:±5%;精度:±5%;额定电压:50V;温度系数:C0G;",
+    "footprintName": "C0603",
+    "lcsc": "C18220905",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "HRE(芯声)",
+    "manufacturerId": "CSA0603C0G101J500JT",
+    "name": "CSA0603C0G101J500JT",
+    "score": 9,
+    "symbolName": "CSA0603C0G101J500JT",
+    "uuid": "84e1978e398344c3bb4dd07d90a50af6",
+    "value": "100pF"
+  },
+  {
+    "description": "容值:100pF;精度:±5%;精度:±5%;额定电压:100V;温度系数:C0G;",
+    "footprintName": "C0603",
+    "lcsc": "C22374867",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "HRE(芯声)",
+    "manufacturerId": "CGA0603C0G101J101JT",
+    "name": "CGA0603C0G101J101JT",
+    "score": 9,
+    "symbolName": "CGA0603C0G101J101JT",
+    "uuid": "28a6d5d3dd5841308e9ab1763b6bc6af",
+    "value": "100pF"
+  }
+]

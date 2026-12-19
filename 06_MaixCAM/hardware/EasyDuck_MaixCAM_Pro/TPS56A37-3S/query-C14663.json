@@ -1,0 +1,14 @@
+[
+  {
+    "description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+    "footprintName": "C0603",
+    "lcsc": "C14663",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "YAGEO(国巨)",
+    "manufacturerId": "CC0603KRX7R9BB104",
+    "name": "CC0603KRX7R9BB104",
+    "symbolName": "CC0603KRX7R9BB104",
+    "uuid": "96b39256cc3f4d80bd3b503deb4f3328",
+    "value": "100nF"
+  }
+]

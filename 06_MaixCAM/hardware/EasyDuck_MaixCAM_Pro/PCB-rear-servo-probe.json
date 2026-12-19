@@ -1,0 +1,1616 @@
+{
+  "components": [
+    {
+      "primitiveId": "04d03b6e54be8e9d",
+      "designator": "J1",
+      "name": "={Manufacturer Part}",
+      "device": "YXY-PZ2.54-2X4PIN-DIP",
+      "layer": 2,
+      "x": 482.7998,
+      "y": 157.3743,
+      "rotation": 0,
+      "locked": true,
+      "bbox": {
+        "minX": 277.7998,
+        "minY": 52.37429999999998,
+        "maxX": 687.7998,
+        "maxY": 262.37430000000006
+      },
+      "pads": [
+        {
+          "primitiveId": "04d03b6e54be8e9de15",
+          "padNumber": "1",
+          "net": "",
+          "layer": 12,
+          "x": 332.8,
+          "y": 207.4,
+          "width": 63,
+          "height": 63,
+          "shape": [
+            "RECT",
+            63,
+            63,
+            0
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "04d03b6e54be8e9de16",
+          "padNumber": "2",
+          "net": "",
+          "layer": 12,
+          "x": 332.8,
+          "y": 107.4,
+          "width": 63,
+          "height": 63,
+          "shape": [
+            "ELLIPSE",
+            63,
+            63
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "04d03b6e54be8e9de17",
+          "padNumber": "3",
+          "net": "",
+          "layer": 12,
+          "x": 432.8,
+          "y": 207.4,
+          "width": 63,
+          "height": 63,
+          "shape": [
+            "ELLIPSE",
+            63,
+            63
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "04d03b6e54be8e9de18",
+          "padNumber": "4",
+          "net": "",
+          "layer": 12,
+          "x": 432.8,
+          "y": 107.4,
+          "width": 63,
+          "height": 63,
+          "shape": [
+            "ELLIPSE",
+            63,
+            63
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "04d03b6e54be8e9de19",
+          "padNumber": "5",
+          "net": "",
+          "layer": 12,
+          "x": 532.8,
+          "y": 207.4,
+          "width": 63,
+          "height": 63,
+          "shape": [
+            "ELLIPSE",
+            63,
+            63
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "04d03b6e54be8e9de20",
+          "padNumber": "6",
+          "net": "",
+          "layer": 12,
+          "x": 532.8,
+          "y": 107.4,
+          "width": 63,
+          "height": 63,
+          "shape": [
+            "ELLIPSE",
+            63,
+            63
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "04d03b6e54be8e9de21",
+          "padNumber": "7",
+          "net": "",
+          "layer": 12,
+          "x": 632.8,
+          "y": 207.4,
+          "width": 63,
+          "height": 63,
+          "shape": [
+            "ELLIPSE",
+            63,
+            63
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "04d03b6e54be8e9de22",
+          "padNumber": "8",
+          "net": "",
+          "layer": 12,
+          "x": 632.8,
+          "y": 107.4,
+          "width": 63,
+          "height": 63,
+          "shape": [
+            "ELLIPSE",
+            63,
+            63
+          ],
+          "specialPad": []
+        }
+      ]
+    },
+    {
+      "primitiveId": "4f014cf6e55b036f",
+      "designator": "J2",
+      "name": "={Manufacturer Part}",
+      "device": "YXY-PZ2.54-2X6PIN-DIP",
+      "layer": 2,
+      "x": 1882.8332,
+      "y": 157.3743,
+      "rotation": 180,
+      "locked": true,
+      "bbox": {
+        "minX": 1576.6522,
+        "minY": 57.88629999999999,
+        "maxX": 2189.0132,
+        "maxY": 256.8623
+      },
+      "pads": [
+        {
+          "primitiveId": "4f014cf6e55b036fe19",
+          "padNumber": "12",
+          "net": "",
+          "layer": 12,
+          "x": 1632.8,
+          "y": 207.4,
+          "width": 59.8,
+          "height": 59.8,
+          "rotation": 180,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "4f014cf6e55b036fe20",
+          "padNumber": "11",
+          "net": "",
+          "layer": 12,
+          "x": 1632.8,
+          "y": 107.4,
+          "width": 59.8,
+          "height": 59.8,
+          "rotation": 180,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "4f014cf6e55b036fe21",
+          "padNumber": "10",
+          "net": "",
+          "layer": 12,
+          "x": 1732.8,
+          "y": 207.4,
+          "width": 59.8,
+          "height": 59.8,
+          "rotation": 180,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "4f014cf6e55b036fe22",
+          "padNumber": "9",
+          "net": "",
+          "layer": 12,
+          "x": 1732.8,
+          "y": 107.4,
+          "width": 59.8,
+          "height": 59.8,
+          "rotation": 180,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "4f014cf6e55b036fe23",
+          "padNumber": "8",
+          "net": "",
+          "layer": 12,
+          "x": 1832.8,
+          "y": 207.4,
+          "width": 59.8,
+          "height": 59.8,
+          "rotation": 180,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "4f014cf6e55b036fe24",
+          "padNumber": "7",
+          "net": "",
+          "layer": 12,
+          "x": 1832.8,
+          "y": 107.4,
+          "width": 59.8,
+          "height": 59.8,
+          "rotation": 180,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "4f014cf6e55b036fe25",
+          "padNumber": "6",
+          "net": "",
+          "layer": 12,
+          "x": 1932.8,
+          "y": 207.4,
+          "width": 59.8,
+          "height": 59.8,
+          "rotation": 180,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "4f014cf6e55b036fe26",
+          "padNumber": "5",
+          "net": "",
+          "layer": 12,
+          "x": 1932.8,
+          "y": 107.4,
+          "width": 59.8,
+          "height": 59.8,
+          "rotation": 180,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "4f014cf6e55b036fe27",
+          "padNumber": "4",
+          "net": "",
+          "layer": 12,
+          "x": 2032.8,
+          "y": 207.4,
+          "width": 59.8,
+          "height": 59.8,
+          "rotation": 180,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "4f014cf6e55b036fe28",
+          "padNumber": "3",
+          "net": "",
+          "layer": 12,
+          "x": 2032.8,
+          "y": 107.4,
+          "width": 59.8,
+          "height": 59.8,
+          "rotation": 180,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "4f014cf6e55b036fe29",
+          "padNumber": "2",
+          "net": "",
+          "layer": 12,
+          "x": 2132.8,
+          "y": 207.4,
+          "width": 59.8,
+          "height": 59.8,
+          "rotation": 180,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "4f014cf6e55b036fe30",
+          "padNumber": "1",
+          "net": "",
+          "layer": 12,
+          "x": 2132.8,
+          "y": 107.4,
+          "width": 59.800000000000004,
+          "height": 59.800000000000004,
+          "rotation": 180,
+          "shape": [
+            "RECT",
+            59.8,
+            59.8,
+            0
+          ],
+          "specialPad": []
+        }
+      ]
+    },
+    {
+      "primitiveId": "9176a33ec8cb31fc",
+      "designator": "J10",
+      "name": "={Manufacturer Part}",
+      "device": "YXY-PZ2.54-2X6PIN-DIP",
+      "layer": 1,
+      "x": 1220.4724,
+      "y": 1653.5433,
+      "rotation": 0,
+      "locked": true,
+      "bbox": {
+        "minX": 914.2924000000003,
+        "minY": 1554.0553,
+        "maxX": 1526.6534000000001,
+        "maxY": 1753.0313
+      },
+      "pads": [
+        {
+          "primitiveId": "9176a33ec8cb31fce19",
+          "padNumber": "12",
+          "net": "",
+          "layer": 12,
+          "x": 1470.5,
+          "y": 1703.5,
+          "width": 59.8,
+          "height": 59.8,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "9176a33ec8cb31fce20",
+          "padNumber": "11",
+          "net": "",
+          "layer": 12,
+          "x": 1470.5,
+          "y": 1603.5,
+          "width": 59.8,
+          "height": 59.8,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "9176a33ec8cb31fce21",
+          "padNumber": "10",
+          "net": "",
+          "layer": 12,
+          "x": 1370.5,
+          "y": 1703.5,
+          "width": 59.8,
+          "height": 59.8,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "9176a33ec8cb31fce22",
+          "padNumber": "9",
+          "net": "",
+          "layer": 12,
+          "x": 1370.5,
+          "y": 1603.5,
+          "width": 59.8,
+          "height": 59.8,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "9176a33ec8cb31fce23",
+          "padNumber": "8",
+          "net": "",
+          "layer": 12,
+          "x": 1270.5,
+          "y": 1703.5,
+          "width": 59.8,
+          "height": 59.8,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "9176a33ec8cb31fce24",
+          "padNumber": "7",
+          "net": "",
+          "layer": 12,
+          "x": 1270.5,
+          "y": 1603.5,
+          "width": 59.8,
+          "height": 59.8,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "9176a33ec8cb31fce25",
+          "padNumber": "6",
+          "net": "",
+          "layer": 12,
+          "x": 1170.5,
+          "y": 1703.5,
+          "width": 59.8,
+          "height": 59.8,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "9176a33ec8cb31fce26",
+          "padNumber": "5",
+          "net": "",
+          "layer": 12,
+          "x": 1170.5,
+          "y": 1603.5,
+          "width": 59.8,
+          "height": 59.8,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "9176a33ec8cb31fce27",
+          "padNumber": "4",
+          "net": "",
+          "layer": 12,
+          "x": 1070.5,
+          "y": 1703.5,
+          "width": 59.8,
+          "height": 59.8,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "9176a33ec8cb31fce28",
+          "padNumber": "3",
+          "net": "",
+          "layer": 12,
+          "x": 1070.5,
+          "y": 1603.5,
+          "width": 59.8,
+          "height": 59.8,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "9176a33ec8cb31fce29",
+          "padNumber": "2",
+          "net": "",
+          "layer": 12,
+          "x": 970.5,
+          "y": 1703.5,
+          "width": 59.8,
+          "height": 59.8,
+          "shape": [
+            "ELLIPSE",
+            59.8,
+            59.8
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "9176a33ec8cb31fce30",
+          "padNumber": "1",
+          "net": "",
+          "layer": 12,
+          "x": 970.5,
+          "y": 1603.5,
+          "width": 59.8,
+          "height": 59.8,
+          "shape": [
+            "RECT",
+            59.8,
+            59.8,
+            0
+          ],
+          "specialPad": []
+        }
+      ]
+    },
+    {
+      "primitiveId": "30ab01f664de92f2",
+      "designator": "J3",
+      "name": "={Manufacturer Part}",
+      "device": "292253-3",
+      "layer": 2,
+      "x": 2175.1968503937,
+      "y": 551.181102362205,
+      "rotation": 270,
+      "bbox": {
+        "minX": 2103.2668503937,
+        "minY": 404.44110236220496,
+        "maxX": 2457.1488503937003,
+        "maxY": 721.531102362205
+      },
+      "pads": [
+        {
+          "primitiveId": "30ab01f664de92f2e11",
+          "padNumber": "1",
+          "net": "SERVO_DATA",
+          "layer": 12,
+          "x": 2175.2,
+          "y": 629.9,
+          "width": 60.00000000000001,
+          "height": 60.00000000000001,
+          "rotation": -90,
+          "shape": [
+            "RECT",
+            60,
+            60,
+            0
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "30ab01f664de92f2e12",
+          "padNumber": "2",
+          "net": "+6V_SERVO",
+          "layer": 12,
+          "x": 2175.2,
+          "y": 552.2,
+          "width": 60,
+          "height": 60,
+          "rotation": -90,
+          "shape": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "specialPad": []
+        },
+        {
+          "primitiveId": "30ab01f664de92f2e13",
+          "padNumber": "3",
+          "net": "GND",
+          "layer": 12,
+          "x": 2175.2,
+          "y": 472.4,
+          "width": 60,
+          "height": 60,
+          "rotation": -90,
+          "shape": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "specialPad": []
+        }
+      ]
+    }
+  ],
+  "outline": {
+    "bbox": {
+      "minX": -5,
+      "minY": -5,
+      "maxX": 2470.5353,
+      "maxY": 1819.8777
+    },
+    "points": [
+      [
+        184.5394,
+        1814.7498
+      ],
+      [
+        686.9738,
+        1814.8776
+      ],
+      [
+        689.8725,
+        1814.4022
+      ],
+      [
+        692.4826,
+        1813.0549
+      ],
+      [
+        694.5491,
+        1810.9673
+      ],
+      [
+        695.8698,
+        1808.3435
+      ],
+      [
+        696.3157,
+        1805.4402
+      ],
+      [
+        696.3217,
+        1736.6357
+      ],
+      [
+        696.622,
+        1732.626
+      ],
+      [
+        697.7109,
+        1728.7553
+      ],
+      [
+        699.5452,
+        1725.1772
+      ],
+      [
+        702.0521,
+        1722.0334
+      ],
+      [
+        705.1322,
+        1719.4487
+      ],
+      [
+        708.6635,
+        1717.5256
+      ],
+      [
+        712.5058,
+        1716.3404
+      ],
+      [
+        716.5067,
+        1715.94
+      ],
+      [
+        781.066,
+        1715.94
+      ],
+      [
+        781.2573,
+        1715.9781
+      ],
+      [
+        781.4195,
+        1716.0865
+      ],
+      [
+        781.5279,
+        1716.2487
+      ],
+      [
+        781.566,
+        1716.44
+      ],
+      [
+        785.434,
+        1716.9133
+      ],
+      [
+        789.1391,
+        1718.1206
+      ],
+      [
+        792.5433,
+        1720.0171
+      ],
+      [
+        795.5199,
+        1722.5322
+      ],
+      [
+        797.9581,
+        1725.5721
+      ],
+      [
+        799.7669,
+        1729.0237
+      ],
+      [
+        800.8792,
+        1732.7584
+      ],
+      [
+        801.2534,
+        1736.6373
+      ],
+      [
+        800.7212,
+        1805.5351
+      ],
+      [
+        801.0483,
+        1807.9859
+      ],
+      [
+        802.0067,
+        1810.2651
+      ],
+      [
+        803.5293,
+        1812.2131
+      ],
+      [
+        805.5095,
+        1813.6937
+      ],
+      [
+        807.8086,
+        1814.6031
+      ],
+      [
+        810.2658,
+        1814.8777
+      ],
+      [
+        2280.9961,
+        1814.7498
+      ],
+      [
+        2294.161,
+        1814.2796
+      ],
+      [
+        2307.2587,
+        1812.8715
+      ],
+      [
+        2320.2227,
+        1810.5325
+      ],
+      [
+        2332.9868,
+        1807.2747
+      ],
+      [
+        2345.4859,
+        1803.1146
+      ],
+      [
+        2357.6565,
+        1798.0734
+      ],
+      [
+        2369.4363,
+        1792.1768
+      ],
+      [
+        2380.7655,
+        1785.4548
+      ],
+      [
+        2391.5863,
+        1777.9418
+      ],
+      [
+        2401.8436,
+        1769.676
+      ],
+      [
+        2411.485,
+        1760.6995
+      ],
+      [
+        2420.4616,
+        1751.058
+      ],
+      [
+        2428.7274,
+        1740.8008
+      ],
+      [
+        2436.2404,
+        1729.98
+      ],
+      [
+        2442.9623,
+        1718.6507
+      ],
+      [
+        2448.8589,
+        1706.8709
+      ],
+      [
+        2453.9001,
+        1694.7003
+      ],
+      [
+        2458.0602,
+        1682.2012
+      ],
+      [
+        2461.318,
+        1669.4371
+      ],
+      [
+        2463.657,
+        1656.4731
+      ],
+      [
+        2465.0652,
+        1643.3753
+      ],
+      [
+        2465.5353,
+        1630.2105
+      ],
+      [
+        2465.5353,
+        184.5412
+      ],
+      [
+        2465.0652,
+        171.3763
+      ],
+      [
+        2463.657,
+        158.2785
+      ],
+      [
+        2461.318,
+        145.3145
+      ],
+      [
+        2458.0602,
+        132.5504
+      ],
+      [
+        2453.9001,
+        120.0513
+      ],
+      [
+        2448.8589,
+        107.8808
+      ],
+      [
+        2442.9623,
+        96.1009
+      ],
+      [
+        2436.2404,
+        84.7717
+      ],
+      [
+        2428.7274,
+        73.9509
+      ],
+      [
+        2420.4616,
+        63.6936
+      ],
+      [
+        2411.485,
+        54.0522
+      ],
+      [
+        2401.8436,
+        45.0756
+      ],
+      [
+        2391.5863,
+        36.8098
+      ],
+      [
+        2380.7655,
+        29.2968
+      ],
+      [
+        2369.4363,
+        22.5749
+      ],
+      [
+        2357.6565,
+        16.6783
+      ],
+      [
+        2345.4859,
+        11.6371
+      ],
+      [
+        2332.9868,
+        7.477
+      ],
+      [
+        2320.2227,
+        4.2191
+      ],
+      [
+        2307.2587,
+        1.8802
+      ],
+      [
+        2294.161,
+        0.472
+      ],
+      [
+        2280.9961,
+        0.0018
+      ],
+      [
+        1414.7247,
+        0
+      ],
+      [
+        1414.7247,
+        177.3744
+      ],
+      [
+        1414.6867,
+        177.5657
+      ],
+      [
+        1414.5783,
+        177.7279
+      ],
+      [
+        1414.4161,
+        177.8363
+      ],
+      [
+        1414.2247,
+        177.8744
+      ],
+      [
+        1036.2883,
+        177.8744
+      ],
+      [
+        1036.1258,
+        177.8573
+      ],
+      [
+        1035.977,
+        177.7897
+      ],
+      [
+        1035.8573,
+        177.6785
+      ],
+      [
+        1035.7788,
+        177.5352
+      ],
+      [
+        1035.7498,
+        177.3744
+      ],
+      [
+        1035.7498,
+        0.0018
+      ],
+      [
+        184.5394,
+        0.0018
+      ],
+      [
+        171.3745,
+        0.472
+      ],
+      [
+        158.2767,
+        1.8801
+      ],
+      [
+        145.3127,
+        4.2191
+      ],
+      [
+        132.5486,
+        7.4769
+      ],
+      [
+        120.0495,
+        11.6371
+      ],
+      [
+        107.8789,
+        16.6783
+      ],
+      [
+        96.0991,
+        22.5748
+      ],
+      [
+        84.7699,
+        29.2968
+      ],
+      [
+        73.9491,
+        36.8098
+      ],
+      [
+        63.6918,
+        45.0756
+      ],
+      [
+        54.0503,
+        54.0521
+      ],
+      [
+        45.0738,
+        63.6936
+      ],
+      [
+        36.808,
+        73.9509
+      ],
+      [
+        29.295,
+        84.7717
+      ],
+      [
+        22.573,
+        96.1009
+      ],
+      [
+        16.6765,
+        107.8807
+      ],
+      [
+        11.6353,
+        120.0513
+      ],
+      [
+        7.4751,
+        132.5504
+      ],
+      [
+        4.2173,
+        145.3145
+      ],
+      [
+        1.8783,
+        158.2785
+      ],
+      [
+        0.4702,
+        171.3763
+      ],
+      [
+        0,
+        184.5412
+      ],
+      [
+        0,
+        312.4188
+      ],
+      [
+        1.7484,
+        312.2886
+      ],
+      [
+        25.3705,
+        312.2886
+      ],
+      [
+        28.4274,
+        312.6911
+      ],
+      [
+        31.276,
+        313.871
+      ],
+      [
+        33.7221,
+        315.748
+      ],
+      [
+        35.5991,
+        318.1941
+      ],
+      [
+        36.779,
+        321.0427
+      ],
+      [
+        37.1815,
+        324.0997
+      ],
+      [
+        36.779,
+        327.1566
+      ],
+      [
+        35.5991,
+        330.0052
+      ],
+      [
+        33.7221,
+        332.4513
+      ],
+      [
+        31.276,
+        334.3283
+      ],
+      [
+        28.4274,
+        335.5082
+      ],
+      [
+        25.3705,
+        335.9107
+      ],
+      [
+        1.7484,
+        335.9107
+      ],
+      [
+        0,
+        335.7805
+      ],
+      [
+        0,
+        652.9694
+      ],
+      [
+        1.7484,
+        652.8393
+      ],
+      [
+        25.3705,
+        652.8393
+      ],
+      [
+        28.4274,
+        653.2418
+      ],
+      [
+        31.276,
+        654.4217
+      ],
+      [
+        33.7221,
+        656.2987
+      ],
+      [
+        35.5991,
+        658.7448
+      ],
+      [
+        36.779,
+        661.5934
+      ],
+      [
+        37.1815,
+        664.6503
+      ],
+      [
+        36.779,
+        667.7072
+      ],
+      [
+        35.5991,
+        670.5558
+      ],
+      [
+        33.7221,
+        673.002
+      ],
+      [
+        31.276,
+        674.879
+      ],
+      [
+        28.4274,
+        676.0589
+      ],
+      [
+        25.3705,
+        676.4614
+      ],
+      [
+        1.7484,
+        676.4614
+      ],
+      [
+        0,
+        676.3312
+      ],
+      [
+        0,
+        1630.2105
+      ],
+      [
+        0.4702,
+        1643.3754
+      ],
+      [
+        1.8783,
+        1656.4731
+      ],
+      [
+        4.2173,
+        1669.4371
+      ],
+      [
+        7.4751,
+        1682.2012
+      ],
+      [
+        11.6353,
+        1694.7004
+      ],
+      [
+        16.6765,
+        1706.8709
+      ],
+      [
+        22.573,
+        1718.6508
+      ],
+      [
+        29.295,
+        1729.98
+      ],
+      [
+        36.808,
+        1740.8008
+      ],
+      [
+        45.0738,
+        1751.0581
+      ],
+      [
+        54.0503,
+        1760.6995
+      ],
+      [
+        63.6918,
+        1769.676
+      ],
+      [
+        73.9491,
+        1777.9418
+      ],
+      [
+        84.7699,
+        1785.4549
+      ],
+      [
+        96.0991,
+        1792.1768
+      ],
+      [
+        107.8789,
+        1798.0734
+      ],
+      [
+        120.0495,
+        1803.1146
+      ],
+      [
+        132.5486,
+        1807.2747
+      ],
+      [
+        145.3127,
+        1810.5325
+      ],
+      [
+        158.2767,
+        1812.8715
+      ],
+      [
+        171.3745,
+        1814.2796
+      ]
+    ],
+    "source": "polygon",
+    "format": "polyline"
+  },
+  "silk": [
+    {
+      "ID": "04d03b6e54be8e9de23",
+      "Kind": "attribute",
+      "Key": "Footprint",
+      "Text": "HDR-TH_8P-P2.54-V-M-R2-C4-S2.54_PZ254V-22-XX-A31-1120",
+      "Layer": 4,
+      "Mirror": false,
+      "Reverse": false,
+      "Rotation": 180,
+      "FontSize": 45,
+      "CompID": "04d03b6e54be8e9d",
+      "CompLayer": 2,
+      "X": 0,
+      "Y": 0,
+      "BBox": null
+    },
+    {
+      "ID": "04d03b6e54be8e9de24",
+      "Kind": "attribute",
+      "Key": "Designator",
+      "Text": "J1",
+      "Layer": 4,
+      "Mirror": false,
+      "Reverse": false,
+      "Rotation": 180,
+      "FontSize": 45,
+      "CompID": "04d03b6e54be8e9d",
+      "CompLayer": 2,
+      "X": 277.7998,
+      "Y": 47.3743,
+      "BBox": {
+        "MinX": 277.7998,
+        "MinY": 2.374299999999998,
+        "MaxX": 313.8998,
+        "MaxY": 47.3743
+      }
+    },
+    {
+      "ID": "04d03b6e54be8e9de0",
+      "Kind": "attribute",
+      "Key": "Device",
+      "Text": "YXY-PZ2.54-2X4PIN-DIP",
+      "Layer": 4,
+      "Mirror": false,
+      "Reverse": false,
+      "Rotation": 180,
+      "FontSize": 45,
+      "CompID": "04d03b6e54be8e9d",
+      "CompLayer": 2,
+      "X": 0,
+      "Y": 0,
+      "BBox": null
+    },
+    {
+      "ID": "4f014cf6e55b036fe31",
+      "Kind": "attribute",
+      "Key": "Footprint",
+      "Text": "HDR-TH_12P-P2.54-V-M-R2-C6-S2.54_77313-101-12LF",
+      "Layer": 4,
+      "Mirror": false,
+      "Reverse": false,
+      "Rotation": 0,
+      "FontSize": 45,
+      "CompID": "4f014cf6e55b036f",
+      "CompLayer": 2,
+      "X": 0,
+      "Y": 0,
+      "BBox": null
+    },
+    {
+      "ID": "4f014cf6e55b036fe32",
+      "Kind": "attribute",
+      "Key": "Designator",
+      "Text": "J2",
+      "Layer": 4,
+      "Mirror": false,
+      "Reverse": false,
+      "Rotation": 0,
+      "FontSize": 45,
+      "CompID": "4f014cf6e55b036f",
+      "CompLayer": 2,
+      "X": 2189.0132,
+      "Y": 261.8623,
+      "BBox": {
+        "MinX": 2141.9132,
+        "MinY": 261.8623,
+        "MaxX": 2189.0132,
+        "MaxY": 306.8623
+      }
+    },
+    {
+      "ID": "4f014cf6e55b036fe0",
+      "Kind": "attribute",
+      "Key": "Device",
+      "Text": "YXY-PZ2.54-2X6PIN-DIP",
+      "Layer": 4,
+      "Mirror": false,
+      "Reverse": false,
+      "Rotation": 0,
+      "FontSize": 45,
+      "CompID": "4f014cf6e55b036f",
+      "CompLayer": 2,
+      "X": 0,
+      "Y": 0,
+      "BBox": null
+    },
+    {
+      "ID": "9176a33ec8cb31fce31",
+      "Kind": "attribute",
+      "Key": "Footprint",
+      "Text": "HDR-TH_12P-P2.54-V-M-R2-C6-S2.54_77313-101-12LF",
+      "Layer": 3,
+      "Mirror": false,
+      "Reverse": false,
+      "Rotation": 0,
+      "FontSize": 45,
+      "CompID": "9176a33ec8cb31fc",
+      "CompLayer": 1,
+      "X": 0,
+      "Y": 0,
+      "BBox": null
+    },
+    {
+      "ID": "9176a33ec8cb31fce32",
+      "Kind": "attribute",
+      "Key": "Designator",
+      "Text": "J10",
+      "Layer": 3,
+      "Mirror": false,
+      "Reverse": false,
+      "Rotation": 0,
+      "FontSize": 45,
+      "CompID": "9176a33ec8cb31fc",
+      "CompLayer": 1,
+      "X": 914.2924,
+      "Y": 1758.0313,
+      "BBox": {
+        "MinX": 914.2924,
+        "MinY": 1758.0313,
+        "MaxX": 979.2924,
+        "MaxY": 1803.0313
+      }
+    },
+    {
+      "ID": "9176a33ec8cb31fce0",
+      "Kind": "attribute",
+      "Key": "Device",
+      "Text": "YXY-PZ2.54-2X6PIN-DIP",
+      "Layer": 3,
+      "Mirror": false,
+      "Reverse": false,
+      "Rotation": 0,
+      "FontSize": 45,
+      "CompID": "9176a33ec8cb31fc",
+      "CompLayer": 1,
+      "X": 0,
+      "Y": 0,
+      "BBox": null
+    },
+    {
+      "ID": "30ab01f664de92f2e1",
+      "Kind": "attribute",
+      "Key": "Designator",
+      "Text": "J3",
+      "Layer": 4,
+      "Mirror": false,
+      "Reverse": false,
+      "Rotation": -90,
+      "FontSize": 45,
+      "CompID": "30ab01f664de92f2",
+      "CompLayer": 2,
+      "X": 2098.2668503937,
+      "Y": 721.531102362205,
+      "BBox": {
+        "MinX": 2053.2668503937,
+        "MinY": 674.431102362205,
+        "MaxX": 2098.2668503937,
+        "MaxY": 721.531102362205
+      }
+    },
+    {
+      "ID": "30ab01f664de92f2091e936f8423c564",
+      "Kind": "attribute",
+      "Key": "3D Model Title",
+      "Text": "CONN-TH_3P-P2.00_TE_292253-3",
+      "Layer": 4,
+      "Mirror": false,
+      "Reverse": false,
+      "Rotation": -90,
+      "FontSize": 45,
+      "CompID": "30ab01f664de92f2",
+      "CompLayer": 2,
+      "X": 2175.1968503937,
+      "Y": 551.181102362205,
+      "BBox": null
+    },
+    {
+      "ID": "30ab01f664de92f28f2453f5acee1a01",
+      "Kind": "attribute",
+      "Key": "3D Model",
+      "Text": "a9520a19719f44d590017de8a7a53ae9|0819f05c4eef4c71ace90d822a990e87",
+      "Layer": 4,
+      "Mirror": false,
+      "Reverse": false,
+      "Rotation": -90,
+      "FontSize": 45,
+      "CompID": "30ab01f664de92f2",
+      "CompLayer": 2,
+      "X": 2175.1968503937,
+      "Y": 551.181102362205,
+      "BBox": null
+    },
+    {
+      "ID": "30ab01f664de92f2ee0",
+      "Kind": "attribute",
+      "Key": "Footprint",
+      "Text": "CONN-TH_3P-P2.00_TE_292253-3",
+      "Layer": 4,
+      "Mirror": false,
+      "Reverse": false,
+      "Rotation": -90,
+      "FontSize": 45,
+      "CompID": "30ab01f664de92f2",
+      "CompLayer": 2,
+      "X": 2175.1968503937,
+      "Y": 551.181102362205,
+      "BBox": null
+    },
+    {
+      "ID": "30ab01f664de92f2e0",
+      "Kind": "attribute",
+      "Key": "Device",
+      "Text": "292253-3",
+      "Layer": 4,
+      "Mirror": false,
+      "Reverse": false,
+      "Rotation": -90,
+      "FontSize": 45,
+      "CompID": "30ab01f664de92f2",
+      "CompLayer": 2,
+      "X": 2175.1968503937,
+      "Y": 551.181102362205,
+      "BBox": null
+    }
+  ],
+  "copperLayers": 2,
+  "routedLines": 0,
+  "capturedAt": "2026-12-05T15:13:39Z",
+  "semanticSha256": "0a3f1686db7e38248bd4397553d46e181cadf8465c8968d659f9a1a7b81fc735"
+}

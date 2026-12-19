@@ -1,0 +1,78 @@
+{
+  "checkpoint": "/mnt/d/\u8d44\u6599/MicroDuck/07_\u672c\u5730\u4eff\u771f/maixcam_training/supermimic/warmstart/actor.pt",
+  "seed": 1907,
+  "tests": {
+    "stand@0.27": {
+      "trials": 6,
+      "completed": 0,
+      "duration_s": 3.96,
+      "mean_tracked_s": 0.4466666579246521,
+      "joint_rmse_deg": 3.7421720027923584,
+      "xy_rmse_cm": 2.664766550064087,
+      "errors_are_pre_failure": true
+    },
+    "stand@0.40": {
+      "trials": 6,
+      "completed": 0,
+      "duration_s": 3.96,
+      "mean_tracked_s": 0.44999998807907104,
+      "joint_rmse_deg": 3.7437307834625244,
+      "xy_rmse_cm": 2.768301010131836,
+      "errors_are_pre_failure": true
+    },
+    "walk_slow@0.27": {
+      "trials": 6,
+      "completed": 0,
+      "duration_s": 7.96,
+      "mean_tracked_s": 0.41333329677581787,
+      "joint_rmse_deg": 6.711648941040039,
+      "xy_rmse_cm": 2.056633234024048,
+      "errors_are_pre_failure": true
+    },
+    "walk_slow@0.40": {
+      "trials": 6,
+      "completed": 0,
+      "duration_s": 7.96,
+      "mean_tracked_s": 0.47333329916000366,
+      "joint_rmse_deg": 7.304152965545654,
+      "xy_rmse_cm": 3.4897401332855225,
+      "errors_are_pre_failure": true
+    },
+    "turn_left@0.27": {
+      "trials": 6,
+      "completed": 0,
+      "duration_s": 7.96,
+      "mean_tracked_s": 0.429999977350235,
+      "joint_rmse_deg": 7.994385719299316,
+      "xy_rmse_cm": 2.681384801864624,
+      "errors_are_pre_failure": true
+    },
+    "turn_left@0.40": {
+      "trials": 6,
+      "completed": 0,
+      "duration_s": 7.96,
+      "mean_tracked_s": 0.46666666865348816,
+      "joint_rmse_deg": 7.807003498077393,
+      "xy_rmse_cm": 4.267406940460205,
+      "errors_are_pre_failure": true
+    },
+    "turn_right@0.27": {
+      "trials": 6,
+      "completed": 0,
+      "duration_s": 7.96,
+      "mean_tracked_s": 0.40333330631256104,
+      "joint_rmse_deg": 7.165073394775391,
+      "xy_rmse_cm": 1.2347121238708496,
+      "errors_are_pre_failure": true
+    },
+    "turn_right@0.40": {
+      "trials": 6,
+      "completed": 0,
+      "duration_s": 7.96,
+      "mean_tracked_s": 0.503333330154419,
+      "joint_rmse_deg": 7.521612644195557,
+      "xy_rmse_cm": 3.744598865509033,
+      "errors_are_pre_failure": true
+    }
+  }
+}

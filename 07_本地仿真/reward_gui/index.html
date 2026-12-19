@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>奖励调参 · MicroDuck</title>
+<style>
+  :root { --bg:#15171a; --panel:#1d2024; --line:#2c3035; --fg:#e6e8ea; --dim:#8d949c; --accent:#4ea1ff; --ok:#3ecf8e; --warn:#f0a020; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:13px/1.6 system-ui,"Segoe UI",sans-serif; }
+  header { padding:12px 18px; border-bottom:1px solid var(--line); display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+  h1 { font-size:14px; font-weight:500; margin:0; }
+  .tag { color:var(--dim); font-size:12px; }
+  main { display:grid; grid-template-columns: minmax(420px, 1fr) minmax(380px, 1fr); gap:0; height:calc(100vh - 52px); }
+  #left { overflow:auto; padding:14px 18px; border-right:1px solid var(--line); }
+  #right { display:flex; flex-direction:column; }
+  .grp { border:1px solid var(--line); border-radius:8px; padding:10px 12px; margin-bottom:10px; background:var(--panel); }
+  .grp h3 { margin:0 0 8px; font-size:13px; font-weight:500; }
+  .grp .fn { color:var(--dim); font-size:11px; font-weight:400; display:block; margin-top:2px; }
+  .row { display:grid; grid-template-columns: 92px 1fr 74px; gap:10px; align-items:center; margin:6px 0; }
+  .row label { color:var(--dim); font-size:12px; }
+  input[type=range] { width:100%; accent-color:var(--accent); }
+  input[type=number] { width:74px; background:#0f1114; color:var(--fg); border:1px solid var(--line); border-radius:5px; padding:3px 6px; font-size:12px; }
+  button { background:var(--accent); color:#08111c; border:0; border-radius:6px; padding:7px 14px; font-size:13px; font-weight:500; cursor:pointer; }
+  button.ghost { background:transparent; color:var(--fg); border:1px solid var(--line); }
+  button:disabled { opacity:.45; cursor:default; }
+  select { background:#0f1114; color:var(--fg); border:1px solid var(--line); border-radius:6px; padding:6px 8px; }
+  #chart { height:180px; border-bottom:1px solid var(--line); position:relative; }
+  #chart canvas { width:100%; height:100%; display:block; }
+  #log { flex:1; overflow:auto; margin:0; padding:12px; font:12px/1.5 ui-monospace,Consolas,monospace; color:#c9d1d9; white-space:pre-wrap; }
+  .status { font-size:12px; color:var(--dim); }
+  .dot { width:8px;height:8px;border-radius:50%;display:inline-block;background:#555;margin-right:6px; }
+  .dot.on { background:var(--ok); }
+</style>
+</head>
+<body>
+<header>
+  <h1>奖励调参</h1>
+  <select id="task"></select>
+  <span class="status"><span class="dot" id="dot"></span><span id="stateText">就绪</span></span>
+  <span style="flex:1"></span>
+  <label class="tag">迭代 <input type="number" id="iters" value="20" min="1" max="5000" style="width:70px"></label>
+  <label class="tag">环境数 <input type="number" id="envs" value="16" min="1" max="256" style="width:64px"></label>
+  <button id="run">开始训练</button>
+  <button id="stop" class="ghost">停止</button>
+</header>
+
+<main>
+  <section id="left"><div id="form"></div></section>
+  <section id="right">
+    <div id="chart"><canvas id="cv"></canvas></div>
+    <pre id="log">等待开始…</pre>
+  </section>
+</main>
+
+<script>
+const $ = s => document.querySelector(s);
+let schema = null, timer = null;
+
+async function loadTasks() {
+  const list = await (await fetch('/api/tasks')).json();
+  const sel = $('#task');
+  sel.innerHTML = list.map(t => `<option value="${t}">${t}</option>`).join('');
+  if (!list.length) { $('#form').textContent = '没找到任务配置，检查 unilab/src/unilab/conf/ppo/task/'; return; }
+  await loadSchema();
+}
+async function loadSchema() {
+  schema = await (await fetch('/api/schema?task=' + $('#task').value)).json();
+  render();
+}
+function render() {
+  if (!schema || !schema.reward_groups) { $('#form').textContent = '这个任务没有 reward 段'; return; }
+  $('#form').innerHTML = schema.reward_groups.map(g => `
+    <div class="grp">
+      <h3>${g.term}<span class="fn">${g.func || ''}</span></h3>
+      ${g.items.map(it => `
+        <div class="row">
+          <label title="${it.path}">${it.label}</label>
+          <input type="range" data-path="${it.path}" min="${it.min}" max="${it.max}" step="${it.step}" value="${it.value}">
+          <input type="number" data-path="${it.path}" step="${it.step}" value="${it.value}">
+        </div>`).join('')}
+    </div>`).join('');
+
+  document.querySelectorAll('input[type=range]').forEach(r => {
+    r.addEventListener('input', () => {
+      document.querySelector(`input[type=number][data-path="${r.dataset.path}"]`).value = r.value;
+    });
+  });
+  document.querySelectorAll('input[type=number]').forEach(n => {
+    n.addEventListener('input', () => {
+      const r = document.querySelector(`input[type=range][data-path="${n.dataset.path}"]`);
+      if (r) r.value = n.value;
+    });
+  });
+}
+
+function overrides() {
+  const out = [];
+  document.querySelectorAll('input[type=number]').forEach(n => {
+    out.push(`${n.dataset.path}=${n.value}`);
+  });
+  return out;
+}
+
+async function run() {
+  const body = {
+    task: $('#task').value,
+    overrides: overrides(),
+    iterations: +$('#iters').value,
+    envs: +$('#envs').value,
+  };
+  $('#log').textContent = '启动中…';
+  const r = await (await fetch('/api/run', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)})).json();
+  if (!r.ok) { $('#log').textContent = '启动失败：' + (r.error || ''); return; }
+  poll();
+}
+async function stop() {
+  await fetch('/api/stop', {method:'POST'});
+}
+
+function draw(curves) {
+  const cv = $('#cv'), ctx = cv.getContext('2d');
+  const w = cv.width = cv.clientWidth * devicePixelRatio;
+  const h = cv.height = cv.clientHeight * devicePixelRatio;
+  ctx.clearRect(0,0,w,h);
+  if (curves.length < 2) { ctx.fillStyle='#8d949c'; ctx.font=`${12*devicePixelRatio}px system-ui`; ctx.fillText('训练开始后显示 Mean reward 曲线', 12, h/2); return; }
+  const ys = curves.map(c => c[1]);
+  const lo = Math.min(...ys), hi = Math.max(...ys), pad = (hi-lo)*0.15 || 1;
+  const y0 = lo-pad, y1 = hi+pad;
+  const X = i => 10 + i * (w-20) / (curves.length-1);
+  const Y = v => h - 20 - (v-y0)/(y1-y0) * (h-40);
+  ctx.strokeStyle='#2c3035'; ctx.lineWidth=1*devicePixelRatio;
+  ctx.beginPath(); ctx.moveTo(10,h-20); ctx.lineTo(w-10,h-20); ctx.stroke();
+  ctx.strokeStyle='#4ea1ff'; ctx.lineWidth=2*devicePixelRatio; ctx.beginPath();
+  curves.forEach((c,i) => i ? ctx.lineTo(X(i),Y(c[1])) : ctx.moveTo(X(i),Y(c[1])));
+  ctx.stroke();
+  ctx.fillStyle='#8d949c'; ctx.font=`${11*devicePixelRatio}px system-ui`;
+  ctx.fillText(`最高 ${hi.toFixed(2)}`, 12, 16*devicePixelRatio);
+  ctx.fillText(`最低 ${lo.toFixed(2)}`, 12, h-6*devicePixelRatio);
+}
+
+async function poll() {
+  clearTimeout(timer);
+  const s = await (await fetch('/api/state')).json();
+  $('#dot').classList.toggle('on', s.running);
+  $('#stateText').textContent = s.running ? '训练中' : (s.curves.length ? '已结束' : '就绪');
+  $('#run').disabled = s.running;
+  $('#log').textContent = s.log.join('\n');
+  $('#log').scrollTop = $('#log').scrollHeight;
+  draw(s.curves);
+  timer = setTimeout(poll, 1000);
+}
+
+$('#run').onclick = run;
+$('#stop').onclick = stop;
+$('#task').onchange = loadSchema;
+loadTasks().then(poll);
+</script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+logs/rsl_rl/microduck_maixcam_posture/2026-12-11_01-59-13_stable-20261211-015817/model_538.pt

@@ -1,0 +1,196 @@
+{
+  "id": "req_1391",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-05T13:12:44.3612124Z",
+  "ok": true,
+  "result": {
+    "check": null,
+    "componentCount": 3,
+    "components": [
+      {
+        "componentType": "sheet",
+        "designator": "",
+        "footprint": {
+          "uuid": ""
+        },
+        "name": "",
+        "pins": [],
+        "primitiveId": "e1",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "componentType": "part",
+        "designator": "J1",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-TH_8P-P2.54-V-M-R2-C4-S2.54_PZ254V-22-XX-A31-1120",
+          "uuid": "4de558d198ff3d25"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "8",
+            "net": null,
+            "number": "8"
+          },
+          {
+            "name": "3",
+            "net": null,
+            "number": "3"
+          },
+          {
+            "name": "6",
+            "net": null,
+            "number": "6"
+          },
+          {
+            "name": "5",
+            "net": null,
+            "number": "5"
+          },
+          {
+            "name": "4",
+            "net": null,
+            "number": "4"
+          },
+          {
+            "name": "7",
+            "net": null,
+            "number": "7"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "fc80c97fda24c6af",
+        "supplierId": "C56434770",
+        "uniqueId": "",
+        "x": 350,
+        "y": 560
+      },
+      {
+        "componentType": "part",
+        "designator": "J2",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-TH_12P-P2.54-V-M-R2-C6-S2.54_77313-101-12LF",
+          "uuid": "9ff0dd8cd80f6a14"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "12",
+            "net": null,
+            "number": "12"
+          },
+          {
+            "name": "3",
+            "net": null,
+            "number": "3"
+          },
+          {
+            "name": "10",
+            "net": null,
+            "number": "10"
+          },
+          {
+            "name": "5",
+            "net": null,
+            "number": "5"
+          },
+          {
+            "name": "8",
+            "net": null,
+            "number": "8"
+          },
+          {
+            "name": "7",
+            "net": null,
+            "number": "7"
+          },
+          {
+            "name": "6",
+            "net": null,
+            "number": "6"
+          },
+          {
+            "name": "9",
+            "net": null,
+            "number": "9"
+          },
+          {
+            "name": "4",
+            "net": null,
+            "number": "4"
+          },
+          {
+            "name": "11",
+            "net": null,
+            "number": "11"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "a6ef949d826b8955",
+        "supplierId": "C56434772",
+        "uniqueId": "",
+        "x": 690,
+        "y": 560
+      }
+    ],
+    "floatingPinCount": 20,
+    "floatingPins": [
+      "J1.1",
+      "J1.8",
+      "J1.3",
+      "J1.6",
+      "J1.5",
+      "J1.4",
+      "J1.7",
+      "J1.2",
+      "J2.1",
+      "J2.12",
+      "J2.3",
+      "J2.10",
+      "J2.5",
+      "J2.8",
+      "J2.7",
+      "J2.6",
+      "J2.9",
+      "J2.4",
+      "J2.11",
+      "J2.2"
+    ],
+    "netCount": 0,
+    "netlistAvailable": true,
+    "nets": []
+  },
+  "context": {
+    "projectUuid": "a4b16487bf9f45ee9432eb75375280d4",
+    "projectName": "微型双足机器人 - EasyDuck",
+    "documentUuid": "432d64cc00b9a43e",
+    "documentType": "schematic",
+    "tabId": "432d64cc00b9a43e@a4b16487bf9f45ee9432eb75375280d4"
+  },
+  "seq": 153,
+  "seqAbandoned": 0
+}

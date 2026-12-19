@@ -1,0 +1,7 @@
+﻿name,form,case,body_seed,anchor_seed,pulses,controller_accept,reason,measured_peak_mm,truth_stop_mm,truth_plus2_mm,truth_peak_mm,truth_max_speed_mm_s,truth_over_5mm,samples_5ms,completion,truth_pass,demonstrated,earliest_delay_ms,latest_delay_ms,effective_min_ms,effective_max_ms,rejected_age_ms,reject_after_loss_ms
+walk_tracked,walk,tracked,67173,83057,9,True,settled,2.1530699187838764,0.9013992798773788,1.0429326289297507,1.0439949115238272,0.3776073887690138,0,801,True,True,True,60.0,100.0,235.0,275.0,,
+walk_uncorrected,walk,uncorrected,67173,83057,5,True,settled,3.9663896259890077,11.156023076401972,11.116278743973044,11.17388221168667,0.5115468551226374,801,801,True,False,False,,,,,,
+walk_occluded,walk,occluded,67173,83057,1,False,anchor_timeout,,,,,,,0,False,,False,60.0,140.0,235.0,315.0,160.0,140.0
+roll_tracked,roll,tracked,67174,83058,3,True,settled,3.5277826769149763,2.36157673959569,2.5916827046248283,2.5916827046248283,0.4769906279350808,0,801,True,True,True,60.0,100.0,235.0,275.0,,
+roll_uncorrected,roll,uncorrected,67174,83058,2,True,settled,2.596939026009317,12.79436653707842,12.780004195390699,12.810400844955076,0.18278441111537033,801,801,True,False,False,,,,,,
+roll_occluded,roll,occluded,67174,83058,1,False,anchor_timeout,,,,,,,0,False,,False,60.0,140.0,235.0,315.0,160.0,140.0

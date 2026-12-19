@@ -1,0 +1,30 @@
+{
+  "straight": {
+    "frames": 13,
+    "detections": 0,
+    "valid_offset_pairs": 0,
+    "offset_pair_tests": 5,
+    "median_abs_px": null
+  },
+  "ring_a": {
+    "frames": 13,
+    "detections": 0,
+    "valid_offset_pairs": 0,
+    "offset_pair_tests": 5,
+    "median_abs_px": null
+  },
+  "ring_b": {
+    "frames": 13,
+    "detections": 0,
+    "valid_offset_pairs": 0,
+    "offset_pair_tests": 5,
+    "median_abs_px": null
+  },
+  "ramp": {
+    "frames": 13,
+    "detections": 0,
+    "valid_offset_pairs": 0,
+    "offset_pair_tests": 5,
+    "median_abs_px": null
+  }
+}

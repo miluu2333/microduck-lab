@@ -1,0 +1,3 @@
+WARNING Tue Dec 15 16:18:34 2026: Attach conflict when attaching 'microduck_roller_rear' to 'mjlab scene', policy is 'warning'
+memory: parent has -1, child has 16777216, keeping parent value
+

@@ -1,0 +1,13 @@
+[
+  {
+    "description": "功能类型:降压型;工作电压:4.5V~28V;输出电压:600mV~13V;输出电流:10A;输出类型:可调;",
+    "footprintName": "VQFN-HR-10_L3.0-W3.0_TI_RPA",
+    "lcsc": "C22392669",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "TI(德州仪器)",
+    "manufacturerId": "TPS56A37RPAR",
+    "name": "TPS56A37RPAR",
+    "symbolName": "TPS56A37RPAR",
+    "uuid": "dd8a2b9a40df4864964a1c42c8d3a3c4"
+  }
+]

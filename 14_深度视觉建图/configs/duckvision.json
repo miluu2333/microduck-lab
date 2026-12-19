@@ -1,0 +1,36 @@
+{
+  "camera": {
+    "rgb_w": 320,
+    "rgb_h": 240,
+    "fov_h_deg": 62.0
+  },
+  "tof": {
+    "w": 100,
+    "h": 100,
+    "fov_h_deg": 62.0,
+    "fov_v_deg": 48.3,
+    "max_range_m": 6.0
+  },
+  "mount": {
+    "height_m": 0.32,
+    "yaw_offset_deg": 0.0,
+    "pitch_offset_deg": 0.0
+  },
+  "map": {
+    "bounds": [
+      -1.0,
+      -3.0,
+      7.0,
+      3.0
+    ],
+    "res_m": 0.05,
+    "voxel_m": 0.03
+  },
+  "pipeline": {
+    "alpha_rot": 0.1,
+    "zoom": 1.06,
+    "cmd_speed": 0.0,
+    "prior_weight_t": 0.2,
+    "prior_weight_r": 3.0
+  }
+}

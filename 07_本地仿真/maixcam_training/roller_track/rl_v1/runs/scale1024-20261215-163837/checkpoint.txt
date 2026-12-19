@@ -1,0 +1,1 @@
+logs/rsl_rl/microduck_roller_course/2026-12-15_16-38-56_scale1024-20261215-163837/model_822.pt

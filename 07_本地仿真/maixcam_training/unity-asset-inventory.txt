@@ -1,0 +1,464 @@
+Counter({('globalgamemanagers.assets', 'MonoScript'): 428, ('level0', 'GameObject'): 396, ('level0', 'MonoBehaviour'): 317, ('level0', 'RectTransform'): 293, ('level0', 'CanvasRenderer'): 167, ('level0', 'Transform'): 103, ('level0', 'MeshRenderer'): 84, ('level0', 'MeshFilter'): 68, ('level0', 'BoxCollider'): 38, ('sharedassets0.assets', 'Mesh'): 24, ('sharedassets0.assets', 'Material'): 19, ('level0', 'MeshCollider'): 18, ('sharedassets0.assets', 'Texture2D'): 12, ('level0', 'TextMesh'): 8, ('sharedassets0.assets', 'Sprite'): 7, ('sharedassets0.assets', 'Shader'): 5, ('level0', 'Camera'): 4, ('level0', 'AudioSource'): 4, ('level0', 'WheelCollider'): 4, ('level0', 'Canvas'): 4, ('resources.assets', 'Material'): 4, ('level0', 'Animator'): 3, ('sharedassets0.assets', 'AudioClip'): 3, ('sharedassets0.assets', 'AnimatorController'): 3, ('sharedassets0.assets', 'MonoBehaviour'): 3, ('resources.assets', 'MonoBehaviour'): 3, ('level0', 'AudioListener'): 2, ('level0', 'Light'): 2, ('level0', 'LineRenderer'): 2, ('level0', 'CapsuleCollider'): 2, ('sharedassets0.assets', 'AnimationClip'): 2, ('sharedassets0.assets', 'CustomRenderTexture'): 2, ('sharedassets0.assets', 'PhysicMaterial'): 2, ('sharedassets0.assets', 'GameObject'): 2, ('sharedassets0.assets', 'Transform'): 2, ('sharedassets0.assets', 'MeshRenderer'): 2, ('sharedassets0.assets', 'MeshFilter'): 2, ('resources.assets', 'Texture2D'): 2, ('resources.assets', 'TextAsset'): 2, ('globalgamemanagers.assets', 'Texture2D'): 2, ('globalgamemanagers.assets', 'Sprite'): 2, ('level0', 'Cubemap'): 1, ('level0', 'Rigidbody'): 1, ('level0', 'RenderSettings'): 1, ('level0', 'LightmapSettings'): 1, ('level0', 'NavMeshSettings'): 1, ('level0', 'ParticleSystem'): 1, ('level0', 'ParticleSystemRenderer'): 1, ('level0', 'SpriteRenderer'): 1, ('sharedassets0.assets', 'PreloadData'): 1, ('sharedassets0.assets', 'Font'): 1, ('resources.assets', 'Shader'): 1, ('resources.assets', 'Font'): 1, ('globalgamemanagers.assets', 'PreloadData'): 1, ('globalgamemanagers.assets', 'Material'): 1})
+NAME INSPECT
+level0 2 GameObject title
+level0 3 GameObject title
+level0 4 GameObject main_show
+level0 5 GameObject RearLeft
+level0 6 GameObject vision_code
+level0 7 GameObject title
+level0 8 GameObject EventSystem
+level0 9 GameObject track
+level0 10 GameObject up_frame
+level0 11 GameObject Main Camera
+level0 12 GameObject Viewport
+level0 13 GameObject 画面参数
+level0 14 GameObject content
+level0 15 GameObject Timer_show
+level0 16 GameObject 蜂鸣器
+level0 17 GameObject Main_Camera
+level0 18 GameObject 路线
+level0 19 GameObject line
+level0 20 GameObject Free Camera
+level0 21 GameObject 右侧
+level0 22 GameObject 按钮
+level0 23 GameObject Content
+level0 24 GameObject Sliding Area
+level0 25 GameObject content
+level0 26 GameObject Debug
+level0 27 GameObject content
+level0 28 GameObject content
+level0 29 GameObject move_code
+level0 30 GameObject title
+level0 31 GameObject Scrollbar Horizontal
+level0 32 GameObject content
+level0 33 GameObject content
+level0 34 GameObject Cube
+level0 35 GameObject 其它物件
+level0 36 GameObject 标题
+level0 37 GameObject RearRight
+level0 38 GameObject Handle
+level0 39 GameObject 退出按钮
+level0 40 GameObject Handle
+level0 41 GameObject LEFT
+level0 42 GameObject time_control
+level0 43 GameObject Cube
+level0 44 GameObject 检查点
+level0 45 GameObject right_frame
+level0 46 GameObject screen
+level0 47 GameObject Directional Light
+level0 48 GameObject content
+level0 49 GameObject title
+level0 50 GameObject 标题
+level0 51 GameObject title
+level0 52 GameObject right_frame
+level0 53 GameObject 左侧
+level0 54 GameObject title
+level0 55 GameObject 左侧
+level0 56 GameObject CODE
+level0 57 GameObject LOGO
+level0 58 GameObject best_score
+level0 59 GameObject FrontLeft
+level0 60 GameObject Sliding Area
+level0 61 GameObject title
+level0 62 GameObject af_deal_vison
+level0 63 GameObject Cylinder
+level0 64 GameObject up_frame
+level0 65 GameObject UI
+level0 66 GameObject last_time
+level0 67 GameObject title
+level0 68 GameObject Scrollbar Vertical
+level0 69 GameObject ground
+level0 70 GameObject title
+level0 71 GameObject no_deal_vison
+level0 72 GameObject main_value
+level0 73 GameObject 标题
+level0 74 GameObject RIGHT
+level0 75 GameObject 右侧
+level0 76 GameObject content
+level0 77 GameObject 右侧
+level0 78 GameObject Sliding Area
+level0 79 GameObject Handle
+level0 80 GameObject last_last_time
+level0 81 GameObject other_code
+level0 82 GameObject 赛道参数
+level0 83 GameObject 标题
+level0 84 GameObject title
+level0 85 GameObject 重心调整
+level0 86 GameObject Scrollbar Horizontal
+level0 87 GameObject best_time
+level0 88 GameObject times
+level0 89 GameObject title
+level0 90 GameObject title
+level0 91 GameObject camera_vision
+level0 92 GameObject Scrollbar Vertical
+level0 93 GameObject Debug_show
+level0 94 GameObject down_frame
+level0 95 GameObject 摄像头
+level0 96 GameObject af_deal_vison
+level0 97 GameObject Viewport
+level0 98 GameObject Control_Canvas
+level0 99 GameObject Camera
+level0 100 GameObject Points
+level0 101 GameObject 镜头
+level0 102 GameObject Particle System
+level0 103 GameObject Car
+level0 104 GameObject light spot
+level0 105 GameObject left_frame
+level0 106 GameObject 小车参数
+level0 107 GameObject 轮子
+level0 108 GameObject timer
+level0 109 GameObject Sliding Area
+level0 110 GameObject left_frame
+level0 111 GameObject max_speed
+level0 112 GameObject Content
+level0 113 GameObject 碰撞箱
+level0 114 GameObject best_steady
+level0 115 GameObject title
+level0 116 GameObject 碳杆
+level0 117 GameObject down_frame
+level0 118 GameObject screen
+level0 119 GameObject cross
+level0 120 GameObject Confirm
+level0 121 GameObject 路线
+level0 122 GameObject Target_Path
+level0 123 GameObject Handle
+level0 124 GameObject Cylinder
+level0 125 GameObject 标题
+level0 126 GameObject FrontRight
+level0 127 GameObject 左侧
+level0 128 GameObject 负压风扇
+level0 129 GameObject Timer
+level0 130 GameObject 按钮
+level0 131 GameObject Handle
+level0 132 GameObject Handle
+level0 133 GameObject Handle
+level0 134 GameObject Handle
+level0 135 GameObject Handle
+level0 136 GameObject Handle
+level0 137 GameObject Handle
+level0 138 GameObject Handle
+level0 139 GameObject Handle
+level0 140 GameObject Handle
+level0 141 GameObject Handle
+level0 142 GameObject Handle
+level0 143 GameObject Handle
+level0 144 GameObject Handle
+level0 145 GameObject 坡道2
+level0 146 GameObject 滑动条
+level0 147 GameObject 滑动条
+level0 148 GameObject 滑动条
+level0 149 GameObject 滑动条
+level0 150 GameObject 滑动条
+level0 151 GameObject 滑动条
+level0 152 GameObject 滑动条
+level0 153 GameObject 滑动条
+level0 154 GameObject 滑动条
+level0 155 GameObject 滑动条
+level0 156 GameObject 滑动条
+level0 157 GameObject 滑动条
+level0 158 GameObject 滑动条
+level0 159 GameObject 滑动条
+level0 160 GameObject 值
+level0 161 GameObject 值
+level0 162 GameObject 值
+level0 163 GameObject 值
+level0 164 GameObject 值
+level0 165 GameObject 值
+level0 166 GameObject 值
+level0 167 GameObject 值
+level0 168 GameObject 值
+level0 169 GameObject 值
+level0 170 GameObject 值
+level0 171 GameObject 值
+level0 172 GameObject 值
+level0 173 GameObject 值
+level0 174 GameObject 柱体
+level0 175 GameObject 柱体
+level0 176 GameObject 负压开关
+level0 177 GameObject Text (TMP)
+level0 178 GameObject Car_Chassis
+level0 179 GameObject 赛道6
+level0 180 GameObject 赛道2
+level0 181 GameObject 赛道4
+level0 182 GameObject 负压风扇1
+level0 183 GameObject 负压风扇2
+level0 184 GameObject 赛道7
+level0 185 GameObject 赛道10
+level0 186 GameObject 赛道3
+level0 187 GameObject 赛道8
+level0 188 GameObject 赛道0
+level0 189 GameObject 赛道9
+level0 190 GameObject 赛道5
+level0 191 GameObject 车体模型
+level0 192 GameObject 赛道1
+level0 193 GameObject 标题
+level0 194 GameObject Fill Area
+level0 195 GameObject Fill Area
+level0 196 GameObject Fill Area
+level0 197 GameObject Fill Area
+level0 198 GameObject Fill Area
+level0 199 GameObject Fill Area
+level0 200 GameObject Fill Area
+level0 201 GameObject Fill Area
+level0 202 GameObject Fill Area
+level0 203 GameObject Fill Area
+level0 204 GameObject Fill Area
+level0 205 GameObject Fill Area
+level0 206 GameObject Fill Area
+level0 207 GameObject Fill Area
+level0 208 GameObject Car_Wheel_RearLeft
+level0 209 GameObject Text
+level0 210 GameObject Text
+level0 211 GameObject Text
+level0 212 GameObject 路障2
+level0 213 GameObject Placeholder
+level0 214 GameObject Placeholder
+level0 215 GameObject Placeholder
+level0 216 GameObject 标题
+level0 217 GameObject 标题
+level0 218 GameObject 标题
+level0 219 GameObject 标题
+level0 220 GameObject 标题
+level0 221 GameObject 标题
+level0 222 GameObject 标题
+level0 223 GameObject 标题
+level0 224 GameObject 标题
+level0 225 GameObject 标题
+level0 226 GameObject 标题
+level0 227 GameObject 标题
+level0 228 GameObject 标题
+level0 229 GameObject 标题
+level0 230 GameObject 坡道2
+level0 231 GameObject 立方体
+level0 232 GameObject 立方体
+level0 233 GameObject 标题
+level0 234 GameObject Canvas
+level0 235 GameObject Background (1)
+level0 236 GameObject Fill
+level0 237 GameObject Background
+level0 238 GameObject ClockSlider
+level0 239 GameObject Handle
+level0 240 GameObject Slider
+level0 241 GameObject Handle Slide Area
+level0 242 GameObject Fill Area
+level0 243 GameObject 坡道2
+level0 244 GameObject 坡道2
+level0 245 GameObject 坡道2
+level0 246 GameObject 柱体.001
+level0 247 GameObject 柱体.001
+level0 248 GameObject 检查线
+level0 249 GameObject Image
+level0 250 GameObject 发车
+level0 251 GameObject 重置算法
+level0 252 GameObject 快进
+level0 253 GameObject 播放/暂停
+level0 254 GameObject 改变方向
+level0 255 GameObject 重置车辆
+level0 256 GameObject 倒退
+level0 257 GameObject 切换视角
+level0 258 GameObject 隐藏控制台
+level0 259 GameObject 赛道修改
+level0 260 GameObject 标题
+level0 261 GameObject 标题
+level0 262 GameObject 标题
+level0 263 GameObject 坡道1
+level0 264 GameObject 按钮
+level0 265 GameObject 按钮
+level0 266 GameObject 按钮
+level0 267 GameObject 按钮
+level0 268 GameObject 按钮
+level0 269 GameObject 按钮
+level0 270 GameObject 按钮
+level0 271 GameObject 按钮
+level0 272 GameObject 按钮
+level0 273 GameObject 按钮
+level0 274 GameObject Background
+level0 275 GameObject Background
+level0 276 GameObject Background
+level0 277 GameObject Background
+level0 278 GameObject Background
+level0 279 GameObject Background
+level0 280 GameObject Background
+level0 281 GameObject Background
+level0 282 GameObject Background
+level0 283 GameObject Background
+level0 284 GameObject Background
+level0 285 GameObject Background
+level0 286 GameObject Background
+level0 287 GameObject Background
+level0 288 GameObject Handle Slide Area
+level0 289 GameObject Handle Slide Area
+level0 290 GameObject Handle Slide Area
+level0 291 GameObject Handle Slide Area
+level0 292 GameObject Handle Slide Area
+level0 293 GameObject Handle Slide Area
+level0 294 GameObject Handle Slide Area
+level0 295 GameObject Handle Slide Area
+level0 296 GameObject Handle Slide Area
+level0 297 GameObject Handle Slide Area
+level0 298 GameObject Handle Slide Area
+level0 299 GameObject Handle Slide Area
+level0 300 GameObject Handle Slide Area
+level0 301 GameObject Handle Slide Area
+level0 302 GameObject ESC
+level0 303 GameObject 重心Z
+level0 304 GameObject 重心Y
+level0 305 GameObject 重心X
+level0 306 GameObject title
+level0 307 GameObject Car_Wheel_FrontLeft
+level0 308 GameObject 标题
+level0 309 GameObject 标题
+level0 310 GameObject 标题
+level0 311 GameObject 标题
+level0 312 GameObject 标题
+level0 313 GameObject 标题
+level0 314 GameObject 标题
+level0 315 GameObject 标题
+level0 316 GameObject 标题
+level0 317 GameObject 标题
+level0 318 GameObject 路障1
+level0 319 GameObject 地图
+level0 320 GameObject yes
+level0 321 GameObject 锥体
+level0 322 GameObject 锥体
+level0 323 GameObject Text Area
+level0 324 GameObject Text Area
+level0 325 GameObject Text Area
+level0 326 GameObject Text (TMP)
+level0 327 GameObject Car_Wheel_RearRight
+level0 328 GameObject 输入框
+level0 329 GameObject 输入框
+level0 330 GameObject 输入框
+level0 331 GameObject 检查线 (27)
+level0 332 GameObject 检查线 (24)
+level0 333 GameObject 检查线 (21)
+level0 334 GameObject 检查线 (2)
+level0 335 GameObject 检查线 (11)
+level0 336 GameObject 检查线 (15)
+level0 337 GameObject 检查线 (13)
+level0 338 GameObject 检查线 (9)
+level0 339 GameObject 检查线 (12)
+level0 340 GameObject 检查线 (19)
+level0 341 GameObject 检查线 (6)
+level0 342 GameObject 检查线 (17)
+level0 343 GameObject 检查线 (23)
+level0 344 GameObject 检查线 (7)
+level0 345 GameObject 检查线 (14)
+level0 346 GameObject 检查线 (8)
+level0 347 GameObject 检查线 (3)
+level0 348 GameObject 检查线 (18)
+level0 349 GameObject 检查线 (20)
+level0 350 GameObject 检查线 (1)
+level0 351 GameObject 检查线 (4)
+level0 352 GameObject 检查线 (10)
+level0 353 GameObject 检查线 (22)
+level0 354 GameObject 检查线 (26)
+level0 355 GameObject 检查线 (5)
+level0 356 GameObject 检查线 (16)
+level0 357 GameObject 检查线 (25)
+level0 358 GameObject Fill
+level0 359 GameObject Fill
+level0 360 GameObject Fill
+level0 361 GameObject Fill
+level0 362 GameObject Fill
+level0 363 GameObject Fill
+level0 364 GameObject Fill
+level0 365 GameObject Fill
+level0 366 GameObject Fill
+level0 367 GameObject Fill
+level0 368 GameObject Fill
+level0 369 GameObject Fill
+level0 370 GameObject Fill
+level0 371 GameObject Fill
+level0 372 GameObject 前向摩擦力
+level0 373 GameObject 摄像头俯仰角
+level0 374 GameObject 负压力度
+level0 375 GameObject 车辆质量
+level0 376 GameObject 后轮差速
+level0 377 GameObject 赛道更换
+level0 378 GameObject 时间流速
+level0 379 GameObject 摄像头视野
+level0 380 GameObject 最大速度
+level0 381 GameObject 摄像头高度
+level0 382 GameObject 敏感值
+level0 383 GameObject 侧向摩擦力
+level0 384 GameObject 腐蚀层数
+level0 385 GameObject 前瞻线
+level0 386 GameObject 标题
+level0 387 GameObject 标题
+level0 388 GameObject 标题
+level0 389 GameObject 标题
+level0 390 GameObject 标题
+level0 391 GameObject 标题
+level0 392 GameObject 标题
+level0 393 GameObject 标题
+level0 394 GameObject 标题
+level0 395 GameObject 标题
+level0 396 GameObject Car_Wheel_FrontRight
+level0 397 GameObject no
+sharedassets0.assets 2 Material 材质
+sharedassets0.assets 3 Material simhei Material
+sharedassets0.assets 4 Material Default-Material
+sharedassets0.assets 5 Material Default-Skybox
+sharedassets0.assets 6 Material Default-Line
+sharedassets0.assets 7 Material Default-ParticleSystem
+sharedassets0.assets 8 Material Blue_Point
+sharedassets0.assets 9 Material Car
+sharedassets0.assets 10 Material Ground
+sharedassets0.assets 11 Material Red_Point
+sharedassets0.assets 12 Material Track
+sharedassets0.assets 13 Material Track_Border
+sharedassets0.assets 14 Material Wall
+sharedassets0.assets 15 Material route
+sharedassets0.assets 16 Material 电路板
+sharedassets0.assets 17 Material Font Material
+sharedassets0.assets 18 Material LiberationSans SDF Material
+sharedassets0.assets 19 Material LiberationSans SDF Material
+sharedassets0.assets 20 Material 材质.001
+sharedassets0.assets 21 Texture2D simhei Atlas
+sharedassets0.assets 22 Texture2D Default-ParticleSystem
+sharedassets0.assets 23 Texture2D UISprite
+sharedassets0.assets 24 Texture2D Background
+sharedassets0.assets 25 Texture2D InputFieldBackground
+sharedassets0.assets 26 Texture2D Knob
+sharedassets0.assets 27 Texture2D UIMask
+sharedassets0.assets 28 Texture2D logo_0
+sharedassets0.assets 29 Texture2D 斑马线
+sharedassets0.assets 30 Texture2D Font Texture
+sharedassets0.assets 31 Texture2D LiberationSans SDF Atlas
+sharedassets0.assets 32 Texture2D LiberationSans SDF Atlas
+sharedassets0.assets 33 Mesh 地图
+sharedassets0.assets 34 Mesh Curve
+sharedassets0.assets 35 Mesh Curve
+sharedassets0.assets 36 Mesh Curve
+sharedassets0.assets 37 Mesh Curve
+sharedassets0.assets 38 Mesh Curve
+sharedassets0.assets 39 Mesh Curve
+sharedassets0.assets 40 Mesh Car_Wheel_FrontLeft
+sharedassets0.assets 41 Mesh Curve.004
+sharedassets0.assets 42 Mesh Curve.003
+sharedassets0.assets 43 Mesh 柱体.001
+sharedassets0.assets 44 Mesh Curve.005
+sharedassets0.assets 45 Mesh Curve.005
+sharedassets0.assets 46 Mesh 坡道2
+sharedassets0.assets 47 Mesh 立方体
+sharedassets0.assets 48 Mesh 路障1
+sharedassets0.assets 49 Mesh Car_Chassis
+sharedassets0.assets 50 Mesh 柱体
+sharedassets0.assets 51 Mesh 坡道1
+sharedassets0.assets 52 Mesh 锥体
+sharedassets0.assets 53 Mesh Car_Wheel_RearRight
+sharedassets0.assets 54 Mesh Car_Wheel_RearLeft
+sharedassets0.assets 55 Mesh Car_Wheel_FrontRight
+sharedassets0.assets 56 Mesh 路障2
+sharedassets0.assets 82 GameObject Blue_Point
+sharedassets0.assets 83 GameObject Red_Point
+resources.assets 1 Material LiberationSans SDF - Drop Shadow
+resources.assets 2 Material LiberationSans SDF - Outline
+resources.assets 3 Material Font Material
+resources.assets 4 Material TextMeshPro/Sprite
+resources.assets 5 Texture2D Font Texture
+resources.assets 6 Texture2D EmojiOne
+globalgamemanagers.assets 2 Material Sprites-Default
+globalgamemanagers.assets 3 Texture2D Splash Screen Unity Logo
+globalgamemanagers.assets 4 Texture2D logo_2

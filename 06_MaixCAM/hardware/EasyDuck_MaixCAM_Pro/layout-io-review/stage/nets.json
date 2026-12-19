@@ -1,0 +1,160 @@
+{
+  "count": 31,
+  "nets": [
+    {
+      "color": null,
+      "length": 0,
+      "net": "MAIX_UART1_TX"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "MAIX_UART1_RX"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "MAIX_SERVO_DIR"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "+3V3_LOGIC"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "GND"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "SERVO_TX_DRV"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "SERVO_DATA"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "+6V_SERVO"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "+5V_SYS"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "H3_PIN12"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "H3_PIN11"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "H3_PIN10"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "H3_PIN09"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "H3_PIN08"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "H3_PIN07"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "H3_PIN06"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "H3_PIN05"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "H3_PIN04"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "H3_PIN03"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "H3_PIN02"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "H3_PIN01"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "BT_RX_TO_MAIX"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "BT_TX_FROM_MAIX"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "USB_MAIX_VBUS"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "USB_CC2"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "USB_CC1"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "MAG_5V_IN"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "USB_REF"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "USB_REF_RTN"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "MAIX_UART2_TX"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "MAIX_UART2_RX"
+    }
+  ]
+}

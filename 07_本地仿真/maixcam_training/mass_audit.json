@@ -1,0 +1,46 @@
+{
+  "stock_total_kg": 0.7372431799999999,
+  "fitted_total_kg": 0.7792431799999999,
+  "original_motors": 14,
+  "fitted_motors": 14,
+  "trunk": {
+    "old_kg": 0.199224,
+    "new_kg": 0.261224,
+    "new_com_local_m": [
+      -0.03481657693702612,
+      -2.8035028761588013e-05,
+      0.003839308225454757
+    ]
+  },
+  "jaw": {
+    "old_kg": 0.188766,
+    "new_kg": 0.168766,
+    "new_com_local_m": [
+      0.003321390102468458,
+      0.0013437910489099971,
+      -0.029718565898824365
+    ]
+  },
+  "rear_assumed_g": {
+    "MainPCB": 15,
+    "DisplayBezel": 14,
+    "ExtensionPCB": 17,
+    "FanEnvelope": 5,
+    "FanBar1": 0.5,
+    "FanBar2": 0.5,
+    "Spacer1": 1.25,
+    "Spacer2": 1.25,
+    "Spacer3": 1.25,
+    "Spacer4": 1.25,
+    "ConnectorEnvelopes": 5
+  },
+  "removed_head_boards_assumed_g": {
+    "pcb__raspberry_pi_zero_2_w": 10,
+    "elec_rpi_robot_hat_pcb": 10
+  },
+  "frame_origin_cad_mm": [
+    0.0,
+    0.0,
+    120.0
+  ]
+}

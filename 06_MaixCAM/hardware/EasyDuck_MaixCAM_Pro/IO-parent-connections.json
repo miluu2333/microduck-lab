@@ -1,0 +1,74 @@
+{
+  "connections": [
+    {
+      "pin": "J1:7",
+      "net": "MAIX_UART2_RX",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J1:8",
+      "net": "MAIX_UART2_TX",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J2:1",
+      "net": "H3_PIN01",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J2:2",
+      "net": "H3_PIN02",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J2:3",
+      "net": "H3_PIN03",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J2:4",
+      "net": "H3_PIN04",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J2:5",
+      "net": "H3_PIN05",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J2:6",
+      "net": "H3_PIN06",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J2:7",
+      "net": "H3_PIN07",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J2:8",
+      "net": "H3_PIN08",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J2:9",
+      "net": "H3_PIN09",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J2:10",
+      "net": "H3_PIN10",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J2:11",
+      "net": "H3_PIN11",
+      "kind": "net_port_bi"
+    },
+    {
+      "pin": "J2:12",
+      "net": "H3_PIN12",
+      "kind": "net_port_bi"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+第三轮实测退回，请立即修复。仅在team/unity/内写代码、单测、ACK3.md、REVIEW3.md。只用内建文件工具，不用shell、不联网、不改系统、不上机、不读凭据/无关文件。先确认再分块写代码。不以报告替代修改。实测指定 MICRODUCK_UNITY_LAP=../../unity_track/unity_track0_lap.npz 后 test_speed_profile_bounds_and_shapes 失败：limit 超过 curvature_cap；排查 V_MIN 与曲率矛盾。APP_ROOT 应是 rl_v1 的上两级而非一级。确保加载正确原始文件，不能跳过。

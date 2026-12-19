@@ -1,0 +1,161 @@
+{
+  "fps": 50,
+  "joints": [
+    "left_hip_yaw",
+    "left_hip_roll",
+    "left_hip_pitch",
+    "left_knee",
+    "left_ankle",
+    "neck_pitch",
+    "head_pitch",
+    "head_yaw",
+    "head_roll",
+    "right_hip_yaw",
+    "right_hip_roll",
+    "right_hip_pitch",
+    "right_knee",
+    "right_ankle"
+  ],
+  "clips": [
+    {
+      "clip": "stand",
+      "source": "/mnt/d/资料/MicroDuck/09_动作库/clips/stand.npz",
+      "frames": 200,
+      "source_sha256": "ea19f51e36d0483a2cfe0e19622a0a2e8fce7ce1d64717fce5af509f97df5f45",
+      "teacher": {
+        "tag": "stand",
+        "policy": "velstand.onnx",
+        "policy_sha256": "ce894d30b3343036",
+        "rl_commit": "0daab16",
+        "control_hz": 50.0,
+        "command": {
+          "vx": 0.0,
+          "vy": 0.0,
+          "wz": 0.0
+        },
+        "frames": 200,
+        "seconds": 3.98,
+        "bam": true,
+        "nq": 21,
+        "nu": 14,
+        "obs_dim": 61,
+        "action_dim": 14,
+        "displacement_m": {
+          "x": -0.00015139137394726276,
+          "y": -2.4108507204800844e-05
+        },
+        "yaw_change_deg": 0.08947453647851944,
+        "height_m": {
+          "min": 0.1161750853061676,
+          "max": 0.1162072941660881
+        },
+        "max_abs_action": 0.176292285323143
+      }
+    },
+    {
+      "clip": "walk_slow",
+      "source": "/mnt/d/资料/MicroDuck/09_动作库/clips/walk_slow.npz",
+      "frames": 400,
+      "source_sha256": "a8827c7b5ebcbf0380016012da93d7e67364b7902a5731875afe2f1bf17da870",
+      "teacher": {
+        "tag": "walk_slow",
+        "policy": "velstand.onnx",
+        "policy_sha256": "ce894d30b3343036",
+        "rl_commit": "0daab16",
+        "control_hz": 50.0,
+        "command": {
+          "vx": 0.26,
+          "vy": 0.0,
+          "wz": 0.0
+        },
+        "frames": 400,
+        "seconds": 7.98,
+        "bam": true,
+        "nq": 21,
+        "nu": 14,
+        "obs_dim": 61,
+        "action_dim": 14,
+        "displacement_m": {
+          "x": 0.6787149906158447,
+          "y": 0.026033516973257065
+        },
+        "yaw_change_deg": 11.177310943603516,
+        "height_m": {
+          "min": 0.114244244992733,
+          "max": 0.11940491199493408
+        },
+        "max_abs_action": 0.6702848672866821
+      }
+    },
+    {
+      "clip": "turn_left",
+      "source": "/mnt/d/资料/MicroDuck/09_动作库/clips/turn_left.npz",
+      "frames": 400,
+      "source_sha256": "994aeb982187045cecad5493d4d66604bd1b54f98562494aafb260d77cea6b00",
+      "teacher": {
+        "tag": "turn_left",
+        "policy": "velstand.onnx",
+        "policy_sha256": "ce894d30b3343036",
+        "rl_commit": "0daab16",
+        "control_hz": 50.0,
+        "command": {
+          "vx": 0.25,
+          "vy": 0.0,
+          "wz": 0.5
+        },
+        "frames": 400,
+        "seconds": 7.98,
+        "bam": true,
+        "nq": 21,
+        "nu": 14,
+        "obs_dim": 61,
+        "action_dim": 14,
+        "displacement_m": {
+          "x": 0.016509464010596275,
+          "y": 0.3748525381088257
+        },
+        "yaw_change_deg": 167.8341064453125,
+        "height_m": {
+          "min": 0.11441388726234436,
+          "max": 0.11960174143314362
+        },
+        "max_abs_action": 0.680925190448761
+      }
+    },
+    {
+      "clip": "turn_right",
+      "source": "/mnt/d/资料/MicroDuck/09_动作库/clips/turn_right.npz",
+      "frames": 400,
+      "source_sha256": "15ec0442d88bf0cf16dd5514f85afd59776b84f80141cec519d9c495ba8f9176",
+      "teacher": {
+        "tag": "turn_right",
+        "policy": "velstand.onnx",
+        "policy_sha256": "ce894d30b3343036",
+        "rl_commit": "0daab16",
+        "control_hz": 50.0,
+        "command": {
+          "vx": 0.25,
+          "vy": 0.0,
+          "wz": -0.5
+        },
+        "frames": 400,
+        "seconds": 7.98,
+        "bam": true,
+        "nq": 21,
+        "nu": 14,
+        "obs_dim": 61,
+        "action_dim": 14,
+        "displacement_m": {
+          "x": 0.4270813465118408,
+          "y": -0.49783557653427124
+        },
+        "yaw_change_deg": -88.95594787597656,
+        "height_m": {
+          "min": 0.11420994997024536,
+          "max": 0.11921418458223343
+        },
+        "max_abs_action": 0.74229896068573
+      }
+    }
+  ]
+}

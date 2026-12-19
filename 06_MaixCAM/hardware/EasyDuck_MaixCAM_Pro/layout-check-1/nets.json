@@ -1,0 +1,50 @@
+{
+  "count": 9,
+  "nets": [
+    {
+      "color": null,
+      "length": 0,
+      "net": "MAIX_UART1_TX"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "MAIX_UART1_RX"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "MAIX_SERVO_DIR"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "+3V3_LOGIC"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "GND"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "SERVO_TX_DRV"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "SERVO_DATA"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "+6V_SERVO"
+    },
+    {
+      "color": null,
+      "length": 0,
+      "net": "+5V_SYS"
+    }
+  ]
+}

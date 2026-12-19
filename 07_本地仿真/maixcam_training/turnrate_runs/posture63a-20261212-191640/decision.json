@@ -1,0 +1,83 @@
+{
+  "vs_default": {
+    "onnx_export_max_abs_error": 4.172325134277344e-07,
+    "models": [
+      {
+        "checkpoint": "logs/rsl_rl/microduck_maixcam_posture/2026-12-06_01-37-05_guided_resume/model_239.pt",
+        "passed": {
+          "stand": 12,
+          "left": 11,
+          "right": 12,
+          "squat_then_rise": 12
+        },
+        "turn_error_deg": 105.16,
+        "turn_drift_cm": 11.126683235168457,
+        "junction_passed": 24,
+        "junction_median_error_deg": 1.94
+      },
+      {
+        "checkpoint": "logs/rsl_rl/microduck_maixcam_posture/2026-12-12_19-17-26_posture63a-20261212-191640/model_346.pt",
+        "passed": {
+          "stand": 12,
+          "left": 12,
+          "right": 12,
+          "squat_then_rise": 5
+        },
+        "turn_error_deg": 62.35,
+        "turn_drift_cm": 10.144424438476562,
+        "junction_passed": 24,
+        "junction_median_error_deg": 3.26
+      }
+    ],
+    "gates": {
+      "less_yaw_error": true,
+      "non_regression": false,
+      "no_worse_drift": true,
+      "junction_complete": true
+    },
+    "decision": "keep_baseline",
+    "hardware_approved": false
+  },
+  "vs_parent": {
+    "onnx_export_max_abs_error": 4.172325134277344e-07,
+    "models": [
+      {
+        "checkpoint": "logs/rsl_rl/microduck_maixcam_posture/2026-12-11_02-53-48_balance3-20261211-025254/model_337.pt",
+        "passed": {
+          "stand": 12,
+          "left": 12,
+          "right": 12,
+          "squat_then_rise": 12
+        },
+        "turn_error_deg": 69.03,
+        "turn_drift_cm": 5.748201370239258,
+        "junction_passed": 21,
+        "junction_median_error_deg": 2.46
+      },
+      {
+        "checkpoint": "logs/rsl_rl/microduck_maixcam_posture/2026-12-12_19-17-26_posture63a-20261212-191640/model_346.pt",
+        "passed": {
+          "stand": 12,
+          "left": 12,
+          "right": 12,
+          "squat_then_rise": 5
+        },
+        "turn_error_deg": 62.35,
+        "turn_drift_cm": 10.144424438476562,
+        "junction_passed": 24,
+        "junction_median_error_deg": 3.26
+      }
+    ],
+    "gates": {
+      "less_yaw_error": true,
+      "non_regression": false,
+      "no_worse_drift": false,
+      "junction_complete": true
+    },
+    "decision": "keep_baseline",
+    "hardware_approved": false
+  },
+  "architecture": "6.3A",
+  "hardware_approved": false,
+  "decision": "keep_baseline"
+}

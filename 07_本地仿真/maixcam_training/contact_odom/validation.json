@@ -1,0 +1,26 @@
+{
+  "stand": {
+    "frames": 200,
+    "switches": 0,
+    "end_mm": 6.55,
+    "max_mm": 6.55
+  },
+  "turn_left": {
+    "frames": 200,
+    "switches": 1,
+    "end_mm": 190.67,
+    "max_mm": 196.68
+  },
+  "turn_right": {
+    "frames": 200,
+    "switches": 1,
+    "end_mm": 105.28,
+    "max_mm": 111.36
+  },
+  "squat_rise": {
+    "frames": 200,
+    "switches": 0,
+    "end_mm": 4.26,
+    "max_mm": 5.92
+  }
+}

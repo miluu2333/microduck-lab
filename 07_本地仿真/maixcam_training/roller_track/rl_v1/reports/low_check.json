@@ -1,0 +1,71 @@
+{
+  "mu": [
+    0.3258950710296631,
+    0.24561111629009247,
+    0.3240220844745636,
+    0.3299258053302765,
+    0.31426140666007996,
+    0.22354163229465485,
+    0.2907806932926178,
+    0.341381698846817,
+    0.3462933301925659,
+    0.30049407482147217,
+    0.2332400679588318,
+    0.27643173933029175,
+    0.33267462253570557,
+    0.3495827615261078,
+    0.32102248072624207,
+    0.2946479618549347
+  ],
+  "geom_ids": [
+    0,
+    40,
+    44,
+    91,
+    95
+  ],
+  "probe": {
+    "contact_sensor": "feet_ground_contact",
+    "contact_shape": [
+      16,
+      2
+    ],
+    "n_joints": 18,
+    "wheel_joints": [
+      "passive_LF_wheel",
+      "passive_LR_wheel",
+      "passive_RF_wheel",
+      "passive_RR_wheel"
+    ],
+    "leg_joints": [
+      "left_hip_yaw",
+      "left_hip_roll",
+      "left_hip_pitch",
+      "left_knee",
+      "left_ankle",
+      "right_hip_yaw",
+      "right_hip_roll",
+      "right_hip_pitch",
+      "right_knee",
+      "right_ankle"
+    ],
+    "head_joints": [
+      "neck_pitch",
+      "head_pitch",
+      "head_yaw",
+      "head_roll"
+    ]
+  },
+  "peak": {
+    "glide": 0.14103083312511444,
+    "push": 0.00025308903423137963,
+    "slip": 0.22192883491516113,
+    "airborne": 0,
+    "bounce": 0.7069953680038452,
+    "chatter": 0,
+    "shake": 0.5319935083389282,
+    "camera": 0.5119997262954712,
+    "fallen": 0
+  },
+  "domain": "low"
+}

@@ -1,0 +1,32 @@
+{
+  "01-Face": {
+    "size": [
+      87.651,
+      44.626,
+      12.5
+    ],
+    "volume_mm3": 4645.3,
+    "closed": true,
+    "parts": 1
+  },
+  "02-Carrier": {
+    "size": [
+      67.0,
+      39.05,
+      14.8
+    ],
+    "volume_mm3": 3687.4,
+    "closed": true,
+    "parts": 1
+  },
+  "00-Gauge": {
+    "size": [
+      53.0,
+      39.05,
+      1.2
+    ],
+    "volume_mm3": 1353.0,
+    "closed": true,
+    "parts": 1
+  }
+}

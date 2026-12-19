@@ -1,0 +1,28 @@
+{
+  "checkpoint": "/mnt/d/\u8d44\u6599/MicroDuck/04_\u9884\u8bad\u7ec3\u7b56\u7565/velstand.onnx",
+  "seed": 1907,
+  "tests": {
+    "turn_right@0.27": {
+      "trials": 6,
+      "completed": 6,
+      "duration_s": 7.96,
+      "mean_tracked_s": 7.960000038146973,
+      "joint_rmse_deg": 8.248360633850098,
+      "xy_rmse_cm": 20.1267032623291,
+      "height_terminations": 0,
+      "tilt_terminations": 0,
+      "errors_are_pre_failure": true
+    },
+    "turn_right@0.40": {
+      "trials": 6,
+      "completed": 6,
+      "duration_s": 7.96,
+      "mean_tracked_s": 7.960000038146973,
+      "joint_rmse_deg": 6.9506916999816895,
+      "xy_rmse_cm": 8.949045181274414,
+      "height_terminations": 0,
+      "tilt_terminations": 0,
+      "errors_are_pre_failure": true
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "train": 6000,
+  "test": 1500,
+  "steps": 4600,
+  "parameters": 290,
+  "speed_mae_m_s": 0.006580648012459278,
+  "yaw_mae_rad_s": 0.00849368516355753,
+  "seconds": 4.24,
+  "scope": "Synthetic circles with known label grammar; no real-world samples"
+}

@@ -1,0 +1,4 @@
+﻿old_proxy,new_object,assumed_g,old_center_X_mm,old_center_Y_mm,old_center_Z_mm,new_center_X_mm,new_center_Y_mm,new_center_Z_mm,delta_X_mm,delta_Y_mm,delta_Z_mm,old_size_X_mm,old_size_Y_mm,old_size_Z_mm,new_size_X_mm,new_size_Y_mm,new_size_Z_mm
+MainPCB,SMainPCB,15,-80.399924,-2.7e-05,127.312299,-94.062074,-2.7e-05,127.312299,-13.66215,0.0,0.0,1.200152,46.097949,62.624597,1.200152,46.097949,62.624597
+ExtensionPCB,PCB,17,-66.9,1e-06,127.312298,-69.9,1e-06,127.312298,-3.0,-0.0,0.0,1.6,46.097894,62.624597,1.6,46.097894,62.624597
+FanEnvelope,Fan,5,-58.6,-0.001053,126.0,-64.9,9.577448,127.446901,-6.3,9.5785,1.446901,7.0,25.0,25.0,6.0,15.0,15.0

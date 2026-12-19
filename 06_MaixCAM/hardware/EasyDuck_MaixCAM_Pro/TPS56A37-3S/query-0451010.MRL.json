@@ -1,0 +1,14 @@
+[
+  {
+    "description": "类型:贴片式保险丝;额定电流:10A;额定电压 (AC):125V;额定电压:125V;分断能力:35A；50A;",
+    "footprintName": "FUSE-SMD_L6.1-W2.7",
+    "lcsc": "C44479",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "manufacturer": "Littelfuse(美国力特)",
+    "manufacturerId": "0451010.MRL",
+    "name": "0451010.MRL",
+    "score": 3,
+    "symbolName": "0451010.MRL",
+    "uuid": "a4d4b2fbdaab48c39453003e4037a599"
+  }
+]

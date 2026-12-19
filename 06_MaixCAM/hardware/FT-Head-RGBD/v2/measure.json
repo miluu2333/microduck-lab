@@ -1,0 +1,226 @@
+{
+  "anchor_mm": [
+    56.47811277,
+    41.07408179
+  ],
+  "pitch_span": 12.7,
+  "source": [
+    "https://wiki.sipeed.com/hardware/assets/maixcam/maixcam_pro_io.png",
+    "https://wiki.sipeed.com/hardware/assets/maixcam/pmod_tof100.jpg",
+    "https://wiki.sipeed.com/hardware/assets/maixcam/pmod_tof100_maixcam2.jpg"
+  ],
+  "cam": {
+    "corners": [
+      [
+        154.5,
+        67.4
+      ],
+      [
+        558.7,
+        66.8
+      ],
+      [
+        156.5,
+        357.6
+      ],
+      [
+        558.7,
+        357.3
+      ]
+    ],
+    "pixel_pairs": {
+      "pin5": [
+        [
+          427,
+          337
+        ],
+        [
+          517,
+          337
+        ]
+      ],
+      "mount": [
+        [
+          286,
+          217
+        ],
+        [
+          431,
+          215
+        ]
+      ],
+      "seat_w": [
+        [
+          295,
+          154
+        ],
+        [
+          416,
+          155
+        ]
+      ],
+      "seat_h": [
+        [
+          297,
+          153
+        ],
+        [
+          297,
+          274
+        ]
+      ],
+      "rim": [
+        [
+          306,
+          217
+        ],
+        [
+          415,
+          217
+        ]
+      ]
+    },
+    "rectified_mm": {
+      "pin5": 12.626,
+      "mount": 20.315,
+      "seat_w": 16.933,
+      "seat_h": 17.12,
+      "rim": 15.269
+    },
+    "pitch_normalized_mm": {
+      "pin5": 12.7,
+      "mount": 20.433,
+      "seat_w": 17.032,
+      "seat_h": 17.22,
+      "rim": 15.358
+    }
+  },
+  "tof": {
+    "corners": [
+      [
+        228,
+        174
+      ],
+      [
+        1024,
+        157
+      ],
+      [
+        154,
+        705
+      ],
+      [
+        1058,
+        705
+      ]
+    ],
+    "pixel_pairs": {
+      "pin5": [
+        [
+          765,
+          684
+        ],
+        [
+          976,
+          682
+        ]
+      ],
+      "top_w": [
+        [
+          724,
+          172
+        ],
+        [
+          1010,
+          170
+        ]
+      ],
+      "bottom_w": [
+        [
+          715,
+          586
+        ],
+        [
+          1030,
+          584
+        ]
+      ],
+      "mount": [
+        [
+          744,
+          175
+        ],
+        [
+          981,
+          174
+        ]
+      ],
+      "upper_h": [
+        [
+          866,
+          172
+        ],
+        [
+          871,
+          584
+        ]
+      ],
+      "approx_stack_h": [
+        [
+          867,
+          171
+        ],
+        [
+          870,
+          701
+        ]
+      ],
+      "mount_to_rx": [
+        [
+          867,
+          174
+        ],
+        [
+          869,
+          312
+        ]
+      ],
+      "mount_to_header": [
+        [
+          867,
+          174
+        ],
+        [
+          870,
+          662
+        ]
+      ]
+    },
+    "rectified_mm": {
+      "pin5": 12.973,
+      "top_w": 19.85,
+      "bottom_w": 19.793,
+      "mount": 16.441,
+      "upper_h": 31.839,
+      "approx_stack_h": 39.901,
+      "mount_to_rx": 11.366,
+      "mount_to_header": 37.033
+    },
+    "pitch_normalized_mm": {
+      "pin5": 12.7,
+      "top_w": 19.433,
+      "bottom_w": 19.377,
+      "mount": 16.095,
+      "upper_h": 31.17,
+      "approx_stack_h": 39.063,
+      "mount_to_rx": 11.127,
+      "mount_to_header": 36.254
+    }
+  },
+  "secondary": {
+    "width": 20.48,
+    "mount": 17.14,
+    "stack_h": 38.1,
+    "mount_to_header": 33.5
+  }
+}

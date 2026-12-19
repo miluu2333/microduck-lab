@@ -1,0 +1,54 @@
+{
+  "connections": [
+    {
+      "pin": "J12:A1B12",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "J12:B1A12",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "J12:8",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "J12:9",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "J12:10",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "J12:11",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "J12:A4B9",
+      "kind": "net_label",
+      "net": "USB_MAIX_VBUS"
+    },
+    {
+      "pin": "J12:B4A9",
+      "kind": "net_label",
+      "net": "USB_MAIX_VBUS"
+    },
+    {
+      "pin": "J12:A5",
+      "kind": "net_label",
+      "net": "USB_CC1"
+    },
+    {
+      "pin": "J12:B5",
+      "kind": "net_label",
+      "net": "USB_CC2"
+    }
+  ]
+}

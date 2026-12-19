@@ -1,0 +1,665 @@
+{
+  "components": [
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 359.3316,
+        "maxY": 674.2991,
+        "minX": 5.449599999999926,
+        "minY": 357.2090999999999
+      },
+      "designator": "J3",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "292253-3",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "30ab01f664de92f2",
+      "rotation": 90,
+      "supplierId": "C532003",
+      "uniqueId": "gge1015",
+      "x": 287.4016,
+      "y": 527.5591
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 359.3316,
+        "maxY": 1067.9998,
+        "minX": 5.449599999999926,
+        "minY": 750.9098
+      },
+      "designator": "J4",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "292253-3",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "5f342afac8b7bb05",
+      "rotation": 90,
+      "supplierId": "C532003",
+      "uniqueId": "gge1016",
+      "x": 287.4016,
+      "y": 921.2598
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 359.3316,
+        "maxY": 1461.7006000000001,
+        "minX": 5.449599999999926,
+        "minY": 1144.6106
+      },
+      "designator": "J5",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "292253-3",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "63458769a88dcd95",
+      "rotation": 90,
+      "supplierId": "C532003",
+      "uniqueId": "gge1017",
+      "x": 287.4016,
+      "y": 1314.9605999999999
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 601.5559000000001,
+        "maxY": 1773.5030000000002,
+        "minX": 296.0809,
+        "minY": 1450.315
+      },
+      "designator": "J7",
+      "layer": 1,
+      "locked": false,
+      "manufacturerId": "WAFER-XH254WZ-2A",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "b01bbd7bdd4e157d",
+      "rotation": 180,
+      "supplierId": "C7432691",
+      "uniqueId": "gge1020",
+      "x": 448.8189,
+      "y": 1480.315
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 881.0844999999999,
+        "maxY": 1808.9360000000001,
+        "minX": 575.6094999999999,
+        "minY": 1485.748
+      },
+      "designator": "J8",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "WAFER-XH254WZ-2A",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "e856a1d762683bbe",
+      "rotation": 0,
+      "supplierId": "C7432691",
+      "uniqueId": "gge1021",
+      "x": 728.3465,
+      "y": 1515.748
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 1900.7695,
+        "maxY": 1808.9360000000001,
+        "minX": 1595.2945000000002,
+        "minY": 1485.748
+      },
+      "designator": "J9",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "WAFER-XH254WZ-2A",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "3e2627069bbbeff9",
+      "rotation": 0,
+      "supplierId": "C7432691",
+      "uniqueId": "gge1022",
+      "x": 1748.0315,
+      "y": 1515.748
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 1289.4451999999999,
+        "maxY": 1578.7378999999999,
+        "minX": 954.6442,
+        "minY": 1366.1438999999998
+      },
+      "designator": "J11",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "SM04B-GHS-TB",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "622eaa7ab642b671",
+      "rotation": 0,
+      "supplierId": "C20584968",
+      "uniqueId": "gge1027",
+      "x": 1122.0472,
+      "y": 1462.5983999999999
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 1523.6220999999998,
+        "maxY": 327.8544,
+        "minX": 1035.4331,
+        "minY": 10.748399999999982
+      },
+      "designator": "J12",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "USB4110-GF-A",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "c343435c40e7dbaa",
+      "rotation": 180,
+      "supplierId": "C5143397",
+      "uniqueId": "gge1041",
+      "x": 1279.5276,
+      "y": 216.53539999999998
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 1727.4411,
+        "maxY": 1355.4435,
+        "minX": 1422.1641,
+        "minY": 892.6375
+      },
+      "designator": "J13",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "S2B-XH-A",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "c8a3383712e6a193",
+      "rotation": 0,
+      "supplierId": "C20089266",
+      "uniqueId": "gge1029",
+      "x": 1574.8031,
+      "y": 1259.8425
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 2160.5119999999997,
+        "maxY": 898.7506000000001,
+        "minX": 1855.235,
+        "minY": 435.9446
+      },
+      "designator": "J14",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "S2B-XH-A",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "79bd008ab06794c6",
+      "rotation": 0,
+      "supplierId": "C20089266",
+      "uniqueId": "gge1040",
+      "x": 2007.8739999999998,
+      "y": 803.1496
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 659.4515999999999,
+        "maxY": 789.0749,
+        "minX": 497.83109999999994,
+        "minY": 679.0384
+      },
+      "designator": "U1",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "SN74LVC2G241DCUR",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "d9f85dd4a9b9b40f",
+      "rotation": 0,
+      "supplierId": "C10430",
+      "uniqueId": "gge1009",
+      "x": 570.8661,
+      "y": 724.4094
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 630.5911000410135,
+        "maxY": 879.4106999999999,
+        "minX": 511.14509983599885,
+        "minY": 813.4997
+      },
+      "designator": "C1",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "FCC0603B104K500CT",
+      "name": "={Value}",
+      "primitiveId": "38e01264594ca7f5",
+      "rotation": 0,
+      "supplierId": "C5137636",
+      "uniqueId": "gge1010",
+      "x": 570.8661,
+      "y": 846.4567
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 490.60190000000006,
+        "maxY": 430.5828,
+        "minX": 375.5399,
+        "minY": 372.56679999999994
+      },
+      "designator": "R1",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "0603WAF1001T5E",
+      "name": "={Value}",
+      "primitiveId": "5638dd04ce64c96c",
+      "rotation": 0,
+      "supplierId": "C21190",
+      "uniqueId": "gge1011",
+      "x": 433.07090000000005,
+      "y": 401.5748
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 470.91679999999997,
+        "maxY": 733.7324,
+        "minX": 355.85480000000007,
+        "minY": 675.7163999999999
+      },
+      "designator": "R2",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "0603WAF1002T5E",
+      "name": "={Value}",
+      "primitiveId": "665cd9633ca2cc88",
+      "rotation": 0,
+      "supplierId": "C25804",
+      "uniqueId": "gge1012",
+      "x": 413.3858,
+      "y": 704.7244
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 573.279,
+        "maxY": 981.7638999999999,
+        "minX": 458.2170000000001,
+        "minY": 923.7478999999998
+      },
+      "designator": "R3",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "0603WAF1002T5E",
+      "name": "={Value}",
+      "primitiveId": "b582796d5379bfa9",
+      "rotation": 0,
+      "supplierId": "C25804",
+      "uniqueId": "gge1013",
+      "x": 515.748,
+      "y": 952.7558999999999
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 793.7515000000001,
+        "maxY": 725.8584000000001,
+        "minX": 678.6895,
+        "minY": 667.8424
+      },
+      "designator": "R4",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "0603WAF470JT5E",
+      "name": "={Value}",
+      "primitiveId": "8f746c6403b24a5a",
+      "rotation": 0,
+      "supplierId": "C23182",
+      "uniqueId": "gge1014",
+      "x": 736.2205,
+      "y": 696.8504
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 922.0490000000001,
+        "maxY": 1277.6343,
+        "minX": 574.014,
+        "minY": 1005.8132999999998
+      },
+      "designator": "C2",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "JVJ25V220M6x8",
+      "name": "={Value}",
+      "primitiveId": "30ed1dec5e701238",
+      "rotation": 0,
+      "supplierId": "C46550404",
+      "uniqueId": "gge1018",
+      "x": 748.0315,
+      "y": 1141.7323
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 663.4332,
+        "maxY": 1457.1808,
+        "minX": 520.8632,
+        "minY": 1330.2207999999998
+      },
+      "designator": "U2",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "XC6206P332MR",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "b16401fa012b38bc",
+      "rotation": 0,
+      "supplierId": "C2897477",
+      "uniqueId": "gge1023",
+      "x": 590.5512,
+      "y": 1393.7008
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 504.60690004101355,
+        "maxY": 1442.4027999999998,
+        "minX": 385.1608998359989,
+        "minY": 1376.4917999999998
+      },
+      "designator": "C3",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "CL10A105KB8NNNC",
+      "name": "={Value}",
+      "primitiveId": "0652e8a385ee6915",
+      "rotation": 0,
+      "supplierId": "C15849",
+      "uniqueId": "gge1024",
+      "x": 444.8819,
+      "y": 1409.4488
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 795.9455000410137,
+        "maxY": 1426.6548,
+        "minX": 676.4994998359989,
+        "minY": 1360.7438
+      },
+      "designator": "C4",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "CL10A105KB8NNNC",
+      "name": "={Value}",
+      "primitiveId": "91972b326fc79f01",
+      "rotation": 0,
+      "supplierId": "C15849",
+      "uniqueId": "gge1025",
+      "x": 736.2205,
+      "y": 1393.7008
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 1376.0935992227496,
+        "maxY": 606.3030000000001,
+        "minX": 1182.9756007772498,
+        "minY": 434.94100000000003
+      },
+      "designator": "U3",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "TPS25810RVCR",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "d5ed0d443e4c169d",
+      "rotation": 0,
+      "supplierId": "C473913",
+      "uniqueId": "gge1030",
+      "x": 1279.5276,
+      "y": 511.81100000000004
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 1317.3735,
+        "maxY": 741.6064,
+        "minX": 1202.3115,
+        "minY": 683.5903999999999
+      },
+      "designator": "R7",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "RC0603FR-07100KL",
+      "name": "={Value}",
+      "primitiveId": "b1f0ba034deccaa7",
+      "rotation": 0,
+      "supplierId": "C14675",
+      "uniqueId": "gge1033",
+      "x": 1259.8425,
+      "y": 712.5984
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 1694.4802000000002,
+        "maxY": 577.5120999999999,
+        "minX": 1486.6222000000002,
+        "minY": 485.4801
+      },
+      "designator": "C5",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "CL31A476MPHNNNE",
+      "name": "={Value}",
+      "primitiveId": "71b0978c76b2d159",
+      "rotation": 0,
+      "supplierId": "C96123",
+      "uniqueId": "gge1034",
+      "x": 1590.5512,
+      "y": 531.4961
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 1694.4802000000002,
+        "maxY": 683.8113,
+        "minX": 1486.6222000000002,
+        "minY": 591.7793
+      },
+      "designator": "C6",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "CL31A476MPHNNNE",
+      "name": "={Value}",
+      "primitiveId": "cd0f0e1d43ad3565",
+      "rotation": 0,
+      "supplierId": "C96123",
+      "uniqueId": "gge1035",
+      "x": 1590.5512,
+      "y": 637.7953
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 1694.4802000000002,
+        "maxY": 794.0475000000001,
+        "minX": 1486.6222000000002,
+        "minY": 702.0155
+      },
+      "designator": "C7",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "CL31A476MPHNNNE",
+      "name": "={Value}",
+      "primitiveId": "49d41724e0bd8ac8",
+      "rotation": 0,
+      "supplierId": "C96123",
+      "uniqueId": "gge1036",
+      "x": 1590.5512,
+      "y": 748.0315
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 1466.0279,
+        "maxY": 563.6620000410136,
+        "minX": 1400.1169,
+        "minY": 444.21599983599896
+      },
+      "designator": "C8",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "CC0603KRX7R9BB104",
+      "name": "={Value}",
+      "primitiveId": "eb9170c474562cfc",
+      "rotation": 90,
+      "supplierId": "C14663",
+      "uniqueId": "gge1037",
+      "x": 1433.0709,
+      "y": 503.937
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 1160.6222,
+        "maxY": 588.181,
+        "minX": 1083.4722,
+        "minY": 427.567
+      },
+      "designator": "C9",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "CL21A106KAYNNNE",
+      "name": "={Value}",
+      "primitiveId": "21afec04dd2c5116",
+      "rotation": 90,
+      "supplierId": "C15850",
+      "uniqueId": "gge1038",
+      "x": 1122.0472,
+      "y": 507.874
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 915.7987,
+        "maxY": 1464.0474,
+        "minX": 800.7366999999999,
+        "minY": 1406.0313999999998
+      },
+      "designator": "R5",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "0603WAF0000T5E",
+      "name": "={Value}",
+      "primitiveId": "2d01f2fc66f62006",
+      "rotation": 0,
+      "supplierId": "C21189",
+      "uniqueId": "gge1031",
+      "x": 858.2677,
+      "y": 1435.0394000000001
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 1427.6097,
+        "maxY": 1450.2678,
+        "minX": 1312.5477,
+        "minY": 1392.2518
+      },
+      "designator": "R6",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "0603WAF0000T5E",
+      "name": "={Value}",
+      "primitiveId": "36fc464057c5b3d3",
+      "rotation": 0,
+      "supplierId": "C21189",
+      "uniqueId": "gge1032",
+      "x": 1370.0787,
+      "y": 1421.2598
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 2451.8343,
+        "maxY": 1447.9184,
+        "minX": 1867.3633,
+        "minY": 914.2964000000001
+      },
+      "designator": "J6",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "XT30PW-M",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "0ff2bf0d55f2c7d5",
+      "rotation": 270,
+      "supplierId": "C53373776",
+      "uniqueId": "gge1019",
+      "x": 2125.9843,
+      "y": 1181.1024
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 687.7998,
+        "maxY": 262.37430000000006,
+        "minX": 277.7998,
+        "minY": 52.37429999999998
+      },
+      "designator": "J1",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "YXY-PZ2.54-2X4PIN-DIP",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "eba837856a3e2c47",
+      "rotation": 0,
+      "supplierId": "C56434770",
+      "uniqueId": "gge1007",
+      "x": 482.7998,
+      "y": 157.3743
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 2189.0132,
+        "maxY": 256.8623,
+        "minX": 1576.6522,
+        "minY": 57.88629999999999
+      },
+      "designator": "J2",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "YXY-PZ2.54-2X6PIN-DIP",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "5537368d3de41749",
+      "rotation": 180,
+      "supplierId": "C56434772",
+      "uniqueId": "gge1008",
+      "x": 1882.8332,
+      "y": 157.3743
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 1526.6534000000001,
+        "maxY": 1753.0313,
+        "minX": 914.2924000000003,
+        "minY": 1554.0553
+      },
+      "designator": "J10",
+      "layer": 1,
+      "locked": false,
+      "manufacturerId": "YXY-PZ2.54-2X6PIN-DIP",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "e43d6937914734c7",
+      "rotation": 0,
+      "supplierId": "C56434772",
+      "uniqueId": "gge1039",
+      "x": 1220.4724,
+      "y": 1653.5433
+    }
+  ],
+  "count": 33
+}

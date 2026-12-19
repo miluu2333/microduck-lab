@@ -1,0 +1,15 @@
+# 深度视觉建图 PC 端依赖
+# Python 3.12（与本目录 .venv 一致）
+# 安装：.venv\Scripts\python -m pip install -r requirements.txt
+
+numpy>=1.26          # 所有数值运算
+scipy>=1.11          # cKDTree（ICP 与建图评估用）
+opencv-python>=4.8   # 编解码、warpPerspective、光流、写视频
+matplotlib>=3.7      # 预留：曲线/面板
+pillow>=10.0         # 预留：图片拼接
+
+# 说明
+# ----
+# * 板端（MaixCAM）**不需要**任何第三方包：tools/board_app.py 只用标准库。
+# * 训练/RL 相关依赖不在这里，见 07_本地仿真/.venv_mjlab_win。
+# * 若以后接单目深度（Depth Anything 之类），再单独装 torch，别混进这套环境。

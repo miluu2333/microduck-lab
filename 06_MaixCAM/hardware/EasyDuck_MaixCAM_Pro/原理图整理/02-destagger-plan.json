@@ -1,0 +1,110 @@
+{
+  "applied": false,
+  "rounds": 0,
+  "plan": {
+    "moves": [
+      {
+        "flagId": "355c320af944b038",
+        "net": "GND",
+        "componentType": "netflag",
+        "kind": "ground",
+        "hostX": 360,
+        "hostY": 385,
+        "fromDir": "right",
+        "fromOffset": 20,
+        "toDir": "down",
+        "toOffset": 20,
+        "clearedWith": [
+          "2cfb762ab76a7174"
+        ],
+        "newBBox": {
+          "minX": 349.5,
+          "minY": 333.5,
+          "maxX": 370.5,
+          "maxY": 365
+        }
+      },
+      {
+        "flagId": "702e38279df31719",
+        "net": "GND",
+        "componentType": "netflag",
+        "kind": "ground",
+        "hostX": 415,
+        "hostY": 260,
+        "fromDir": "left",
+        "fromOffset": 30,
+        "toDir": "down",
+        "toOffset": 30,
+        "clearedWith": [
+          "19bf6107a49201da"
+        ],
+        "newBBox": {
+          "minX": 404.5,
+          "minY": 198.5,
+          "maxX": 425.5,
+          "maxY": 230
+        }
+      },
+      {
+        "flagId": "70d823b5312b555c",
+        "net": "+3V3_LOGIC",
+        "componentType": "netflag",
+        "kind": "net_port_bi",
+        "hostX": 540,
+        "hostY": 385,
+        "fromDir": "right",
+        "fromOffset": 55,
+        "toDir": "up",
+        "toOffset": 55,
+        "clearedWith": [
+          "a24cff98dd72325d"
+        ],
+        "newBBox": {
+          "minX": 534.5,
+          "minY": 440,
+          "maxX": 545.5,
+          "maxY": 450.5
+        }
+      },
+      {
+        "flagId": "e3b75b44d80b81d5",
+        "net": "GND",
+        "componentType": "netflag",
+        "kind": "ground",
+        "hostX": 255,
+        "hostY": 265,
+        "fromDir": "left",
+        "fromOffset": 40,
+        "toDir": "down",
+        "toOffset": 65,
+        "clearedWith": [
+          "0b1ef4236cd11cb2",
+          "eac27b068155a76e"
+        ],
+        "newBBox": {
+          "minX": 244.5,
+          "minY": 168.5,
+          "maxX": 265.5,
+          "maxY": 200
+        }
+      }
+    ],
+    "skips": null,
+    "overlapsBefore": 5
+  },
+  "before": {
+    "floatingPins": 0,
+    "geomNetMismatches": 0,
+    "netMarkerMismatches": 0,
+    "multiNetWires": 0,
+    "wireCrossings": 0,
+    "wireOverPins": 0,
+    "zeroLengthWires": 0,
+    "danglingWires": 0,
+    "markerOverlaps": 0
+  },
+  "rolledBack": false,
+  "overlapsBefore": 5,
+  "overlapsAfter": 5,
+  "converged": false
+}

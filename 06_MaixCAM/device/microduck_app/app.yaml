@@ -1,0 +1,57 @@
+id: microduck
+name: Micro Duck
+version: 0.5.8
+author: Micro Duck
+icon: icon.png
+desc: Phone Wi-Fi remote, PC VLA, onboard vision, voice and line following
+files:
+  - app.yaml
+  - main.py
+  - diagnostics.py
+  - icon.png
+  - maixcam_minimal.py
+  - maixcam_native_bench.py
+  - velstand.onnx
+  - velstand.npz
+  - libvelstand.so
+  - cockpit_app.py
+  - cockpit_ports.py
+  - voice_kws.py
+  - track_vision.py
+  - mode_lan.py
+  - remote.html
+  - live_modes.py
+  - lap_track.py
+  - gait_input.py
+  - head_tracking.py
+  - red_offset.cpp
+  - core/__init__.py
+  - core/manager.py
+  - core/modes.py
+  - core/platform.py
+  - core/types.py
+  - cockpit/confirm.png
+  - cockpit/device.png
+  - cockpit/home.png
+  - cockpit/remote.png
+  - cockpit/splash0.png
+  - cockpit/splash1.png
+  - cockpit/splash2.png
+  - cockpit/splash3.png
+  - cockpit/splash4.png
+  - cockpit/splash5.png
+  - cockpit/splash6.png
+  - cockpit/splash7.png
+  - cockpit/status_device.png
+  - cockpit/status_forward.png
+  - cockpit/status_left.png
+  - cockpit/status_listening.png
+  - cockpit/status_model.png
+  - cockpit/status_quiet.png
+  - cockpit/status_right.png
+  - cockpit/status_stop.png
+  - cockpit/stop_button.png
+  - cockpit/track.png
+  - cockpit/vision.png
+  - cockpit/vla.png
+  - cockpit/voice.png

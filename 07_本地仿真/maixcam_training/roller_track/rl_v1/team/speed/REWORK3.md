@@ -1,0 +1,1 @@
+第三轮实测退回，请立即修复。仅在team/speed/内写代码、单测、ACK3.md、REVIEW3.md。只用内建文件工具，不用shell、不联网、不改系统、不上机、不读凭据/无关文件。先确认再分块写代码。不以报告替代修改。实测79项尚有1错，test_stage_shape_matches_the_reference，ValueError: level 9 outside SPEED_TARGETS_MPS。修正分级和最后一级，检查边界，不得删测试或声称实测。

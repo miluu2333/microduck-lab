@@ -1,0 +1,789 @@
+{
+  "U1": {
+    "component": {
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "SN74LVC2G241DCUR",
+        "uuid": "612f652a802084ff"
+      },
+      "componentType": "part",
+      "designator": "U1",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "={Manufacturer Part}",
+        "uuid": "612f652a802084ff"
+      },
+      "footprint": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "VSSOP-8_L2.3-W2.0-P0.50-LS3.1-BR",
+        "uuid": "b7820c582eae6515"
+      },
+      "manufacturer": "TI(德州仪器)",
+      "manufacturerId": "SN74LVC2G241DCUR",
+      "mirror": false,
+      "name": "={Manufacturer Part}",
+      "net": "",
+      "otherProperty": {
+        "Channel Type": "单向",
+        "Current - Output High(IOH)": "32mA",
+        "Current - Output Low(IOL)": "32mA",
+        "Datasheet": "https://www.ti.com/cn/lit/ds/symlink/sn74lvc2g241.pdf",
+        "Description": "输入类型:-;工作电压:1.65V~5.5V;元件数:2;每个元件位数:1;灌电流(IOL):32mA;拉电流(IOH):32mA;",
+        "Features": "掉电隔离；输出使能",
+        "Input type": "-",
+        "JLCPCB Part Class": "Extended Part",
+        "LCSC Part Name": "三态输出，双路缓冲器/驱动器",
+        "Logic Family": "74LVC",
+        "Number of Bits per Element": "1",
+        "Number of Elements": "2",
+        "Operating Temperature": "-40℃~+85℃",
+        "PCB Layer": "Default",
+        "Propagation Delay": "4.1ns@3.3V,50pF",
+        "Quiescent Current": "10uA",
+        "Supplier Footprint": "VSSOP-8",
+        "Voltage - Supply": "1.65V~5.5V",
+        "output type": "三态"
+      },
+      "primitiveId": "ebc4eb00335053c0",
+      "rotation": 0,
+      "subPartName": "SN74LVC2G241DCU.1",
+      "supplier": "LCSC",
+      "supplierId": "C10430",
+      "symbol": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "SN74LVC2G241DCU",
+        "uuid": "3cbe7df7848a8574"
+      },
+      "uniqueId": "",
+      "x": 440,
+      "y": 530
+    },
+    "geometryGuard": {
+      "passed": true,
+      "phase": "readback",
+      "preexistingFindings": 0,
+      "readbackAttempts": 1,
+      "scope": "pin-exit-direction/wire-through-body"
+    },
+    "primitiveId": "ebc4eb00335053c0"
+  },
+  "R1": {
+    "component": {
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "0603WAF1002T5E",
+        "uuid": "d58f5770568db79f"
+      },
+      "componentType": "part",
+      "designator": "R1",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "={Value}",
+        "uuid": "d58f5770568db79f"
+      },
+      "footprint": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603",
+        "uuid": "a67ccd33aedcc446"
+      },
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "manufacturerId": "0603WAF1002T5E",
+      "mirror": false,
+      "name": "={Value}",
+      "net": "",
+      "otherProperty": {
+        "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+        "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+        "JLCPCB Part Class": "Basic Part",
+        "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+        "Operating Temperature": "-55℃~+155℃",
+        "PCB Layer": "Default",
+        "Power(Watts)": "100mW",
+        "Supplier Footprint": "0603",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Tolerance": "±1%",
+        "Type": "厚膜电阻",
+        "Value": "10kΩ",
+        "Voltage-Supply(Max)": "75V"
+      },
+      "primitiveId": "42d3c162118a6c70",
+      "rotation": 0,
+      "subPartName": "0603WAF1002T5E.1",
+      "supplier": "LCSC",
+      "supplierId": "C25804",
+      "symbol": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "0603WAF1002T5E",
+        "uuid": "f7c01bebad58acdc"
+      },
+      "uniqueId": "",
+      "x": 340,
+      "y": 385
+    },
+    "geometryGuard": {
+      "passed": true,
+      "phase": "readback",
+      "preexistingFindings": 0,
+      "readbackAttempts": 1,
+      "scope": "pin-exit-direction/wire-through-body"
+    },
+    "primitiveId": "42d3c162118a6c70"
+  },
+  "J1": {
+    "component": {
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "YXY-PZ2.54-2X4PIN-DIP",
+        "uuid": "75b917b57d3e7062"
+      },
+      "componentType": "part",
+      "designator": "J1",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "={Manufacturer Part}",
+        "uuid": "75b917b57d3e7062"
+      },
+      "footprint": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "HDR-TH_8P-P2.54-V-M-R2-C4-S2.54_PZ254V-22-XX-A31-1120",
+        "uuid": "4de558d198ff3d25"
+      },
+      "manufacturer": "YXY(义信盈)",
+      "manufacturerId": "YXY-PZ2.54-2X4PIN-DIP",
+      "mirror": false,
+      "name": "={Manufacturer Part}",
+      "net": "",
+      "otherProperty": {
+        "Datasheet": "https://item.szlcsc.com/datasheet/YXY-PZ2.54-2X4PIN-DIP/60858045.html",
+        "Description": "2.54mm间距单排排针，直插DIP封装，2*4P针长11.5mm镀金，接触可靠耐插拔，适用PCB板对板/线对板连接。",
+        "JLCPCB Part Class": "Extended Part",
+        "LCSC Part Name": "2.54PH H2.5 2*04P 180度 PC3.0 PA6.0 PB2.5 L11.5 6T(1000PCS/袋)(4号袋)",
+        "PCB Layer": "Default",
+        "Supplier Footprint": "插件,P=2.54mm"
+      },
+      "primitiveId": "fc80c97fda24c6af",
+      "rotation": 0,
+      "subPartName": "YXY-PZ2.54-2X4PIN-DIP.1",
+      "supplier": "LCSC",
+      "supplierId": "C56434770",
+      "symbol": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "YXY-PZ2.54-2X4PIN-DIP",
+        "uuid": "ab0981b24e8024ea"
+      },
+      "uniqueId": "",
+      "x": 350,
+      "y": 560
+    },
+    "geometryGuard": {
+      "passed": true,
+      "phase": "readback",
+      "preexistingFindings": 0,
+      "readbackAttempts": 1,
+      "scope": "pin-exit-direction/wire-through-body"
+    },
+    "primitiveId": "fc80c97fda24c6af"
+  },
+  "C1": {
+    "component": {
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "FCC0603B104K500CT",
+        "uuid": "d351940f3ab5e703"
+      },
+      "componentType": "part",
+      "designator": "C1",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "={Value}",
+        "uuid": "d351940f3ab5e703"
+      },
+      "footprint": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603",
+        "uuid": "b3d347cd20cad759"
+      },
+      "manufacturer": "FOJAN(富捷)",
+      "manufacturerId": "FCC0603B104K500CT",
+      "mirror": false,
+      "name": "={Value}",
+      "net": "",
+      "otherProperty": {
+        "Datasheet": "https://item.szlcsc.com/datasheet/FCC0603B104K500CT/5747088.html",
+        "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+        "JLCPCB Part Class": "Extended Part",
+        "LCSC Part Name": "100nF ±10% 50V",
+        "Operating Temperature": "-55℃~+125℃",
+        "PCB Layer": "Default",
+        "Supplier Footprint": "0603",
+        "Temperature Coefficient": "X7R",
+        "Tolerance": "±10%",
+        "Value": "100nF",
+        "Voltage Rating": "50V"
+      },
+      "primitiveId": "4aa409312429475c",
+      "rotation": 0,
+      "subPartName": "FCC0603B104K500CT.1",
+      "supplier": "LCSC",
+      "supplierId": "C5137636",
+      "symbol": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "FCC0603B104K500CT",
+        "uuid": "13af636bfc3e69e1"
+      },
+      "uniqueId": "",
+      "x": 360,
+      "y": 710
+    },
+    "geometryGuard": {
+      "passed": true,
+      "phase": "readback",
+      "preexistingFindings": 0,
+      "readbackAttempts": 1,
+      "scope": "pin-exit-direction/wire-through-body"
+    },
+    "primitiveId": "4aa409312429475c"
+  },
+  "J4": {
+    "component": {
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "292253-3",
+        "uuid": "9887bdb4218cd941"
+      },
+      "componentType": "part",
+      "designator": "J4",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "={Manufacturer Part}",
+        "uuid": "9887bdb4218cd941"
+      },
+      "footprint": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CONN-TH_3P-P2.00_TE_292253-3",
+        "uuid": "c3dbfb3c4068be89"
+      },
+      "manufacturer": "TE Connectivity(泰科电子)",
+      "manufacturerId": "292253-3",
+      "mirror": false,
+      "name": "={Manufacturer Part}",
+      "net": "",
+      "otherProperty": {
+        "Contact Material": "黄铜",
+        "Contact Plating": "锡",
+        "Current Rating": "4A",
+        "Datasheet": "https://item.szlcsc.com/datasheet/292253-3/552164.html",
+        "Description": "插针结构:1x3P;间距:2mm;安装方式:弯插;总PIN数:3P;排数:1;每排PIN数:3;额定电流:4A;触头材质:黄铜;触头镀层:锡;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;",
+        "Flame Retardant Rating": "UL94V-0",
+        "JLCPCB Part Class": "Extended Part",
+        "LCSC Part Name": "1x3P 间距:2mm 弯插",
+        "Mounting Type": "弯插",
+        "Number of PINs Per Row": "3",
+        "Number of Pins": "3P",
+        "Number of Rows": "1",
+        "Operating Temperature": "-40℃~+105℃",
+        "PCB Layer": "Default",
+        "Pins Structure": "1x3P",
+        "Pitch": "2mm",
+        "Plastic Material": "PA66",
+        "Supplier Footprint": "弯插,P=2mm",
+        "Voltage Rating": "125V",
+        "X-Length of Bottom Edge on Board (Spacing Line)": "7.8mm",
+        "Y-Width of Bottom Edge on Board": "8.8mm",
+        "Z-Height of the Board": "4mm"
+      },
+      "primitiveId": "f6a8a2e3bdcb6327",
+      "rotation": 0,
+      "subPartName": "292253-3.1",
+      "supplier": "LCSC",
+      "supplierId": "C532003",
+      "symbol": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "292253-3",
+        "uuid": "48e5f512254d7230"
+      },
+      "uniqueId": "",
+      "x": 880,
+      "y": 530
+    },
+    "geometryGuard": {
+      "passed": true,
+      "phase": "readback",
+      "preexistingFindings": 0,
+      "readbackAttempts": 1,
+      "scope": "pin-exit-direction/wire-through-body"
+    },
+    "primitiveId": "f6a8a2e3bdcb6327"
+  },
+  "J3": {
+    "component": {
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "292253-3",
+        "uuid": "9887bdb4218cd941"
+      },
+      "componentType": "part",
+      "designator": "J3",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "={Manufacturer Part}",
+        "uuid": "9887bdb4218cd941"
+      },
+      "footprint": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CONN-TH_3P-P2.00_TE_292253-3",
+        "uuid": "c3dbfb3c4068be89"
+      },
+      "manufacturer": "TE Connectivity(泰科电子)",
+      "manufacturerId": "292253-3",
+      "mirror": false,
+      "name": "={Manufacturer Part}",
+      "net": "",
+      "otherProperty": {
+        "Contact Material": "黄铜",
+        "Contact Plating": "锡",
+        "Current Rating": "4A",
+        "Datasheet": "https://item.szlcsc.com/datasheet/292253-3/552164.html",
+        "Description": "插针结构:1x3P;间距:2mm;安装方式:弯插;总PIN数:3P;排数:1;每排PIN数:3;额定电流:4A;触头材质:黄铜;触头镀层:锡;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;",
+        "Flame Retardant Rating": "UL94V-0",
+        "JLCPCB Part Class": "Extended Part",
+        "LCSC Part Name": "1x3P 间距:2mm 弯插",
+        "Mounting Type": "弯插",
+        "Number of PINs Per Row": "3",
+        "Number of Pins": "3P",
+        "Number of Rows": "1",
+        "Operating Temperature": "-40℃~+105℃",
+        "PCB Layer": "Default",
+        "Pins Structure": "1x3P",
+        "Pitch": "2mm",
+        "Plastic Material": "PA66",
+        "Supplier Footprint": "弯插,P=2mm",
+        "Voltage Rating": "125V",
+        "X-Length of Bottom Edge on Board (Spacing Line)": "7.8mm",
+        "Y-Width of Bottom Edge on Board": "8.8mm",
+        "Z-Height of the Board": "4mm"
+      },
+      "primitiveId": "c44c3d308cdba40f",
+      "rotation": 0,
+      "subPartName": "292253-3.1",
+      "supplier": "LCSC",
+      "supplierId": "C532003",
+      "symbol": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "292253-3",
+        "uuid": "48e5f512254d7230"
+      },
+      "uniqueId": "",
+      "x": 880,
+      "y": 670
+    },
+    "geometryGuard": {
+      "passed": true,
+      "phase": "readback",
+      "preexistingFindings": 0,
+      "readbackAttempts": 1,
+      "scope": "pin-exit-direction/wire-through-body"
+    },
+    "primitiveId": "c44c3d308cdba40f"
+  },
+  "R4": {
+    "component": {
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "0603WAF470JT5E",
+        "uuid": "7f7bf8707fa0db75"
+      },
+      "componentType": "part",
+      "designator": "R4",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "={Value}",
+        "uuid": "7f7bf8707fa0db75"
+      },
+      "footprint": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603",
+        "uuid": "a67ccd33aedcc446"
+      },
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "manufacturerId": "0603WAF470JT5E",
+      "mirror": false,
+      "name": "={Value}",
+      "net": "",
+      "otherProperty": {
+        "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF470JT5E/23909.html",
+        "Description": "电阻类型:厚膜电阻;阻值:47Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+        "JLCPCB Part Class": "Basic Part",
+        "LCSC Part Name": "厚膜电阻 47Ω ±1%",
+        "Operating Temperature": "-55℃~+155℃",
+        "PCB Layer": "Default",
+        "Power(Watts)": "100mW",
+        "Supplier Footprint": "0603",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Tolerance": "±1%",
+        "Type": "厚膜电阻",
+        "Value": "47Ω",
+        "Voltage-Supply(Max)": "75V"
+      },
+      "primitiveId": "40e1afe49ac7c50b",
+      "rotation": 0,
+      "subPartName": "0603WAF470JT5E.1",
+      "supplier": "LCSC",
+      "supplierId": "C23182",
+      "symbol": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "0603WAF470JT5E",
+        "uuid": "068dbae4f841c1be"
+      },
+      "uniqueId": "",
+      "x": 680,
+      "y": 550
+    },
+    "geometryGuard": {
+      "passed": true,
+      "phase": "readback",
+      "preexistingFindings": 0,
+      "readbackAttempts": 1,
+      "scope": "pin-exit-direction/wire-through-body"
+    },
+    "primitiveId": "40e1afe49ac7c50b"
+  },
+  "C2": {
+    "component": {
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "JVJ25V220M6x8",
+        "uuid": "d8369bf0c8f9102e"
+      },
+      "componentType": "part",
+      "designator": "C2",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "={Value}",
+        "uuid": "d8369bf0c8f9102e"
+      },
+      "footprint": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CAP-SMD_BD6.3-L6.6-W6.6-LS7.3-FD-H7.7",
+        "uuid": "c56013bbd29aefcc"
+      },
+      "manufacturer": "JIERR(捷而瑞)",
+      "manufacturerId": "JVJ25V220M6x8",
+      "mirror": false,
+      "name": "={Value}",
+      "net": "",
+      "otherProperty": {
+        "Datasheet": "https://item.szlcsc.com/datasheet/JVJ25V220M6x8/48680098.html",
+        "Description": "容值:220uF;精度:±20%;额定电压:25V;纹波电流:120mA@120Hz;",
+        "Diameter": "6.3mm",
+        "Height - Seated (Max)": "7.7mm",
+        "JLCPCB Part Class": "Extended Part",
+        "LCSC Part Name": "220uF ±20% 25V",
+        "Lifetime": "2000hrs@105℃",
+        "Operating Temperature": "-55℃~+105℃",
+        "PCB Layer": "Default",
+        "Polarity type": "有极性",
+        "Ripple Current": "120mA@120Hz",
+        "Supplier Footprint": "SMD,D6.3xL7.7mm",
+        "Tolerance": "±20%",
+        "Value": "220uF",
+        "Voltage Rating": "25V"
+      },
+      "primitiveId": "affb1e406a20c048",
+      "rotation": 0,
+      "subPartName": "JVJ25V220M6X8.1",
+      "supplier": "LCSC",
+      "supplierId": "C46550404",
+      "symbol": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "JVJ25V220M6X8",
+        "uuid": "493a00186f285c45"
+      },
+      "uniqueId": "",
+      "x": 900,
+      "y": 240
+    },
+    "geometryGuard": {
+      "passed": true,
+      "phase": "readback",
+      "preexistingFindings": 0,
+      "readbackAttempts": 1,
+      "scope": "pin-exit-direction/wire-through-body"
+    },
+    "primitiveId": "affb1e406a20c048"
+  },
+  "J2": {
+    "component": {
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "YXY-PZ2.54-2X6PIN-DIP",
+        "uuid": "79a93ab70b8bd520"
+      },
+      "componentType": "part",
+      "designator": "J2",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "={Manufacturer Part}",
+        "uuid": "79a93ab70b8bd520"
+      },
+      "footprint": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "HDR-TH_12P-P2.54-V-M-R2-C6-S2.54_77313-101-12LF",
+        "uuid": "9ff0dd8cd80f6a14"
+      },
+      "manufacturer": "YXY(义信盈)",
+      "manufacturerId": "YXY-PZ2.54-2X6PIN-DIP",
+      "mirror": false,
+      "name": "={Manufacturer Part}",
+      "net": "",
+      "otherProperty": {
+        "Datasheet": "https://item.szlcsc.com/datasheet/YXY-PZ2.54-2X6PIN-DIP/60858047.html",
+        "Description": "2.54mm间距单排排针，直插DIP封装，2*6P针长11.5mm镀金，接触可靠耐插拔，适用PCB板对板/线对板连接。",
+        "JLCPCB Part Class": "Extended Part",
+        "LCSC Part Name": "2.54PH H2.5 2*06P 180度 PC3.0 PA6.0 PB2.5 L11.5 6T(1000PCS/袋)(5号袋)",
+        "PCB Layer": "Default",
+        "Supplier Footprint": "插件,P=2.54mm"
+      },
+      "primitiveId": "a6ef949d826b8955",
+      "rotation": 0,
+      "subPartName": "YXY-PZ2.54-2X6PIN-DIP.1",
+      "supplier": "LCSC",
+      "supplierId": "C56434772",
+      "symbol": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "YXY-PZ2.54-2X6PIN-DIP",
+        "uuid": "5f563cb46f0687f7"
+      },
+      "uniqueId": "",
+      "x": 690,
+      "y": 560
+    },
+    "geometryGuard": {
+      "passed": true,
+      "phase": "readback",
+      "preexistingFindings": 0,
+      "readbackAttempts": 1,
+      "scope": "pin-exit-direction/wire-through-body"
+    },
+    "primitiveId": "a6ef949d826b8955"
+  },
+  "J5": {
+    "component": {
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "292253-3",
+        "uuid": "9887bdb4218cd941"
+      },
+      "componentType": "part",
+      "designator": "J5",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "={Manufacturer Part}",
+        "uuid": "9887bdb4218cd941"
+      },
+      "footprint": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CONN-TH_3P-P2.00_TE_292253-3",
+        "uuid": "c3dbfb3c4068be89"
+      },
+      "manufacturer": "TE Connectivity(泰科电子)",
+      "manufacturerId": "292253-3",
+      "mirror": false,
+      "name": "={Manufacturer Part}",
+      "net": "",
+      "otherProperty": {
+        "Contact Material": "黄铜",
+        "Contact Plating": "锡",
+        "Current Rating": "4A",
+        "Datasheet": "https://item.szlcsc.com/datasheet/292253-3/552164.html",
+        "Description": "插针结构:1x3P;间距:2mm;安装方式:弯插;总PIN数:3P;排数:1;每排PIN数:3;额定电流:4A;触头材质:黄铜;触头镀层:锡;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;",
+        "Flame Retardant Rating": "UL94V-0",
+        "JLCPCB Part Class": "Extended Part",
+        "LCSC Part Name": "1x3P 间距:2mm 弯插",
+        "Mounting Type": "弯插",
+        "Number of PINs Per Row": "3",
+        "Number of Pins": "3P",
+        "Number of Rows": "1",
+        "Operating Temperature": "-40℃~+105℃",
+        "PCB Layer": "Default",
+        "Pins Structure": "1x3P",
+        "Pitch": "2mm",
+        "Plastic Material": "PA66",
+        "Supplier Footprint": "弯插,P=2mm",
+        "Voltage Rating": "125V",
+        "X-Length of Bottom Edge on Board (Spacing Line)": "7.8mm",
+        "Y-Width of Bottom Edge on Board": "8.8mm",
+        "Z-Height of the Board": "4mm"
+      },
+      "primitiveId": "e1b6f8fc9873f1d0",
+      "rotation": 0,
+      "subPartName": "292253-3.1",
+      "supplier": "LCSC",
+      "supplierId": "C532003",
+      "symbol": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "292253-3",
+        "uuid": "48e5f512254d7230"
+      },
+      "uniqueId": "",
+      "x": 880,
+      "y": 390
+    },
+    "geometryGuard": {
+      "passed": true,
+      "phase": "readback",
+      "preexistingFindings": 0,
+      "readbackAttempts": 1,
+      "scope": "pin-exit-direction/wire-through-body"
+    },
+    "primitiveId": "e1b6f8fc9873f1d0"
+  },
+  "R2": {
+    "component": {
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "0603WAF1002T5E",
+        "uuid": "d58f5770568db79f"
+      },
+      "componentType": "part",
+      "designator": "R2",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "={Value}",
+        "uuid": "d58f5770568db79f"
+      },
+      "footprint": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603",
+        "uuid": "a67ccd33aedcc446"
+      },
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "manufacturerId": "0603WAF1002T5E",
+      "mirror": false,
+      "name": "={Value}",
+      "net": "",
+      "otherProperty": {
+        "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+        "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+        "JLCPCB Part Class": "Basic Part",
+        "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+        "Operating Temperature": "-55℃~+155℃",
+        "PCB Layer": "Default",
+        "Power(Watts)": "100mW",
+        "Supplier Footprint": "0603",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Tolerance": "±1%",
+        "Type": "厚膜电阻",
+        "Value": "10kΩ",
+        "Voltage-Supply(Max)": "75V"
+      },
+      "primitiveId": "11b0b14b512ebb1e",
+      "rotation": 0,
+      "subPartName": "0603WAF1002T5E.1",
+      "supplier": "LCSC",
+      "supplierId": "C25804",
+      "symbol": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "0603WAF1002T5E",
+        "uuid": "f7c01bebad58acdc"
+      },
+      "uniqueId": "",
+      "x": 520,
+      "y": 385
+    },
+    "geometryGuard": {
+      "passed": true,
+      "phase": "readback",
+      "preexistingFindings": 0,
+      "readbackAttempts": 1,
+      "scope": "pin-exit-direction/wire-through-body"
+    },
+    "primitiveId": "11b0b14b512ebb1e"
+  },
+  "R3": {
+    "component": {
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "0603WAF1002T5E",
+        "uuid": "d58f5770568db79f"
+      },
+      "componentType": "part",
+      "designator": "R3",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "={Value}",
+        "uuid": "d58f5770568db79f"
+      },
+      "footprint": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603",
+        "uuid": "a67ccd33aedcc446"
+      },
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "manufacturerId": "0603WAF1002T5E",
+      "mirror": false,
+      "name": "={Value}",
+      "net": "",
+      "otherProperty": {
+        "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+        "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+        "JLCPCB Part Class": "Basic Part",
+        "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+        "Operating Temperature": "-55℃~+155℃",
+        "PCB Layer": "Default",
+        "Power(Watts)": "100mW",
+        "Supplier Footprint": "0603",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Tolerance": "±1%",
+        "Type": "厚膜电阻",
+        "Value": "10kΩ",
+        "Voltage-Supply(Max)": "75V"
+      },
+      "primitiveId": "fdcb37df126f9c9b",
+      "rotation": 0,
+      "subPartName": "0603WAF1002T5E.1",
+      "supplier": "LCSC",
+      "supplierId": "C25804",
+      "symbol": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "0603WAF1002T5E",
+        "uuid": "f7c01bebad58acdc"
+      },
+      "uniqueId": "",
+      "x": 700,
+      "y": 385
+    },
+    "geometryGuard": {
+      "passed": true,
+      "phase": "readback",
+      "preexistingFindings": 0,
+      "readbackAttempts": 1,
+      "scope": "pin-exit-direction/wire-through-body"
+    },
+    "primitiveId": "fdcb37df126f9c9b"
+  }
+}

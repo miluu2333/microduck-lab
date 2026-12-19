@@ -1,0 +1,142 @@
+{
+  "id": "req_1243",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-07T06:49:13.4117154Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "模型锂电连接器",
+        "footprintName": "CONN-TH_XT60PW-M",
+        "lcsc": "C98732",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "AMASS(艾迈斯)",
+        "manufacturerId": "XT60PW-M",
+        "name": "XT60PW-M",
+        "score": 3,
+        "symbolName": "XT60PW-M",
+        "uuid": "4f157162dfd948088abecf15d05d4f0c"
+      },
+      {
+        "description": "",
+        "footprintName": "CONN-TH_XT60PW-M",
+        "lcsc": "C7204007",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "XT60PW-M30.G.Y",
+        "name": "XT60PW-M30.G.Y",
+        "score": 3,
+        "symbolName": "XT60PW-M30.G.Y",
+        "uuid": "234705db45cc4e93b74850521d2da4c2"
+      },
+      {
+        "description": "",
+        "footprintName": "DSUB-TH_68P-P1.27-10268-6202PC",
+        "lcsc": "C6382872",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "3M",
+        "manufacturerId": "10268-6202PC",
+        "name": "10268-6202PC",
+        "score": 0,
+        "symbolName": "10268-6202PC",
+        "uuid": "9e74501bb60f4e01b8ab714488bf7350"
+      },
+      {
+        "description": "",
+        "footprintName": "DB100-TH_10250-M218PE",
+        "lcsc": "C7160360",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "3M",
+        "manufacturerId": "10250-M218PE",
+        "name": "10250-M218PE",
+        "score": 0,
+        "symbolName": "10250-M218PE",
+        "uuid": "69f72af8dea045d9a2aae9846f98267a"
+      },
+      {
+        "description": "提供电子行业的全面互连解决方案,产品组合包括适用于各种应用的连接器、电缆、电缆组件和组装工具。可帮助设计、修改和定制产品,并将产品无缝集成到全球制造过程中。",
+        "footprintName": "CONN-SMD_26P-P0.64_12226-8200-00-FR",
+        "lcsc": "C5473886",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "3M",
+        "manufacturerId": "12226-8200-00 FR",
+        "name": "12226-8200-00 FR",
+        "score": 0,
+        "symbolName": "12226-8200-00 FR",
+        "uuid": "488a3d1c107c495d94a4cfaf7a608310"
+      },
+      {
+        "description": "",
+        "footprintName": "CONN-TH_14P-P1.15_12214-5150-00FR",
+        "lcsc": "C7161122",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "3M",
+        "manufacturerId": "12214-5150-00FR",
+        "name": "12214-5150-00FR",
+        "score": 0,
+        "symbolName": "12214-5150-00FR",
+        "uuid": "d04873683115446ab7b716e452e6a0d4"
+      },
+      {
+        "description": "",
+        "footprintName": "CONN-TH_6311-068SDS0PNT01",
+        "lcsc": "C843194",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Wcon(维峰电子)",
+        "manufacturerId": "6311-068SDS0PNT01",
+        "name": "6311-068SDS0PNT01",
+        "score": 0,
+        "symbolName": "6311-068SDS0PNT01",
+        "uuid": "f059662a262b4ae69b8dc7d985deaf13"
+      },
+      {
+        "description": "",
+        "footprintName": "CONN-TH_6321D-030SDS1PNT01",
+        "lcsc": "C843202",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Wcon(维峰电子)",
+        "manufacturerId": "6321D-030SDS1PNT01",
+        "name": "6321D-030SDS1PNT01",
+        "score": 0,
+        "symbolName": "6321D-030SDS1PNT01",
+        "uuid": "a6af20586b954422bf318451c09a5540"
+      },
+      {
+        "description": "M.2 M KEY GEN4 8.5H高度 SMT 67PIN (75pins) 镀金15u SSD连接器",
+        "footprintName": "PCIE-SMD_75P-P0.50_UMAXCONN_91302-85-067RCM",
+        "lcsc": "C48985909",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UMaxconn(友贸)",
+        "manufacturerId": "91302-85-067RCM",
+        "name": "91302-85-067RCM",
+        "score": 0,
+        "symbolName": "91302-85-067RCM",
+        "uuid": "3a952b66b1ff40c897254bb5e419a9e6"
+      },
+      {
+        "description": "",
+        "footprintName": "CONN-SMD_SAT3M2132072TR",
+        "lcsc": "C5438008",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Amphenol",
+        "manufacturerId": "SAT3M2132072TR",
+        "name": "SAT3M2132072TR",
+        "score": 0,
+        "symbolName": "SAT3M2132072TR",
+        "uuid": "9b7b5e2e5e084df8a4278183c8612a51"
+      }
+    ],
+    "count": 10,
+    "query": "XT60PW-M"
+  },
+  "context": {
+    "projectUuid": "a4b16487bf9f45ee9432eb75375280d4",
+    "projectName": "微型双足机器人 - EasyDuck",
+    "documentUuid": "23c5256d99aa8861",
+    "documentType": "pcb",
+    "tabId": "23c5256d99aa8861@a4b16487bf9f45ee9432eb75375280d4"
+  },
+  "seq": 1228,
+  "seqAbandoned": 0
+}

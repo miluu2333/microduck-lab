@@ -1,0 +1,65 @@
+{
+  "components": [
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 687.7998,
+        "maxY": 262.37430000000006,
+        "minX": 277.7998,
+        "minY": 52.37429999999998
+      },
+      "designator": "J1",
+      "layer": 2,
+      "locked": true,
+      "manufacturerId": "YXY-PZ2.54-2X4PIN-DIP",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "04d03b6e54be8e9d",
+      "rotation": 0,
+      "supplierId": "C56434770",
+      "uniqueId": "gge1007",
+      "x": 482.7998,
+      "y": 157.3743
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 2189.0132,
+        "maxY": 256.8623,
+        "minX": 1576.6522,
+        "minY": 57.88629999999999
+      },
+      "designator": "J2",
+      "layer": 2,
+      "locked": true,
+      "manufacturerId": "YXY-PZ2.54-2X6PIN-DIP",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "4f014cf6e55b036f",
+      "rotation": 180,
+      "supplierId": "C56434772",
+      "uniqueId": "gge1008",
+      "x": 1882.8332,
+      "y": 157.3743
+    },
+    {
+      "addIntoBom": true,
+      "bbox": {
+        "maxX": 1526.6534000000001,
+        "maxY": 1753.0313,
+        "minX": 914.2924000000003,
+        "minY": 1554.0553
+      },
+      "designator": "J10",
+      "layer": 1,
+      "locked": true,
+      "manufacturerId": "YXY-PZ2.54-2X6PIN-DIP",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "9176a33ec8cb31fc",
+      "rotation": 0,
+      "supplierId": "C56434772",
+      "uniqueId": "gge1039",
+      "x": 1220.4724,
+      "y": 1653.5433
+    }
+  ],
+  "count": 3
+}

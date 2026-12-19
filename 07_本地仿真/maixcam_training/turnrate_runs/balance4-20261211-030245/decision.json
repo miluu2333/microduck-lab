@@ -1,0 +1,39 @@
+{
+  "onnx_export_max_abs_error": 2.980232238769531e-07,
+  "models": [
+    {
+      "checkpoint": "logs/rsl_rl/microduck_maixcam_posture/2026-12-06_01-37-05_guided_resume/model_239.pt",
+      "passed": {
+        "stand": 12,
+        "left": 11,
+        "right": 12,
+        "squat_then_rise": 12
+      },
+      "turn_error_deg": 108.06,
+      "turn_drift_cm": 11.208941459655762,
+      "junction_passed": 23,
+      "junction_median_error_deg": 3.89
+    },
+    {
+      "checkpoint": "logs/rsl_rl/microduck_maixcam_posture/2026-12-11_03-03-39_balance4-20261211-030245/model_361.pt",
+      "passed": {
+        "stand": 11,
+        "left": 7,
+        "right": 12,
+        "squat_then_rise": 4
+      },
+      "turn_error_deg": 45.97,
+      "turn_drift_cm": 14.043042182922363,
+      "junction_passed": 21,
+      "junction_median_error_deg": 3.08
+    }
+  ],
+  "gates": {
+    "less_yaw_error": true,
+    "non_regression": false,
+    "no_worse_drift": false,
+    "junction_complete": false
+  },
+  "decision": "keep_baseline",
+  "hardware_approved": false
+}

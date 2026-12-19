@@ -1,0 +1,14 @@
+{
+  "weights": "reports\\actor99.npz",
+  "mu": 0.3,
+  "drag": 0.0015,
+  "drive": 0.6,
+  "start_cp": 0,
+  "seconds": 4.54,
+  "reason": "lost_1.2s",
+  "route_progress_m": 0.1,
+  "avg_progress_mps": 0.022,
+  "frames": 114,
+  "invalid": 45,
+  "source": "Unity track0 raster and heightfield, stabilized synthetic camera, CPU MuJoCo, not a certified lap"
+}

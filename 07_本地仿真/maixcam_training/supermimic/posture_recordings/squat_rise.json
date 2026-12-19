@@ -1,0 +1,15 @@
+{
+  "policy": "velstand.onnx",
+  "policy_sha256": "ce894d30b3343036d499bfac1102bdaa58d59a21c1b58401ecb70fb6a2f63e0a",
+  "control_hz": 50,
+  "frames": 450,
+  "bam": true,
+  "start_z_m": 0.11633296428630846,
+  "hold_z_m": 0.11601632455925345,
+  "end_z_m": 0.11608153782197575,
+  "stable_height_profile": false,
+  "schedule": {
+    "down_requested_s": 1.0,
+    "up_requested_s": 5.0
+  }
+}

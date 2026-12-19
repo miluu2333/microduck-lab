@@ -1,0 +1,56 @@
+{
+  "id": "req_2108",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-07T07:46:51.6624535Z",
+  "ok": true,
+  "result": {
+    "geometryGuard": {
+      "baselineFindings": null,
+      "passed": true,
+      "phase": "readback",
+      "preexistingFindings": 0,
+      "readbackAttempts": 1,
+      "scope": "pin-exit-direction/wire-through-body/wire-coverage/wire-contact-topology"
+    },
+    "line": [
+      [
+        565,
+        500,
+        545,
+        500
+      ],
+      [
+        565,
+        625,
+        565,
+        500
+      ],
+      [
+        645,
+        625,
+        565,
+        625
+      ]
+    ],
+    "net": "MODE_LEFT",
+    "primitiveId": "e7a2e23212e3340e"
+  },
+  "context": {
+    "projectUuid": "a4b16487bf9f45ee9432eb75375280d4",
+    "projectName": "微型双足机器人 - EasyDuck",
+    "documentUuid": "16beb76fd48a74ce",
+    "documentType": "schematic",
+    "tabId": "16beb76fd48a74ce@a4b16487bf9f45ee9432eb75375280d4"
+  },
+  "seq": 1830,
+  "seqAbandoned": 6,
+  "abandonedIds": [
+    "req_1406",
+    "req_1469",
+    "req_2048",
+    "req_2060",
+    "req_2070",
+    "req_2075"
+  ]
+}

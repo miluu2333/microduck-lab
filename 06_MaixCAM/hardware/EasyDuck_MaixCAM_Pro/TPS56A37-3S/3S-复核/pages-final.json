@@ -1,0 +1,160 @@
+{
+  "id": "req_1476",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-07T07:02:43.8681881Z",
+  "ok": true,
+  "result": {
+    "pages": [
+      {
+        "name": "MaixCAM H2-H3 · ToF预留",
+        "parentSchematicUuid": "e5cbce4be36ece02",
+        "uuid": "432d64cc00b9a43e"
+      },
+      {
+        "name": "HD1910M TTL",
+        "parentSchematicUuid": "e5cbce4be36ece02",
+        "uuid": "31f5d04248f75875"
+      },
+      {
+        "name": "外接 ToF · UART2 预留 · 磁吸 USB 电源",
+        "parentSchematicUuid": "e5cbce4be36ece02",
+        "uuid": "1f1beee7d10234d3"
+      },
+      {
+        "name": "7V4 左腿 · TPS56A37",
+        "parentSchematicUuid": "e5cbce4be36ece02",
+        "uuid": "16beb76fd48a74ce"
+      },
+      {
+        "name": "7V4 右腿 · TPS56A37",
+        "parentSchematicUuid": "e5cbce4be36ece02",
+        "uuid": "4700b65b0f49c798"
+      },
+      {
+        "name": "7V4 头颈 · TPS56A37",
+        "parentSchematicUuid": "e5cbce4be36ece02",
+        "uuid": "a36eb9afa6a79e0a"
+      },
+      {
+        "name": "GPIO",
+        "parentSchematicUuid": "a094b13ba24c86c6",
+        "uuid": "e3810cb85af03483"
+      },
+      {
+        "name": "FAN",
+        "parentSchematicUuid": "a094b13ba24c86c6",
+        "uuid": "922297317b85b31d"
+      },
+      {
+        "name": "UART",
+        "parentSchematicUuid": "a094b13ba24c86c6",
+        "uuid": "5d392477e753c706"
+      },
+      {
+        "name": "IMU",
+        "parentSchematicUuid": "a094b13ba24c86c6",
+        "uuid": "736959f6cd20b5cd"
+      },
+      {
+        "name": "POWER",
+        "parentSchematicUuid": "a094b13ba24c86c6",
+        "uuid": "fae9e2b7ff9b371c"
+      },
+      {
+        "name": "AUDIO",
+        "parentSchematicUuid": "a094b13ba24c86c6",
+        "uuid": "ccf11b419be53627"
+      }
+    ],
+    "schematics": [
+      {
+        "name": "Schematic_1",
+        "page": [
+          {
+            "name": "MaixCAM H2-H3 · ToF预留",
+            "parentSchematicUuid": "e5cbce4be36ece02",
+            "uuid": "432d64cc00b9a43e"
+          },
+          {
+            "name": "HD1910M TTL",
+            "parentSchematicUuid": "e5cbce4be36ece02",
+            "uuid": "31f5d04248f75875"
+          },
+          {
+            "name": "外接 ToF · UART2 预留 · 磁吸 USB 电源",
+            "parentSchematicUuid": "e5cbce4be36ece02",
+            "uuid": "1f1beee7d10234d3"
+          },
+          {
+            "name": "7V4 左腿 · TPS56A37",
+            "parentSchematicUuid": "e5cbce4be36ece02",
+            "uuid": "16beb76fd48a74ce"
+          },
+          {
+            "name": "7V4 右腿 · TPS56A37",
+            "parentSchematicUuid": "e5cbce4be36ece02",
+            "uuid": "4700b65b0f49c798"
+          },
+          {
+            "name": "7V4 头颈 · TPS56A37",
+            "parentSchematicUuid": "e5cbce4be36ece02",
+            "uuid": "a36eb9afa6a79e0a"
+          }
+        ],
+        "parentProjectUuid": "a4b16487bf9f45ee9432eb75375280d4",
+        "uuid": "e5cbce4be36ece02"
+      },
+      {
+        "name": "Schematic",
+        "page": [
+          {
+            "name": "GPIO",
+            "parentSchematicUuid": "a094b13ba24c86c6",
+            "uuid": "e3810cb85af03483"
+          },
+          {
+            "name": "FAN",
+            "parentSchematicUuid": "a094b13ba24c86c6",
+            "uuid": "922297317b85b31d"
+          },
+          {
+            "name": "UART",
+            "parentSchematicUuid": "a094b13ba24c86c6",
+            "uuid": "5d392477e753c706"
+          },
+          {
+            "name": "IMU",
+            "parentSchematicUuid": "a094b13ba24c86c6",
+            "uuid": "736959f6cd20b5cd"
+          },
+          {
+            "name": "POWER",
+            "parentSchematicUuid": "a094b13ba24c86c6",
+            "uuid": "fae9e2b7ff9b371c"
+          },
+          {
+            "name": "AUDIO",
+            "parentSchematicUuid": "a094b13ba24c86c6",
+            "uuid": "ccf11b419be53627"
+          }
+        ],
+        "parentProjectUuid": "a4b16487bf9f45ee9432eb75375280d4",
+        "uuid": "a094b13ba24c86c6"
+      }
+    ]
+  },
+  "context": {
+    "projectUuid": "a4b16487bf9f45ee9432eb75375280d4",
+    "projectName": "微型双足机器人 - EasyDuck",
+    "documentUuid": "31f5d04248f75875",
+    "documentType": "schematic",
+    "tabId": "31f5d04248f75875@a4b16487bf9f45ee9432eb75375280d4"
+  },
+  "seq": 1404,
+  "seqAbandoned": 2,
+  "abandonedIds": [
+    "req_1406",
+    "req_1469"
+  ]
+}

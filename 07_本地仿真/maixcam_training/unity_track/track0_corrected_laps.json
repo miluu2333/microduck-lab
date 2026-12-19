@@ -1,0 +1,96 @@
+{
+  "pla_gait_87_sim.pt": [
+    {
+      "section": "lap",
+      "friction": 0.3,
+      "from_gate": 0,
+      "to_gate": 0,
+      "target_mps": 0.22,
+      "trials": 3,
+      "completed": 0,
+      "median_progress_m": 17.853893280029297,
+      "max_gates": 10,
+      "median_forward_mps": 0.20559601485729218,
+      "median_peak_mps": 0.35357850790023804,
+      "median_path_error_m": 0.06819562613964081,
+      "foot_contact_fraction": 0.8992000222206116
+    },
+    {
+      "section": "lap",
+      "friction": 0.3,
+      "from_gate": 0,
+      "to_gate": 0,
+      "target_mps": 0.34,
+      "trials": 3,
+      "completed": 0,
+      "median_progress_m": 17.893962860107422,
+      "max_gates": 10,
+      "median_forward_mps": 0.2554503083229065,
+      "median_peak_mps": 0.3820798993110657,
+      "median_path_error_m": 0.08795922994613647,
+      "foot_contact_fraction": 0.8734636902809143
+    },
+    {
+      "section": "lap",
+      "friction": 0.3,
+      "from_gate": 0,
+      "to_gate": 0,
+      "target_mps": 0.46,
+      "trials": 3,
+      "completed": 0,
+      "median_progress_m": 17.893962860107422,
+      "max_gates": 10,
+      "median_forward_mps": 0.2787131071090698,
+      "median_peak_mps": 0.4255200922489166,
+      "median_path_error_m": 0.09795021265745163,
+      "foot_contact_fraction": 0.8792464733123779
+    }
+  ],
+  "track0_34_corrected_sim.pt": [
+    {
+      "section": "lap",
+      "friction": 0.3,
+      "from_gate": 0,
+      "to_gate": 0,
+      "target_mps": 0.22,
+      "trials": 3,
+      "completed": 0,
+      "median_progress_m": 17.893962860107422,
+      "max_gates": 10,
+      "median_forward_mps": 0.2311917245388031,
+      "median_peak_mps": 0.3683841824531555,
+      "median_path_error_m": 0.0843854770064354,
+      "foot_contact_fraction": 0.8927984833717346
+    },
+    {
+      "section": "lap",
+      "friction": 0.3,
+      "from_gate": 0,
+      "to_gate": 0,
+      "target_mps": 0.34,
+      "trials": 3,
+      "completed": 0,
+      "median_progress_m": 6.109262466430664,
+      "max_gates": 10,
+      "median_forward_mps": 0.29114583134651184,
+      "median_peak_mps": 0.4455834627151489,
+      "median_path_error_m": 0.08555365353822708,
+      "foot_contact_fraction": 0.8762151598930359
+    },
+    {
+      "section": "lap",
+      "friction": 0.3,
+      "from_gate": 0,
+      "to_gate": 0,
+      "target_mps": 0.46,
+      "trials": 3,
+      "completed": 0,
+      "median_progress_m": 17.888526916503906,
+      "max_gates": 10,
+      "median_forward_mps": 0.3055090308189392,
+      "median_peak_mps": 0.5143879652023315,
+      "median_path_error_m": 0.07020173966884613,
+      "foot_contact_fraction": 0.8636671304702759
+    }
+  ]
+}

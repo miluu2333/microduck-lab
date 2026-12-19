@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<title>MicroDuck · 离线地图</title>
+<style>%%CSS%%</style>
+</head>
+<body>
+<header><div class="bar">
+<div class="logo">%%ICON%%<strong>MicroDuck</strong><span>离线地图</span></div>
+<div class="top"><span class="quiet" id="readonly">只读 · 不连接机器人</span><button id="load"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8V5h6l3 3h9v11H3zm9 9v-6m-3 3 3-3 3 3"/></svg>打开地图</button></div>
+<input type="file" multiple id="input" accept=".json,.ply,.csv" hidden>
+</div></header>
+<main>
+<div class="chooser">
+<div id="datasets" role="group" aria-label="数据来源"><button data-sample="walk">步行巡检</button><button data-sample="roll">轮滑巡检</button><button data-sample="corridor">走廊回放</button></div>
+<span id="source"></span>
+</div>
+<p id="error" role="alert" hidden></p>
+<section class="layout">
+<div class="scene">
+<div class="nav">
+<div class="modes" role="group" aria-label="查看方式"><button id="mapTab" aria-pressed="true">占用地图</button><button id="cloudTab" aria-pressed="false">三维点云</button></div>
+<div class="controls"><button id="out" aria-label="缩小">−</button><button id="fit">适配</button><button id="in" aria-label="放大">+</button></div>
+</div>
+<canvas id="stage" role="img" aria-label="占用地图，可点击浅色区域选择目标，也可以在下方输入坐标"></canvas>
+<div class="caption"><span id="how"></span><span id="caption"></span></div>
+</div>
+<aside>
+<div class="card">
+<div class="title"><h1>广度优先搜索</h1><span class="badge">BFS</span></div>
+<p class="quiet" id="origin"></p>
+<div class="row"><label>X / m<input id="x" type="number" step="any" inputmode="decimal" autocomplete="off" aria-label="目标 X 米"></label><label>Y / m<input id="y" type="number" step="any" inputmode="decimal" autocomplete="off" aria-label="目标 Y 米"></label><button id="route" class="primary">找路径</button></div>
+<div class="results" aria-live="polite">
+<div><span>最短格数</span><b id="steps">—</b></div>
+<div><span>路径长度</span><b id="metres">—</b></div>
+<div><span>可达区域</span><b id="area">—</b></div>
+</div>
+<p id="result"></p>
+<div class="row buttons"><button id="far">最远可达点</button><button id="save">导出路径</button></div>
+<div class="switches"><label><input type="checkbox" id="strict">避开未知边缘</label><label><input type="checkbox" id="heat">距离色阶</label><label><input type="checkbox" id="trace" checked>轨迹</label></div>
+</div>
+<div class="card">
+<div class="title"><h2>采集记录</h2><span id="form"></span></div>
+<dl><dt>空间分辨率</dt><dd id="resolution"></dd><dt>图幅观测占比</dt><dd id="coverage"></dd><dt>深度帧数</dt><dd id="frames"></dd><dt>点云数量</dt><dd id="points"></dd></dl>
+<p id="quality"></p>
+</div>
+</aside>
+</section>
+<div class="legend" id="legend">
+<span><i class="free"></i>通行格</span><span><i class="obs"></i>障碍物</span><span><i class="margin"></i>保护区</span><span><i class="unknown"></i>未知</span><span><i class="line gold"></i>行走轨迹</span><span><i class="line green"></i>BFS 路径</span>
+</div>
+<div class="legend" hidden id="pointLegend"><span><i class="ramp"></i>高度从低到高</span><span><i class="line gold"></i>行走轨迹</span><span><i class="line green"></i>BFS 路径</span></div>
+<footer>支持控制台导出的地图 JSON，或同时选取 ToF 回放生成的 map.json、surface.ply 和 trajectory.csv。文件只在当前页面解析。路径是四邻域栅格中心线，未验证动态避障和实际通行能力。</footer>
+</main>
+<script type="application/json" id="samples">%%SAMPLES%%</script>
+<script>%%SCRIPT%%</script>
+</body>
+</html>

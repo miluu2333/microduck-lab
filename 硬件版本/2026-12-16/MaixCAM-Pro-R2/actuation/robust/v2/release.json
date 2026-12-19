@@ -1,0 +1,300 @@
+{
+  "walk": "w5",
+  "roll": "r1",
+  "plans": {
+    "walk": {
+      "amp": 0.155,
+      "window": 24,
+      "align": true,
+      "lead": 1.0,
+      "pitch": 0.0,
+      "phase": 0.0,
+      "steer": 1.0,
+      "slow": 0.78,
+      "lift": 0.175,
+      "hz": 5.6,
+      "gait_phase": -1.1,
+      "brake": 0.8,
+      "hip": 8.0,
+      "turn": 0.0,
+      "cap": 0.075,
+      "diff": 0.1,
+      "ay": 0.0,
+      "av": 0.0,
+      "ankle": 0.0
+    },
+    "roll": {
+      "amp": 0.22,
+      "window": 30,
+      "align": false,
+      "lead": 1.0,
+      "pitch": 0.0,
+      "phase": 0.0,
+      "steer": 1.0,
+      "slow": 0.71,
+      "lift": 0.212,
+      "hz": 5.5,
+      "gait_phase": -0.92,
+      "brake": 0.1,
+      "hip": 0.0,
+      "turn": 0.0,
+      "cap": 0.075,
+      "diff": 0.0,
+      "ay": 0.0,
+      "av": 0.0,
+      "ankle": 0.0
+    }
+  },
+  "v1": "277b16d3cd2b7c91fc4e9aba7be618d46406a6ffecab6d909ef280ae1b1a3bda",
+  "files": {
+    "holdout2.py": "819d8e5dab7fe1fdcc99ec3b889e7fe1cf0c1756fd4c28f7908ed46cda40f294",
+    "feedback.py": "7fd09cc1f3e1c5f099189b8df31b8b950488a55972bebab6382e0759b5f4f85f",
+    "options.py": "87d20db5a2952d15c02f083eb9e0f794f48340536e05110ea5d6805a4eb7e970",
+    "trial2.py": "6714cb6bee7235ab462084435ca51c33968b7b72ec94dd72b06a900db7c0f175",
+    "lock2.py": "0c8178a5646c1ab28a363d6cdea43c587a068a0363ea700d5a401aa049acef99",
+    "verify2.py": "5353e3eebcd7c04b6d672ff7fe3a6d6fabc704b83a399dba720aa0f3a3f5dbee",
+    "test2.py": "d6bfdbbcd79e3d1ef60ce4bae4513d543559d1983cab23e3cd54deba457c8aa5"
+  },
+  "regression": [
+    [
+      "roll",
+      "se",
+      "mix75"
+    ],
+    [
+      "walk",
+      "nw",
+      "d10"
+    ],
+    [
+      "walk",
+      "nw",
+      "mix6"
+    ],
+    [
+      "walk",
+      "se",
+      "d10"
+    ],
+    [
+      "walk",
+      "se",
+      "mix6"
+    ],
+    [
+      "walk",
+      "se",
+      "mix75"
+    ]
+  ],
+  "validation": [
+    [
+      "walk",
+      "nnw",
+      "d5"
+    ],
+    [
+      "walk",
+      "nnw",
+      "d10"
+    ],
+    [
+      "walk",
+      "nnw",
+      "mix6"
+    ],
+    [
+      "walk",
+      "nnw",
+      "mix75"
+    ],
+    [
+      "walk",
+      "nnw",
+      "pulse"
+    ],
+    [
+      "walk",
+      "nne",
+      "d5"
+    ],
+    [
+      "walk",
+      "nne",
+      "d10"
+    ],
+    [
+      "walk",
+      "nne",
+      "mix6"
+    ],
+    [
+      "walk",
+      "nne",
+      "mix75"
+    ],
+    [
+      "walk",
+      "nne",
+      "pulse"
+    ],
+    [
+      "walk",
+      "ssw",
+      "d5"
+    ],
+    [
+      "walk",
+      "ssw",
+      "d10"
+    ],
+    [
+      "walk",
+      "ssw",
+      "mix6"
+    ],
+    [
+      "walk",
+      "ssw",
+      "mix75"
+    ],
+    [
+      "walk",
+      "ssw",
+      "pulse"
+    ],
+    [
+      "walk",
+      "sse",
+      "d5"
+    ],
+    [
+      "walk",
+      "sse",
+      "d10"
+    ],
+    [
+      "walk",
+      "sse",
+      "mix6"
+    ],
+    [
+      "walk",
+      "sse",
+      "mix75"
+    ],
+    [
+      "walk",
+      "sse",
+      "pulse"
+    ],
+    [
+      "roll",
+      "nnw",
+      "d5"
+    ],
+    [
+      "roll",
+      "nnw",
+      "d10"
+    ],
+    [
+      "roll",
+      "nnw",
+      "mix6"
+    ],
+    [
+      "roll",
+      "nnw",
+      "mix75"
+    ],
+    [
+      "roll",
+      "nnw",
+      "pulse"
+    ],
+    [
+      "roll",
+      "nne",
+      "d5"
+    ],
+    [
+      "roll",
+      "nne",
+      "d10"
+    ],
+    [
+      "roll",
+      "nne",
+      "mix6"
+    ],
+    [
+      "roll",
+      "nne",
+      "mix75"
+    ],
+    [
+      "roll",
+      "nne",
+      "pulse"
+    ],
+    [
+      "roll",
+      "ssw",
+      "d5"
+    ],
+    [
+      "roll",
+      "ssw",
+      "d10"
+    ],
+    [
+      "roll",
+      "ssw",
+      "mix6"
+    ],
+    [
+      "roll",
+      "ssw",
+      "mix75"
+    ],
+    [
+      "roll",
+      "ssw",
+      "pulse"
+    ],
+    [
+      "roll",
+      "sse",
+      "d5"
+    ],
+    [
+      "roll",
+      "sse",
+      "d10"
+    ],
+    [
+      "roll",
+      "sse",
+      "mix6"
+    ],
+    [
+      "roll",
+      "sse",
+      "mix75"
+    ],
+    [
+      "roll",
+      "sse",
+      "pulse"
+    ]
+  ],
+  "regression_sources": {
+    "roll_r1_se_mix75": "0e3d9ab0426defa92454e298c16401001edf71d14e60725be16762e665ecc2ac",
+    "walk_w5_nw_d10": "1dc08b0a9537d89fcf7a16abe66c1417851176393070ad543af714aad1332c9c",
+    "walk_w5_nw_mix6": "f86df1e5a043f991c34a53ae7abca794835610eb8665bd3b9ff712a5b83f02cf",
+    "walk_w5_se_d10": "2bc8a0ad077ea725869388eecfafbd803aa32a1e734d27d4a8d4ca9f0bdc12dd",
+    "walk_w5_se_mix6": "a081be22aca2a4045dfffaad3a27be5402e6a5f70c2189ed04763ba8745e9f98",
+    "walk_w5_se_mix75": "afc467073252eddd8c6d492696e78a76dce3e2a366e2582c126d9eb5c3cc84e4"
+  }
+}

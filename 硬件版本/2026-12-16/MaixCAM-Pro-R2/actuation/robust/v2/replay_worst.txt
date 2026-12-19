@@ -1,0 +1,3 @@
+start walk_w5_nnw_pulse
+walk_w5_nnw_pulse verified 4.9551 3.345 128.035 370.9 51.516
+All 5 ms states and packet schedules matched walk_w5_nnw_pulse

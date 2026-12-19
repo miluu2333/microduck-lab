@@ -12,6 +12,8 @@
 | 哪些设计可以恢复？ | [背架、打印件与检查工具](06_MaixCAM/hardware) · [电路版本与辅助程序](硬件版本) · [J2/J7 工程](硬件版本/2026-12-17/MaixCAM-Pro-J2复位) |
 | 怎样查看整理过的资料范围？ | [文件清单与验证说明](存档说明.md) |
 
+[打印件来源](05_打印件/00_来源与打印说明.md) 记录了原电脑中的外部模型。本库包含自制的 [头部试配件](06_MaixCAM/hardware/FT-Head-RGBD/v2/01-Print) 和背架试装件。
+
 ### 使用边界
 
 - 单腿训练目录保存相对上游 [microduck_rl 固定版本](https://github.com/pollen-robotics/microduck_rl/tree/0daab160d3fb1c2cbaba16a4a19052f36709dd9e) 的本地改动及辅助脚本。需要完整工程时在对应上游版本中对照合并。MuJoCo Studio 仅存翻译、补丁和构建入口。

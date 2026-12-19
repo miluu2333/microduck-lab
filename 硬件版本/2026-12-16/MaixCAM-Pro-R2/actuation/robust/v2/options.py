@@ -1,0 +1,32 @@
+"""Second-cycle candidates, based on the locked initial comparison."""
+from feedback import Option,replace,verify
+BASE=verify()['plan']
+W=Option(**BASE['walk'])
+R=Option(**BASE['roll'])
+OPTIONS={
+ 'w0':W,
+ 'w1':replace(W,turn=.14),
+ 'w2':replace(W,turn=-.14),
+ 'w3':replace(W,cap=.100),
+ 'w4':replace(W,cap=.055),
+ 'w5':replace(W,diff=.10),
+ 'w6':replace(W,diff=-.10),
+ 'w7':replace(W,amp=.162,lift=.185),
+ 'w8':replace(W,amp=.17,lift=.19),
+ 'w9':replace(W,hip=4.),
+ 'r0':R,
+ 'r1':replace(R,lift=.212),
+ 'r2':replace(R,lift=.215,window=40),
+ 'r3':replace(R,lift=.219,window=44,align=True),
+ 'r4':replace(R,ay=3.),
+ 'r5':replace(R,av=.08),
+ 'r6':replace(R,hz=5.65),
+ 'r7':replace(R,lift=.222,amp=.215),
+}
+OPTIONS.update({
+ 'w10':replace(W,diff=.10,amp=.160,lift=.180),
+ 'w11':replace(W,diff=.15,turn=.08),
+ 'w12':replace(W,diff=.10,hip=4.),
+ 'w13':replace(W,diff=.16),
+ 'w14':replace(W,turn=.11,amp=.16,lift=.18),
+})

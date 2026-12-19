@@ -1,0 +1,128 @@
+--- a/remote.html
++++ b/remote.html
+@@ -33,6 +33,7 @@
+ .stick .knob{width:24%;aspect-ratio:1;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--accent);border-radius:50%;box-shadow:0 3px 0 #37264f}
+ p{font-size:13px;margin:8px 0 0;line-height:1.55;color:var(--muted)}
+ .stop{width:100%;margin-top:12px;background:var(--alarm);min-height:48px}
++#stop-warning{color:var(--alarm);font-weight:bold}
+ </style>
+ <main>
+   <header><h1>Micro Duck</h1><span class="pill" id="status" role="status">等待连接</span></header>
+@@ -43,6 +44,7 @@
+     </form>
+     <p id="hint">在鸭子触屏上打开「手机遥控」，然后点「启动」。</p>
+     <p id="command-link" hidden></p>
++    <p id="stop-warning" role="alert" hidden>停车未确认。此页面已停用摇杆，请在板端核对状态或重试停车。</p>
+   </section>
+   <section class="pad-card">
+     <div class="readout"><span>前进 <b id="forward">0%</b></span><span>转向 <b id="turn">0%</b></span></div>
+@@ -63,11 +65,22 @@
+ const client = [...random].map(n => n.toString(16).padStart(8, "0")).join("");
+ let key = "", state, sequence = 0, pointer = null, sending = false, polling = false;
+ let forward = 0, turn = 0, generation = 0, pairing = false, stopping = false, demoLocked = false;
++// A failed POST must not re-enable the same session on the next 100 ms poll.
++let stopSession = null, stopConfirmed = false;
++
++function canDrive() {
++  return !stopping && state?.mode === "remote" && state.remote_locked === false &&
++    state.session !== stopSession;
++}
+ 
+ function render(message) {
+-  const ready = state?.mode === "remote" && !state.remote_locked;
+-  byId("status").textContent = message || (ready ? (pointer === null ? "已连接" : "控制中") :
+-    state?.remote_locked ? "遥控已锁定" : key ? "等待板端启动" : "等待连接");
++  const ready = canDrive();
++  const uncertain = stopSession !== null && !stopConfirmed && !stopping;
++  const retry = uncertain && state?.mode === "remote" && state.session === stopSession;
++  byId("status").textContent = message || (uncertain ? "停车未确认" :
++    ready ? (pointer === null ? "已连接" : "控制中") :
++    state?.remote_locked || stopConfirmed ? "遥控已锁定" : key ? "等待板端启动" : "等待连接");
++  byId("stop-warning").hidden = !uncertain;
+   const linkText = {
+     unconfigured:"步态接口未配置 · 摇杆仅预览",
+     unavailable:"步态接口当前无法投递",
+@@ -76,7 +89,8 @@
+   byId("command-link").hidden = !linkText;
+   byId("command-link").textContent = linkText || "";
+   stick.setAttribute("aria-disabled", String(!ready));
+-  stop.disabled = !ready;
++  stop.disabled = !ready && !retry;
++  stop.textContent = retry ? "重试停车并锁定遥控" : "停车并锁定遥控";
+   byId("forward").textContent = `${Math.round(forward * 100)}%`;
+   byId("turn").textContent = `${Math.round(turn * 100)}%`;
+   knob.style.left = `${50 - turn * 32}%`;
+@@ -86,7 +100,7 @@
+ async function request(path, data, lastChance = false) {
+   if (demo) {
+     if (path === "/remote/stop") demoLocked = true;
+-    return {mode:"remote",session:1,last_seq:sequence,board_time:performance.now()/1000,remote_locked:demoLocked};
++    return {ok:true,mode:"remote",session:1,last_seq:sequence,board_time:performance.now()/1000,remote_locked:demoLocked};
+   }
+   const controller = new AbortController();
+   const timeout = setTimeout(() => controller.abort(), 450);
+@@ -107,6 +121,16 @@
+ }
+ 
+ function applyState(next) {
++  if (!Number.isSafeInteger(next.session) || typeof next.remote_locked !== "boolean" ||
++      !Number.isSafeInteger(next.last_seq) || !Number.isFinite(next.board_time)) {
++    throw new Error("invalid state");
++  }
++  if (next.session !== stopSession) {
++    stopSession = null;
++    stopConfirmed = false;
++  } else if (next.remote_locked) {
++    stopConfirmed = true;
++  }
+   state = next;
+   sequence = Math.max(sequence, next.last_seq);
+   render();
+@@ -179,6 +203,7 @@
+ 
+ byId("pair").addEventListener("submit", async event => {
+   event.preventDefault();
++  if (pairing || stopping) return;
+   release();
+   generation++;
+   pairing = true;
+@@ -198,7 +223,7 @@
+   }
+ });
+ stick.addEventListener("pointerdown", event => {
+-  if (pointer !== null || !state || state.mode !== "remote" || state.remote_locked) return;
++  if (pointer !== null || !canDrive()) return;
+   event.preventDefault();
+   pointer = event.pointerId;
+   generation++;
+@@ -215,20 +240,25 @@
+ for (const name of ["pagehide","blur","offline"]) window.addEventListener(name, () => release());
+ document.addEventListener("visibilitychange", () => { if (document.hidden) release(); else poll(); });
+ stop.addEventListener("click", async () => {
+-  if (!state) return;
++  if (stopping || pairing || stop.disabled || !state) return;
+   const session = state.session;
+   release();
+-  const current = ++generation;
++  generation++;
++  stopSession = session;
++  stopConfirmed = false;
+   stopping = true;
++  byId("connect").disabled = true;
+   state = undefined;
+   render("停车中");
+   try {
+-    await request("/remote/stop", {session}, true);
+-    if (current === generation) render("遥控已锁定");
++    const reply = await request("/remote/stop", {session}, true);
++    stopConfirmed = reply.ok === true;
+   } catch {
+-    if (current === generation) render("停车未确认，查看板端");
++    stopConfirmed = false;
+   } finally {
+     stopping = false;
++    byId("connect").disabled = false;
++    render();
+   }
+ });
+ setInterval(tick, 65);

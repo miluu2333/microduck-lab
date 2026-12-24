@@ -1,0 +1,209 @@
+{
+  "cases": 20,
+  "success": 6,
+  "fallen_cases": 16,
+  "fallen_success": 3,
+  "rows": {
+    "stand_nominal": {
+      "initial_tilt_deg": 0.0,
+      "initial_z": 0.1095,
+      "final_z": 0.1083,
+      "final_tilt_deg": 1.5,
+      "max_final_tilt_deg": 1.6,
+      "hold_steps": 399,
+      "success": true,
+      "last_good_step": 399
+    },
+    "stand_tilt8": {
+      "initial_tilt_deg": 8.0,
+      "initial_z": 0.1095,
+      "final_z": 0.1085,
+      "final_tilt_deg": 2.3,
+      "max_final_tilt_deg": 2.4,
+      "hold_steps": 396,
+      "success": true,
+      "last_good_step": 399
+    },
+    "sit": {
+      "initial_tilt_deg": 0.0,
+      "initial_z": 0.075,
+      "final_z": 0.08,
+      "final_tilt_deg": 2.5,
+      "max_final_tilt_deg": 2.7,
+      "hold_steps": 0,
+      "success": false,
+      "last_good_step": -1
+    },
+    "crouch": {
+      "initial_tilt_deg": 0.0,
+      "initial_z": 0.085,
+      "final_z": 0.1085,
+      "final_tilt_deg": 1.1,
+      "max_final_tilt_deg": 1.1,
+      "hold_steps": 394,
+      "success": true,
+      "last_good_step": 399
+    },
+    "face_down": {
+      "initial_tilt_deg": 90.0,
+      "initial_z": 0.065,
+      "final_z": 0.1091,
+      "final_tilt_deg": 0.8,
+      "max_final_tilt_deg": 1.0,
+      "hold_steps": 346,
+      "success": true,
+      "last_good_step": 399
+    },
+    "face_up": {
+      "initial_tilt_deg": 90.0,
+      "initial_z": 0.065,
+      "final_z": 0.0682,
+      "final_tilt_deg": 89.9,
+      "max_final_tilt_deg": 89.9,
+      "hold_steps": 0,
+      "success": false,
+      "last_good_step": -1
+    },
+    "side_left": {
+      "initial_tilt_deg": 90.0,
+      "initial_z": 0.065,
+      "final_z": 0.0682,
+      "final_tilt_deg": 89.9,
+      "max_final_tilt_deg": 89.9,
+      "hold_steps": 0,
+      "success": false,
+      "last_good_step": -1
+    },
+    "side_right": {
+      "initial_tilt_deg": 90.0,
+      "initial_z": 0.065,
+      "final_z": 0.0682,
+      "final_tilt_deg": 89.9,
+      "max_final_tilt_deg": 89.9,
+      "hold_steps": 0,
+      "success": false,
+      "last_good_step": -1
+    },
+    "random_00": {
+      "initial_tilt_deg": 134.5,
+      "initial_z": 0.1109,
+      "final_z": 0.0672,
+      "final_tilt_deg": 89.9,
+      "max_final_tilt_deg": 89.9,
+      "hold_steps": 0,
+      "success": false,
+      "last_good_step": -1
+    },
+    "random_01": {
+      "initial_tilt_deg": 152.0,
+      "initial_z": 0.1029,
+      "final_z": 0.0523,
+      "final_tilt_deg": 142.0,
+      "max_final_tilt_deg": 142.1,
+      "hold_steps": 0,
+      "success": false,
+      "last_good_step": -1
+    },
+    "random_02": {
+      "initial_tilt_deg": 48.6,
+      "initial_z": 0.1016,
+      "final_z": 0.0682,
+      "final_tilt_deg": 89.9,
+      "max_final_tilt_deg": 89.9,
+      "hold_steps": 0,
+      "success": false,
+      "last_good_step": -1
+    },
+    "random_03": {
+      "initial_tilt_deg": 138.2,
+      "initial_z": 0.1117,
+      "final_z": 0.067,
+      "final_tilt_deg": 89.9,
+      "max_final_tilt_deg": 89.9,
+      "hold_steps": 0,
+      "success": false,
+      "last_good_step": -1
+    },
+    "random_04": {
+      "initial_tilt_deg": 105.9,
+      "initial_z": 0.1079,
+      "final_z": 0.0671,
+      "final_tilt_deg": 89.9,
+      "max_final_tilt_deg": 89.9,
+      "hold_steps": 0,
+      "success": false,
+      "last_good_step": -1
+    },
+    "random_05": {
+      "initial_tilt_deg": 49.1,
+      "initial_z": 0.0894,
+      "final_z": 0.0682,
+      "final_tilt_deg": 89.9,
+      "max_final_tilt_deg": 89.9,
+      "hold_steps": 0,
+      "success": false,
+      "last_good_step": -1
+    },
+    "random_06": {
+      "initial_tilt_deg": 43.1,
+      "initial_z": 0.0964,
+      "final_z": 0.1087,
+      "final_tilt_deg": 1.4,
+      "max_final_tilt_deg": 1.5,
+      "hold_steps": 385,
+      "success": true,
+      "last_good_step": 399
+    },
+    "random_07": {
+      "initial_tilt_deg": 53.3,
+      "initial_z": 0.0942,
+      "final_z": 0.0689,
+      "final_tilt_deg": 89.9,
+      "max_final_tilt_deg": 89.9,
+      "hold_steps": 0,
+      "success": false,
+      "last_good_step": -1
+    },
+    "random_08": {
+      "initial_tilt_deg": 113.5,
+      "initial_z": 0.1149,
+      "final_z": 0.0578,
+      "final_tilt_deg": 108.4,
+      "max_final_tilt_deg": 108.4,
+      "hold_steps": 0,
+      "success": false,
+      "last_good_step": -1
+    },
+    "random_09": {
+      "initial_tilt_deg": 35.2,
+      "initial_z": 0.0902,
+      "final_z": 0.109,
+      "final_tilt_deg": 1.5,
+      "max_final_tilt_deg": 1.5,
+      "hold_steps": 367,
+      "success": true,
+      "last_good_step": 399
+    },
+    "random_10": {
+      "initial_tilt_deg": 133.8,
+      "initial_z": 0.085,
+      "final_z": 0.0687,
+      "final_tilt_deg": 89.9,
+      "max_final_tilt_deg": 89.9,
+      "hold_steps": 0,
+      "success": false,
+      "last_good_step": -1
+    },
+    "random_11": {
+      "initial_tilt_deg": 19.1,
+      "initial_z": 0.1053,
+      "final_z": 0.0682,
+      "final_tilt_deg": 89.9,
+      "max_final_tilt_deg": 89.9,
+      "hold_steps": 3,
+      "success": false,
+      "last_good_step": 9
+    }
+  },
+  "notes": "Native MuJoCo 4.0.1, 200 Hz, 50 Hz control, HD1910 BAM M6 7.4 V; no domain randomisation; independent of training runtime."
+}

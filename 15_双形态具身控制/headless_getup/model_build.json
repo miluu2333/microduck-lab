@@ -1,0 +1,311 @@
+{
+  "source": "D:\\\u8d44\u6599\\MicroDuck\\01_\u5b98\u65b9\u4ed3\u5e93\\microduck_rl\\src\\mjlab_microduck\\robot\\microduck\\robot_allcollisions.xml",
+  "geometry": "headless full-collision core + R6 Flat rear plate and Pack battery meshes",
+  "home10": [
+    0.0,
+    -0.0873,
+    -0.4579,
+    -0.0049,
+    0.453,
+    0.0,
+    0.0873,
+    0.4579,
+    0.0049,
+    -0.453
+  ],
+  "r6_layout": [
+    -51.3,
+    5.0,
+    "V",
+    -55.0,
+    110.0,
+    "T",
+    0
+  ],
+  "checks": {
+    "nu": 10,
+    "njnt": 11,
+    "nbody": 12,
+    "ngeom": 90,
+    "nmesh": 40,
+    "ncam": 0,
+    "total_mass_g": 585.76478,
+    "trunk_mass_g": 327.673,
+    "trunk_com_m": [
+      -0.0378995,
+      8.26615e-05,
+      0.0196169
+    ],
+    "trunk_inertia": [
+      0.000233532,
+      0.000512759,
+      0.000614116
+    ],
+    "joint_order": [
+      "trunk_base_freejoint",
+      "left_hip_yaw",
+      "left_hip_roll",
+      "left_hip_pitch",
+      "left_knee",
+      "left_ankle",
+      "right_hip_yaw",
+      "right_hip_roll",
+      "right_hip_pitch",
+      "right_knee",
+      "right_ankle"
+    ],
+    "actuator_joint_order": [
+      "left_hip_yaw",
+      "left_hip_roll",
+      "left_hip_pitch",
+      "left_knee",
+      "left_ankle",
+      "right_hip_yaw",
+      "right_hip_roll",
+      "right_hip_pitch",
+      "right_knee",
+      "right_ankle"
+    ],
+    "r6_geoms": [
+      "r6_backplate",
+      "r6_battery"
+    ]
+  },
+  "r6_components": [
+    {
+      "name": "r6_battery",
+      "source": "06_MaixCAM\\hardware\\\u80cc\u90e8\u88c5\u914d-FreeCAD\\FT-20261216\\3S-Flat-R6\\Visual\\Pack.stl",
+      "volume_cm3": 78.2672,
+      "mass_g": 147.0,
+      "density_kg_m3": 1878.18,
+      "com_trunk_m": [
+        -0.0513,
+        -0.0,
+        0.005
+      ],
+      "note": "CODDAR 3S 1800 mAh nominal 147 g (datasheet, not weighed); Pack.stl geometry"
+    },
+    {
+      "name": "r6_backplate",
+      "source": "06_MaixCAM\\hardware\\\u80cc\u90e8\u88c5\u914d-FreeCAD\\FT-20261216\\3S-Flat-R6\\CAD\\Flat.stl",
+      "volume_cm3": 16.5109,
+      "mass_g": 20.4735,
+      "density_kg_m3": 1240.0,
+      "com_trunk_m": [
+        -0.034831,
+        0.0,
+        0.001009
+      ],
+      "note": "R6 Flat.stl closed volume at solid PLA 1.24 g/cm^3; printed infill weight not yet measured"
+    },
+    {
+      "name": "r6_post_L1",
+      "source": "06_MaixCAM\\hardware\\\u80cc\u90e8\u88c5\u914d-FreeCAD\\FT-20261216\\3S-Flat-R6\\Visual\\PostL1.stl",
+      "volume_cm3": 0.2157,
+      "mass_g": 1.8334,
+      "density_kg_m3": 8500.0,
+      "com_trunk_m": [
+        -0.044997,
+        0.022,
+        0.007
+      ],
+      "note": "M3 brass hex standoff"
+    },
+    {
+      "name": "r6_post_L2",
+      "source": "06_MaixCAM\\hardware\\\u80cc\u90e8\u88c5\u914d-FreeCAD\\FT-20261216\\3S-Flat-R6\\Visual\\PostL2.stl",
+      "volume_cm3": 0.2157,
+      "mass_g": 1.8334,
+      "density_kg_m3": 8500.0,
+      "com_trunk_m": [
+        -0.044997,
+        0.022,
+        0.025
+      ],
+      "note": "M3 brass hex standoff"
+    },
+    {
+      "name": "r6_post_R1",
+      "source": "06_MaixCAM\\hardware\\\u80cc\u90e8\u88c5\u914d-FreeCAD\\FT-20261216\\3S-Flat-R6\\Visual\\PostR1.stl",
+      "volume_cm3": 0.2157,
+      "mass_g": 1.8334,
+      "density_kg_m3": 8500.0,
+      "com_trunk_m": [
+        -0.044997,
+        -0.022,
+        0.007
+      ],
+      "note": "M3 brass hex standoff"
+    },
+    {
+      "name": "r6_post_R2",
+      "source": "06_MaixCAM\\hardware\\\u80cc\u90e8\u88c5\u914d-FreeCAD\\FT-20261216\\3S-Flat-R6\\Visual\\PostR2.stl",
+      "volume_cm3": 0.2157,
+      "mass_g": 1.8334,
+      "density_kg_m3": 8500.0,
+      "com_trunk_m": [
+        -0.044997,
+        -0.022,
+        0.025
+      ],
+      "note": "M3 brass hex standoff"
+    },
+    {
+      "name": "r6_screw_rear_L1",
+      "source": "06_MaixCAM\\hardware\\\u80cc\u90e8\u88c5\u914d-FreeCAD\\FT-20261216\\3S-Flat-R6\\Visual\\ScrewRearL1.stl",
+      "volume_cm3": 0.119,
+      "mass_g": 0.9342,
+      "density_kg_m3": 7850.0,
+      "com_trunk_m": [
+        -0.053607,
+        0.022,
+        0.007
+      ],
+      "note": "M3 steel rear screw"
+    },
+    {
+      "name": "r6_screw_rear_L2",
+      "source": "06_MaixCAM\\hardware\\\u80cc\u90e8\u88c5\u914d-FreeCAD\\FT-20261216\\3S-Flat-R6\\Visual\\ScrewRearL2.stl",
+      "volume_cm3": 0.119,
+      "mass_g": 0.9342,
+      "density_kg_m3": 7850.0,
+      "com_trunk_m": [
+        -0.053607,
+        0.022,
+        0.025
+      ],
+      "note": "M3 steel rear screw"
+    },
+    {
+      "name": "r6_screw_rear_R1",
+      "source": "06_MaixCAM\\hardware\\\u80cc\u90e8\u88c5\u914d-FreeCAD\\FT-20261216\\3S-Flat-R6\\Visual\\ScrewRearR1.stl",
+      "volume_cm3": 0.119,
+      "mass_g": 0.9342,
+      "density_kg_m3": 7850.0,
+      "com_trunk_m": [
+        -0.053607,
+        -0.022,
+        0.007
+      ],
+      "note": "M3 steel rear screw"
+    },
+    {
+      "name": "r6_screw_rear_R2",
+      "source": "06_MaixCAM\\hardware\\\u80cc\u90e8\u88c5\u914d-FreeCAD\\FT-20261216\\3S-Flat-R6\\Visual\\ScrewRearR2.stl",
+      "volume_cm3": 0.119,
+      "mass_g": 0.9342,
+      "density_kg_m3": 7850.0,
+      "com_trunk_m": [
+        -0.053607,
+        -0.022,
+        0.025
+      ],
+      "note": "M3 steel rear screw"
+    },
+    {
+      "name": "r6_nut_body_L1",
+      "source": "06_MaixCAM\\hardware\\\u80cc\u90e8\u88c5\u914d-FreeCAD\\FT-20261216\\3S-Flat-R6\\Visual\\NutBodyL1.stl",
+      "volume_cm3": 0.0455,
+      "mass_g": 0.357,
+      "density_kg_m3": 7850.0,
+      "com_trunk_m": [
+        -0.0379,
+        0.022,
+        0.007
+      ],
+      "note": "M3 steel hex nut"
+    },
+    {
+      "name": "r6_nut_body_L2",
+      "source": "06_MaixCAM\\hardware\\\u80cc\u90e8\u88c5\u914d-FreeCAD\\FT-20261216\\3S-Flat-R6\\Visual\\NutBodyL2.stl",
+      "volume_cm3": 0.0455,
+      "mass_g": 0.357,
+      "density_kg_m3": 7850.0,
+      "com_trunk_m": [
+        -0.0379,
+        0.022,
+        0.025
+      ],
+      "note": "M3 steel hex nut"
+    },
+    {
+      "name": "r6_nut_body_R1",
+      "source": "06_MaixCAM\\hardware\\\u80cc\u90e8\u88c5\u914d-FreeCAD\\FT-20261216\\3S-Flat-R6\\Visual\\NutBodyR1.stl",
+      "volume_cm3": 0.0455,
+      "mass_g": 0.357,
+      "density_kg_m3": 7850.0,
+      "com_trunk_m": [
+        -0.0379,
+        -0.022,
+        0.007
+      ],
+      "note": "M3 steel hex nut"
+    },
+    {
+      "name": "r6_nut_body_R2",
+      "source": "06_MaixCAM\\hardware\\\u80cc\u90e8\u88c5\u914d-FreeCAD\\FT-20261216\\3S-Flat-R6\\Visual\\NutBodyR2.stl",
+      "volume_cm3": 0.0455,
+      "mass_g": 0.357,
+      "density_kg_m3": 7850.0,
+      "com_trunk_m": [
+        -0.0379,
+        -0.022,
+        0.025
+      ],
+      "note": "M3 steel hex nut"
+    },
+    {
+      "name": "r6_outer_washer_L1",
+      "source": "06_MaixCAM\\hardware\\\u80cc\u90e8\u88c5\u914d-FreeCAD\\FT-20261216\\3S-Flat-R6\\Visual\\OuterWasherL1.stl",
+      "volume_cm3": 0.0152,
+      "mass_g": 0.1193,
+      "density_kg_m3": 7850.0,
+      "com_trunk_m": [
+        -0.05435,
+        0.022,
+        0.007
+      ],
+      "note": "M3 steel washer"
+    },
+    {
+      "name": "r6_outer_washer_L2",
+      "source": "06_MaixCAM\\hardware\\\u80cc\u90e8\u88c5\u914d-FreeCAD\\FT-20261216\\3S-Flat-R6\\Visual\\OuterWasherL2.stl",
+      "volume_cm3": 0.0152,
+      "mass_g": 0.1193,
+      "density_kg_m3": 7850.0,
+      "com_trunk_m": [
+        -0.05435,
+        0.022,
+        0.025
+      ],
+      "note": "M3 steel washer"
+    },
+    {
+      "name": "r6_outer_washer_R1",
+      "source": "06_MaixCAM\\hardware\\\u80cc\u90e8\u88c5\u914d-FreeCAD\\FT-20261216\\3S-Flat-R6\\Visual\\OuterWasherR1.stl",
+      "volume_cm3": 0.0152,
+      "mass_g": 0.1193,
+      "density_kg_m3": 7850.0,
+      "com_trunk_m": [
+        -0.05435,
+        -0.022,
+        0.007
+      ],
+      "note": "M3 steel washer"
+    },
+    {
+      "name": "r6_outer_washer_R2",
+      "source": "06_MaixCAM\\hardware\\\u80cc\u90e8\u88c5\u914d-FreeCAD\\FT-20261216\\3S-Flat-R6\\Visual\\OuterWasherR2.stl",
+      "volume_cm3": 0.0152,
+      "mass_g": 0.1193,
+      "density_kg_m3": 7850.0,
+      "com_trunk_m": [
+        -0.05435,
+        -0.022,
+        0.025
+      ],
+      "note": "M3 steel washer"
+    }
+  ],
+  "r6_mass_warning": "Battery is the 147 g nominal datasheet mass, not weighed. Backplate is CAD volume at solid PLA 1.24 g/cm3 (upper bound), not a print-setting or weighed mass. Replace with measured values before treating the model as the actual R6 machine."
+}

@@ -1,0 +1,16 @@
+﻿better-actuator-models==1.0.3
+colorama==0.4.6
+dynamixel-sdk==4.1.0
+flatbuffers==25.12.19
+glfw==2.11.0
+mujoco==4.0.1
+mujoco-core==4.0.1
+mujoco-studio==4.0.1
+mujoco-studio-wasm==4.0.1
+numpy==2.5.5
+onnxruntime==1.32.0
+packaging==26.4
+protobuf==7.36.2
+PyOpenGL==3.1.10
+pyserial==3.5
+websockets==17.4

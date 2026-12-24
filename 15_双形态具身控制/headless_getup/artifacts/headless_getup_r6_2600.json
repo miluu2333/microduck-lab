@@ -1,0 +1,32 @@
+{
+  "onnx": "D:\\资料\\MicroDuck\\15_双形态具身控制\\headless_getup\\artifacts\\headless_getup_r6_2600.onnx",
+  "bytes": 794384,
+  "sha256": "620a21895e53dcb5347a29aa692ee97a000e14bb3f878bf25ab72f3f31d0b2f4",
+  "checkpoint": "D:\\资料\\MicroDuck\\15_双形态具身控制\\headless_getup\\runs\\main_v1\\logs\\rsl_rl\\microduck_headless_getup\\2026-12-24_19-28-45_main_v9_r6\\model_2600.pt",
+  "checkpoint_sha256": "58c2c832c08b69288567de6c031973b3ea170fcd032de2863934d425be23a5c1",
+  "input": "obs [batch,61] float32",
+  "output": "actions [batch,14] float32",
+  "leg_outputs": "indices 0-4, 9-13; head indices 5-8 exact zero",
+  "single_sample_output_shape": [
+    1,
+    14
+  ],
+  "onnxruntime_vs_torch_max_abs": 1.7642974853515625e-05,
+  "head_outputs_max_abs": 0.0,
+  "metadata": {
+    "joint_names": "left_hip_yaw,left_hip_roll,left_hip_pitch,left_knee,left_ankle,neck_pitch,head_pitch,head_yaw,head_roll,right_hip_yaw,right_hip_roll,right_hip_pitch,right_knee,right_ankle",
+    "joint_stiffness": "1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0",
+    "joint_damping": "0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0",
+    "default_joint_pos": "0.000,-0.0873,-0.4579,-0.0049,0.4530,0.3491,0.3491,0.000,0.000,0.000,0.0873,0.4579,0.0049,-0.4530",
+    "command_names": "twist,head_pose,body_pose",
+    "observation_names": "base_ang_vel,projected_gravity,joint_pos,joint_vel,actions,command,head_command,body_command",
+    "action_scale": "1.0",
+    "microduck_control_hz": "50",
+    "headless_legs_only": "1",
+    "removed_head_slots": "5,6,7,8",
+    "source_checkpoint": "D:\\资料\\MicroDuck\\15_双形态具身控制\\headless_getup\\runs\\main_v1\\logs\\rsl_rl\\microduck_headless_getup\\2026-12-24_19-28-45_main_v9_r6\\model_2600.pt",
+    "source_checkpoint_sha256": "58c2c832c08b69288567de6c031973b3ea170fcd032de2863934d425be23a5c1",
+    "training_task": "Mjlab-HeadlessGetUp-Flat-MicroDuck-HD1910",
+    "note": "61->10 trained actor; head outputs 5..8 are forced exact zero; pose target deltas vs default: left hip_pitch +0.4, ankle -0.4; right hip_pitch -0.4, ankle +0.4"
+  }
+}

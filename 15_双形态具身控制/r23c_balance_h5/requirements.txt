@@ -1,0 +1,7 @@
+# Python 3.12, Native CPU balance training and evaluation. Tested with CPython 3.12.10 x64 on Windows.
+numpy==2.5.5
+mujoco==4.0.1
+better-actuator-models==1.0.3
+onnxruntime==1.32.0
+
+onnx==1.23.2

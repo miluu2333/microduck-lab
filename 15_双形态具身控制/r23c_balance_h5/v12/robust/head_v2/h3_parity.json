@@ -1,0 +1,26 @@
+{
+ "rise": {
+  "model": "423d8768a81954e960b4da6240bcd8fad35bcbd04165cc97d078c181cb2bee36",
+  "frames": 2012,
+  "resets": 8,
+  "turn_frames": 28,
+  "bow_frames": 42,
+  "active": 74,
+  "max_raw_rad": 4.7296124183748844e-08,
+  "max_goal_rad": 4.7296124183748844e-08,
+  "max_bias_rad": 4.7296124183748844e-08,
+  "max_memory": 0.0
+ },
+ "balance": {
+  "model": "9656fa5e6942c7329ea30608a4851181bffaac917f4518372717950992d4befb",
+  "frames": 562,
+  "resets": 2,
+  "turn_frames": 0,
+  "bow_frames": 0,
+  "active": 562,
+  "max_raw_rad": 9.196201566918916e-08,
+  "max_goal_rad": 8.916854854490452e-08,
+  "max_bias_rad": 5.0604124043895915e-08,
+  "max_memory": 0.0
+ }
+}

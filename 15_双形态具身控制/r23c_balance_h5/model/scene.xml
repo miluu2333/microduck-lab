@@ -1,0 +1,353 @@
+<mujoco model="MicroDuck_R23C">
+  <compiler angle="radian" autolimits="true" meshdir="assets" inertiafromgeom="false" discardvisual="false" usethread="false" />
+  <option timestep="0.005" integrator="implicitfast" iterations="30" tolerance="1e-9" cone="elliptic" impratio="3" />
+  <visual>
+    <global offwidth="1280" offheight="960" azimuth="137" elevation="-17" fovy="36" />
+    <quality shadowsize="2048" />
+    <map znear=".01" zfar="80" />
+    <headlight ambient=".5 .5 .5" diffuse=".55 .55 .55" specular=".18 .18 .18" />
+  </visual>
+  <asset>
+    <texture name="floor_tex" type="2d" builtin="checker" rgb1=".55 .62 .68" rgb2=".61 .68 .74" width="256" height="256" />
+    <material name="floor_mat" texture="floor_tex" texrepeat="4 4" texuniform="true" reflectance="0" />
+    <mesh name="ft04" file="ft04.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft05" file="ft05.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft11" file="ft11.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft12" file="ft12.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft13" file="ft13.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="FrameC" file="FrameC.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="DeckC" file="DeckC.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="Lretained" file="Lretained.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="Rretained" file="Rretained.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="M2C" file="M2C.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="Pillar1" file="Pillar1.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="BoardM2_1" file="BoardM2_1.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="Pillar2" file="Pillar2.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="BoardM2_2" file="BoardM2_2.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="Pillar3" file="Pillar3.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="BoardM2_3" file="BoardM2_3.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="UpL" file="UpL.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="UpR" file="UpR.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="DownL" file="DownL.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="DownR" file="DownR.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="Pack" file="Pack.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="Velcro" file="Velcro.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ServoPlugs" file="ServoPlugs.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ServoLeads" file="ServoLeads.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="LeadPlus" file="LeadPlus.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="LeadMinus" file="LeadMinus.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="Case" file="Case.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="Glass" file="Glass.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="SMainPCB" file="SMainPCB.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="SMaixCARD2" file="SMaixCARD2.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="SMaixFPC1" file="SMaixFPC1.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="SMaixUSB2" file="SMaixUSB2.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="SMaixFPC5" file="SMaixFPC5.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="SMaixFPC2" file="SMaixFPC2.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="SMaixFasteners" file="SMaixFasteners.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="SMaixShield" file="SMaixShield.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="J1Plastic" file="J1Plastic.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="J1Pin" file="J1Pin.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="J2Plastic" file="J2Plastic.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="J2Pin" file="J2Pin.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="J6" file="J6.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="CN16" file="CN16.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="C14" file="C14.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="CN15" file="CN15.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="L1" file="L1.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="L2" file="L2.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="C17" file="C17.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="XT60" file="XT60.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="J7Plastic" file="J7Plastic.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="J7Pins" file="J7Pins.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="PCB" file="PCB.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft14" file="ft14.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft15" file="ft15.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft16" file="ft16.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft17" file="ft17.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft18" file="ft18.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft19" file="ft19.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft20" file="ft20.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft21" file="ft21.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft22" file="ft22.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft23" file="ft23.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft24" file="ft24.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft25" file="ft25.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft26" file="ft26.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft27" file="ft27.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft28" file="ft28.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft29" file="ft29.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft30" file="ft30.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft31" file="ft31.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft32" file="ft32.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft33" file="ft33.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft34" file="ft34.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft35" file="ft35.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft36" file="ft36.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft37" file="ft37.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft38" file="ft38.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft39" file="ft39.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft40" file="ft40.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft41" file="ft41.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft42" file="ft42.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft44" file="ft44.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft45" file="ft45.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft46" file="ft46.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft47" file="ft47.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft48" file="ft48.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft50" file="ft50.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft51" file="ft51.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft53" file="ft53.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft54" file="ft54.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft55" file="ft55.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft56" file="ft56.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft57" file="ft57.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft58" file="ft58.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft59" file="ft59.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft60" file="ft60.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft61" file="ft61.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft62" file="ft62.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft63" file="ft63.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft64" file="ft64.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft65" file="ft65.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft66" file="ft66.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft67" file="ft67.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft68" file="ft68.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft69" file="ft69.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft70" file="ft70.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+    <mesh name="ft71" file="ft71.stl" scale=".001 .001 .001" inertia="shell" maxhullvert="64" />
+  </asset>
+  <worldbody>
+    <light name="key" pos=".4 .25 1.0" dir="-.45 -.25 -1" diffuse=".52 .52 .52" castshadow="true" />
+    <geom name="floor" type="plane" size="0 0 .04" contype="1" conaffinity="0" friction="1 .004 .0001" material="floor_mat" />
+    <body name="trunk_base" pos="0 0 0.12">
+      <freejoint name="root" />
+      <site name="imu" pos="-.044 .001 .018" size=".002" rgba="0 0 0 0" />
+      <inertial mass="0.19372250251501588" pos="-0.013933827899 -0.00077742389276 0.025782302577" fullinertia="0.00014418503344 0.00013989938811 0.00014342423313 -3.0881115751e-07 -4.7921312699e-06 6.8164157363e-06" />
+      <geom name="ft04" type="mesh" mesh="ft04" pos="-0 -0 -0.12" rgba="0.18823529412 0.21176470588 0.24705882353 1" group="2" contype="0" conaffinity="0" />
+      <geom name="ft05" type="mesh" mesh="ft05" pos="-0 -0 -0.12" rgba="0.18823529412 0.21176470588 0.24705882353 1" group="2" contype="0" conaffinity="0" />
+      <geom name="ft11" type="mesh" mesh="ft11" pos="-0 -0 -0.12" rgba="0.95294117647 0.96078431373 0.96470588235 1" group="2" contype="0" conaffinity="0" />
+      <geom name="ft12" type="mesh" mesh="ft12" pos="-0 -0 -0.12" rgba="0.7137254902 0.76078431373 0.81176470588 1" group="2" contype="0" conaffinity="0" />
+      <geom name="ft13" type="mesh" mesh="ft13" pos="-0 -0 -0.12" rgba="0.7137254902 0.76078431373 0.81176470588 1" group="2" contype="0" conaffinity="0" />
+      <geom name="FrameC" type="mesh" mesh="FrameC" pos="-0 -0 -0.12" rgba="0.39215686275 0.47843137255 0.56862745098 1" group="2" contype="0" conaffinity="0" />
+      <geom name="DeckC" type="mesh" mesh="DeckC" pos="-0 -0 -0.12" rgba="0.34901960784 0.45098039216 0.53333333333 1" group="2" contype="0" conaffinity="0" />
+      <geom name="Lretained" type="mesh" mesh="Lretained" pos="-0 -0 -0.12" rgba="0.90588235294 0.92156862745 0.92941176471 1" group="2" contype="0" conaffinity="0" />
+      <geom name="Rretained" type="mesh" mesh="Rretained" pos="-0 -0 -0.12" rgba="0.90588235294 0.92156862745 0.92941176471 1" group="2" contype="0" conaffinity="0" />
+      <geom name="M2C" type="mesh" mesh="M2C" pos="-0 -0 -0.12" rgba="0.54509803922 0.56470588235 0.59607843137 1" group="2" contype="0" conaffinity="0" />
+      <geom name="Pillar1" type="mesh" mesh="Pillar1" pos="-0 -0 -0.12" rgba="0.87450980392 0.89411764706 0.90196078431 1" group="2" contype="0" conaffinity="0" />
+      <geom name="BoardM2_1" type="mesh" mesh="BoardM2_1" pos="-0 -0 -0.12" rgba="0.29019607843 0.3568627451 0.40392156863 1" group="2" contype="0" conaffinity="0" />
+      <geom name="Pillar2" type="mesh" mesh="Pillar2" pos="-0 -0 -0.12" rgba="0.87450980392 0.89411764706 0.90196078431 1" group="2" contype="0" conaffinity="0" />
+      <geom name="BoardM2_2" type="mesh" mesh="BoardM2_2" pos="-0 -0 -0.12" rgba="0.29019607843 0.3568627451 0.40392156863 1" group="2" contype="0" conaffinity="0" />
+      <geom name="Pillar3" type="mesh" mesh="Pillar3" pos="-0 -0 -0.12" rgba="0.87450980392 0.89411764706 0.90196078431 1" group="2" contype="0" conaffinity="0" />
+      <geom name="BoardM2_3" type="mesh" mesh="BoardM2_3" pos="-0 -0 -0.12" rgba="0.29019607843 0.3568627451 0.40392156863 1" group="2" contype="0" conaffinity="0" />
+      <geom name="UpL" type="mesh" mesh="UpL" pos="-0 -0 -0.12" rgba="0.32549019608 0.38039215686 0.4431372549 1" group="2" contype="0" conaffinity="0" />
+      <geom name="UpR" type="mesh" mesh="UpR" pos="-0 -0 -0.12" rgba="0.32549019608 0.38039215686 0.4431372549 1" group="2" contype="0" conaffinity="0" />
+      <geom name="DownL" type="mesh" mesh="DownL" pos="-0 -0 -0.12" rgba="0.32549019608 0.38039215686 0.4431372549 1" group="2" contype="0" conaffinity="0" />
+      <geom name="DownR" type="mesh" mesh="DownR" pos="-0 -0 -0.12" rgba="0.32549019608 0.38039215686 0.4431372549 1" group="2" contype="0" conaffinity="0" />
+      <geom name="Pack" type="mesh" mesh="Pack" pos="-0 -0 -0.12" rgba="0.21568627451 0.26274509804 0.34509803922 1" group="2" contype="0" conaffinity="0" />
+      <geom name="Velcro" type="mesh" mesh="Velcro" pos="-0 -0 -0.12" rgba="0.098039215686 0.11764705882 0.15294117647 1" group="2" contype="0" conaffinity="0" />
+      <geom name="ServoPlugs" type="mesh" mesh="ServoPlugs" pos="-0 -0 -0.12" rgba="0.9568627451 0.94901960784 0.87450980392 1" group="2" contype="0" conaffinity="0" />
+      <geom name="ServoLeads" type="mesh" mesh="ServoLeads" pos="-0 -0 -0.12" rgba="0.090196078431 0.11764705882 0.17254901961 1" group="2" contype="0" conaffinity="0" />
+      <geom name="LeadPlus" type="mesh" mesh="LeadPlus" pos="-0 -0 -0.12" rgba="0.88235294118 0.29803921569 0.22352941176 1" group="2" contype="0" conaffinity="0" />
+      <geom name="LeadMinus" type="mesh" mesh="LeadMinus" pos="-0 -0 -0.12" rgba="0.098039215686 0.12549019608 0.16470588235 1" group="2" contype="0" conaffinity="0" />
+      <geom name="Case" type="mesh" mesh="Case" pos="-0 -0 -0.12" rgba="0.96862745098 0.97254901961 0.97647058824 1" group="2" contype="0" conaffinity="0" />
+      <geom name="Glass" type="mesh" mesh="Glass" pos="-0 -0 -0.12" rgba="0.086274509804 0.17254901961 0.25098039216 1" group="2" contype="0" conaffinity="0" />
+      <geom name="SMainPCB" type="mesh" mesh="SMainPCB" pos="-0 -0 -0.12" rgba="0.082352941176 0.26666666667 0.27058823529 1" group="2" contype="0" conaffinity="0" />
+      <geom name="SMaixCARD2" type="mesh" mesh="SMaixCARD2" pos="-0 -0 -0.12" rgba="0.38823529412 0.44705882353 0.52549019608 1" group="2" contype="0" conaffinity="0" />
+      <geom name="SMaixFPC1" type="mesh" mesh="SMaixFPC1" pos="-0 -0 -0.12" rgba="0.38823529412 0.44705882353 0.52549019608 1" group="2" contype="0" conaffinity="0" />
+      <geom name="SMaixUSB2" type="mesh" mesh="SMaixUSB2" pos="-0 -0 -0.12" rgba="0.38823529412 0.44705882353 0.52549019608 1" group="2" contype="0" conaffinity="0" />
+      <geom name="SMaixFPC5" type="mesh" mesh="SMaixFPC5" pos="-0 -0 -0.12" rgba="0.38823529412 0.44705882353 0.52549019608 1" group="2" contype="0" conaffinity="0" />
+      <geom name="SMaixFPC2" type="mesh" mesh="SMaixFPC2" pos="-0 -0 -0.12" rgba="0.38823529412 0.44705882353 0.52549019608 1" group="2" contype="0" conaffinity="0" />
+      <geom name="SMaixFasteners" type="mesh" mesh="SMaixFasteners" pos="-0 -0 -0.12" rgba="0.38823529412 0.44705882353 0.52549019608 1" group="2" contype="0" conaffinity="0" />
+      <geom name="SMaixShield" type="mesh" mesh="SMaixShield" pos="-0 -0 -0.12" rgba="0.38823529412 0.44705882353 0.52549019608 1" group="2" contype="0" conaffinity="0" />
+      <geom name="J1Plastic" type="mesh" mesh="J1Plastic" pos="-0 -0 -0.12" rgba="0.18823529412 0.21568627451 0.23529411765 1" group="2" contype="0" conaffinity="0" />
+      <geom name="J1Pin" type="mesh" mesh="J1Pin" pos="-0 -0 -0.12" rgba="0.92941176471 0.72549019608 0.3137254902 1" group="2" contype="0" conaffinity="0" />
+      <geom name="J2Plastic" type="mesh" mesh="J2Plastic" pos="-0 -0 -0.12" rgba="0.18823529412 0.21568627451 0.23529411765 1" group="2" contype="0" conaffinity="0" />
+      <geom name="J2Pin" type="mesh" mesh="J2Pin" pos="-0 -0 -0.12" rgba="0.92941176471 0.72549019608 0.3137254902 1" group="2" contype="0" conaffinity="0" />
+      <geom name="J6" type="mesh" mesh="J6" pos="-0 -0 -0.12" rgba="1 0.69411764706 0.12549019608 1" group="2" contype="0" conaffinity="0" />
+      <geom name="CN16" type="mesh" mesh="CN16" pos="-0 -0 -0.12" rgba="0.96078431373 0.94509803922 0.87058823529 1" group="2" contype="0" conaffinity="0" />
+      <geom name="C14" type="mesh" mesh="C14" pos="-0 -0 -0.12" rgba="0.83137254902 0.33725490196 0.21960784314 1" group="2" contype="0" conaffinity="0" />
+      <geom name="CN15" type="mesh" mesh="CN15" pos="-0 -0 -0.12" rgba="0.96078431373 0.94509803922 0.87058823529 1" group="2" contype="0" conaffinity="0" />
+      <geom name="L1" type="mesh" mesh="L1" pos="-0 -0 -0.12" rgba="0.2 0.40392156863 0.50196078431 1" group="2" contype="0" conaffinity="0" />
+      <geom name="L2" type="mesh" mesh="L2" pos="-0 -0 -0.12" rgba="0.2 0.40392156863 0.50196078431 1" group="2" contype="0" conaffinity="0" />
+      <geom name="C17" type="mesh" mesh="C17" pos="-0 -0 -0.12" rgba="0.72156862745 0.78039215686 0.80784313725 1" group="2" contype="0" conaffinity="0" />
+      <geom name="XT60" type="mesh" mesh="XT60" pos="-0 -0 -0.12" rgba="1 0.69411764706 0.12549019608 1" group="2" contype="0" conaffinity="0" />
+      <geom name="J7Plastic" type="mesh" mesh="J7Plastic" pos="-0 -0 -0.12" rgba="0.18823529412 0.21568627451 0.23529411765 1" group="2" contype="0" conaffinity="0" />
+      <geom name="J7Pins" type="mesh" mesh="J7Pins" pos="-0 -0 -0.12" rgba="0.92941176471 0.72549019608 0.3137254902 1" group="2" contype="0" conaffinity="0" />
+      <geom name="PCB" type="mesh" mesh="PCB" pos="-0 -0 -0.12" rgba="0.10196078431 0.41568627451 0.36862745098 1" group="2" contype="0" conaffinity="0" />
+      <body name="yaw2roll" pos="0.006 0.0175 -0.003">
+        <joint name="left_hip_yaw" axis="0 0 -1" range="-0.4363323129985824 0.5235987755982988" type="hinge" armature=".001781905" damping="0" frictionloss="0" solreffriction="-50000 -200" solimpfriction=".99 .9999 .001 .5 2" solreflimit=".010 1" />
+        <inertial mass="0.028274991808491485" pos="0.0017976518395 5.0029049168e-06 -0.019012409433" fullinertia="4.1859598173e-06 5.5601168465e-06 3.3878187249e-06 -6.298484063e-12 -8.7732158861e-08 -2.7972636561e-12" />
+        <geom name="ft14" type="mesh" mesh="ft14" pos="-0.006 -0.0175 -0.117" rgba="0.25882352941 0.30588235294 0.3568627451 1" group="2" contype="0" conaffinity="0" />
+        <geom name="ft15" type="mesh" mesh="ft15" pos="-0.006 -0.0175 -0.117" rgba="0.18823529412 0.21176470588 0.24705882353 1" group="2" contype="0" conaffinity="0" />
+        <geom name="ft16" type="mesh" mesh="ft16" pos="-0.006 -0.0175 -0.117" rgba="0.25882352941 0.30588235294 0.3568627451 1" group="2" contype="0" conaffinity="0" />
+        <geom name="ft17" type="mesh" mesh="ft17" pos="-0.006 -0.0175 -0.117" rgba="0.7137254902 0.76078431373 0.81176470588 1" group="2" contype="0" conaffinity="0" />
+        <body name="hip_l" pos="0.014703825978 4.9837183867e-06 -0.014249997545">
+          <joint name="left_hip_roll" axis="1 0 0" range="-0.3839724354387525 0.3839724354387525" type="hinge" armature=".001781905" damping="0" frictionloss="0" solreffriction="-50000 -200" solimpfriction=".99 .9999 .001 .5 2" solreflimit=".010 1" />
+          <inertial mass="0.008450890215156602" pos="-0.0098092898157 0.01703655781 -3.1295670973e-06" fullinertia="9.4837731454e-07 1.2770143847e-06 1.6410798046e-06 2.9225447633e-07 3.1763112108e-12 -2.5474786789e-12" />
+          <geom name="ft18" type="mesh" mesh="ft18" pos="-0.020703825978 -0.017504983718 -0.10275000245" rgba="0.25882352941 0.30588235294 0.3568627451 1" group="2" contype="0" conaffinity="0" />
+          <geom name="ft19" type="mesh" mesh="ft19" pos="-0.020703825978 -0.017504983718 -0.10275000245" rgba="0.7137254902 0.76078431373 0.81176470588 1" group="2" contype="0" conaffinity="0" />
+          <body name="upper_leg_left" pos="-0.017249999127 0.023004312656 -3.0213877785e-06">
+            <joint name="left_hip_pitch" axis="0 1 0" range="-1.570796326795005 1.5707963267947882" type="hinge" armature=".001781905" damping="0" frictionloss="0" solreffriction="-50000 -200" solimpfriction=".99 .9999 .001 .5 2" solreflimit=".010 1" />
+            <inertial mass="0.050993378275184756" pos="-0.02307376272 0.013458413788 -0.0077727596338" fullinertia="1.1400557669e-05 2.0530757653e-05 1.7987784312e-05 -6.1034737267e-07 -4.8829558184e-06 -9.7536885371e-07" />
+            <geom name="ft20" type="mesh" mesh="ft20" pos="-0.0034538268502 -0.040509296374 -0.10274698107" rgba="0.7137254902 0.76078431373 0.81176470588 1" group="2" contype="0" conaffinity="0" />
+            <geom name="ft21" type="mesh" mesh="ft21" pos="-0.0034538268502 -0.040509296374 -0.10274698107" rgba="0.18823529412 0.21176470588 0.24705882353 1" group="2" contype="0" conaffinity="0" />
+            <geom name="ft22" type="mesh" mesh="ft22" pos="-0.0034538268502 -0.040509296374 -0.10274698107" rgba="0.18823529412 0.21176470588 0.24705882353 1" group="2" contype="0" conaffinity="0" />
+            <geom name="ft23" type="mesh" mesh="ft23" pos="-0.0034538268502 -0.040509296374 -0.10274698107" rgba="0.25882352941 0.30588235294 0.3568627451 1" group="2" contype="0" conaffinity="0" />
+            <geom name="ft24" type="mesh" mesh="ft24" pos="-0.0034538268502 -0.040509296374 -0.10274698107" rgba="0.7137254902 0.76078431373 0.81176470588 1" group="2" contype="0" conaffinity="0" />
+            <body name="leg" pos="-0.035679710565 -0.0012499993102 -0.021940113437">
+              <joint name="left_knee" axis="0 -1 0" range="-1.57079 1.215" type="hinge" armature=".001781905" damping="0" frictionloss="0" solreffriction="-50000 -200" solimpfriction=".99 .9999 .001 .5 2" solreflimit=".010 1" />
+              <inertial mass="0.02445753175475942" pos="-7.1512574142e-06 0.0074087926819 -0.031663096638" fullinertia="6.0325142275e-06 4.9558947114e-06 2.7109667322e-06 -4.1182932707e-10 6.2094881271e-10 7.5929292612e-07" />
+              <geom name="ft25" type="mesh" mesh="ft25" pos="0.032225883715 -0.039259297064 -0.08080686763" rgba="0.18823529412 0.21176470588 0.24705882353 1" group="2" contype="0" conaffinity="0" />
+              <geom name="ft26" type="mesh" mesh="ft26" pos="0.032225883715 -0.039259297064 -0.08080686763" rgba="0.25882352941 0.30588235294 0.3568627451 1" group="2" contype="0" conaffinity="0" />
+              <body name="ankle_left" pos="0 -0.0074500008358 -0.041939235074">
+                <joint name="left_ankle" axis="0 1 0" range="-1.342 1.203" type="hinge" armature=".001781905" damping="0" frictionloss="0" solreffriction="-50000 -200" solimpfriction=".99 .9999 .001 .5 2" solreflimit=".010 1" />
+                <inertial mass="0.02737880968048115" pos="0.0073323130019 0.014799171198 -0.013472188637" fullinertia="5.4041946936e-06 7.4057879558e-06 9.7355981298e-06 -1.0372693382e-07 4.285826923e-07 2.5260576313e-07" />
+                <geom name="ft27" type="mesh" mesh="ft27" pos="0.032225883715 -0.031809296228 -0.038867632556" rgba="0.95294117647 0.96078431373 0.96470588235 1" group="2" contype="0" conaffinity="0" />
+                <geom name="ft28" type="mesh" mesh="ft28" pos="0.032225883715 -0.031809296228 -0.038867632556" rgba="0.95294117647 0.96078431373 0.96470588235 1" group="2" contype="0" conaffinity="0" />
+                <geom name="ft29" type="mesh" mesh="ft29" pos="0.032225883715 -0.031809296228 -0.038867632556" rgba="0.98039215686 0.47450980392 0.10588235294 1" group="2" contype="0" conaffinity="0" />
+                <geom name="ft30" type="mesh" mesh="ft30" pos="0.032225883715 -0.031809296228 -0.038867632556" rgba="1 0.74509803922 0.14901960784 1" group="2" contype="0" conaffinity="0" />
+                <geom name="ft27_collision" group="3" rgba="0 0 0 0" contype="8" conaffinity="183" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="ft27" pos="0.032225883715 -0.031809296228 -0.038867632556" />
+                <geom name="ft29_collision" group="3" rgba="0 0 0 0" contype="8" conaffinity="183" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="ft29" pos="0.032225883715 -0.031809296228 -0.038867632556" />
+                <geom name="left_foot_collision" group="3" rgba="0 0 0 0" contype="8" conaffinity="183" condim="3" friction="1 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="ft30" pos="0.032225883715 -0.031809296228 -0.038867632556" />
+                <site name="left_foot" pos="0.0081506310628 0.015904679678 -0.023767632556" size=".002" rgba="0 0 0 0" />
+              </body>
+              <geom name="ft25_collision" group="3" rgba="0 0 0 0" contype="8" conaffinity="55" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="box" size="0.010012042999 0.014 0.017006772041" pos="-5.6455208832e-06 0.0092499993533 -0.034439234764" />
+              <geom name="ft26_collision" group="3" rgba="0 0 0 0" contype="8" conaffinity="55" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="box" size="0.010010197639 0.0039750013351 0.028999992371" pos="-1.7309911447e-05 -0.0037750012189 -0.018960767777" />
+            </body>
+            <geom name="ft23_collision" group="3" rgba="0 0 0 0" contype="136" conaffinity="23" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="ft23" pos="-0.0034538268502 -0.040509296374 -0.10274698107" />
+          </body>
+          <geom name="ft18_collision" group="3" rgba="0 0 0 0" contype="40" conaffinity="17" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="ft18" pos="-0.020703825978 -0.017504983718 -0.10275000245" />
+        </body>
+        <geom name="ft15_collision" group="3" rgba="0 0 0 0" contype="40" conaffinity="17" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="box" size="0.014 0.0099999997616 0.017" pos="3.8242340088e-06 4.9841403961e-06 -0.02175" />
+      </body>
+      <body name="neck" pos="0.026 0 0.0320955">
+        <joint name="neck_pitch" axis="0 -1 0" range="-0.3 0.46" type="hinge" armature=".001781905" damping="0" frictionloss="0" solreffriction="-50000 -200" solimpfriction=".99 .9999 .001 .5 2" solreflimit=".010 1" />
+        <inertial mass="0.04363784552326862" pos="6.1928316519e-09 3.7451732592e-06 0.025000000948" fullinertia="2.0049829143e-05 1.8389859435e-05 4.5691634565e-06 -8.573708726e-17 -4.5561800398e-12 5.8787282266e-12" />
+        <geom name="ft31" type="mesh" mesh="ft31" pos="-0.026 -0 -0.1520955" rgba="0.18823529412 0.21176470588 0.24705882353 1" group="2" contype="0" conaffinity="0" />
+        <geom name="ft32" type="mesh" mesh="ft32" pos="-0.026 -0 -0.1520955" rgba="0.18823529412 0.21176470588 0.24705882353 1" group="2" contype="0" conaffinity="0" />
+        <geom name="ft33" type="mesh" mesh="ft33" pos="-0.026 -0 -0.1520955" rgba="0.25882352941 0.30588235294 0.3568627451 1" group="2" contype="0" conaffinity="0" />
+        <geom name="ft34" type="mesh" mesh="ft34" pos="-0.026 -0 -0.1520955" rgba="0.25882352941 0.30588235294 0.3568627451 1" group="2" contype="0" conaffinity="0" />
+        <body name="neck_pitch" pos="0 0 0.05">
+          <joint name="head_pitch" axis="0 1 0" range="-0.265 0.8" type="hinge" armature=".001781905" damping="0" frictionloss="0" solreffriction="-50000 -200" solimpfriction=".99 .9999 .001 .5 2" solreflimit=".010 1" />
+          <inertial mass="0.007994659366940642" pos="6.1096006505e-08 0.00024980707863 0.013794114901" fullinertia="1.0396496571e-06 7.1719218728e-07 8.5256911496e-07 -2.9502213751e-18 -3.5607611224e-13 -1.4300457409e-12" />
+          <geom name="ft35" type="mesh" mesh="ft35" pos="-0.026 -0 -0.2020955" rgba="0.25882352941 0.30588235294 0.3568627451 1" group="2" contype="0" conaffinity="0" />
+          <geom name="ft36" type="mesh" mesh="ft36" pos="-0.026 -0 -0.2020955" rgba="0.7137254902 0.76078431373 0.81176470588 1" group="2" contype="0" conaffinity="0" />
+          <body name="yaw_roll_motion" pos="2.1174261015e-08 0.00024997633696 0.018800002579">
+            <joint name="head_yaw" axis="0 0 1" range="-0.32 0.32" type="hinge" armature=".001781905" damping="0" frictionloss="0" solreffriction="-50000 -200" solimpfriction=".99 .9999 .001 .5 2" solreflimit=".010 1" />
+            <inertial mass="0.03335090764942677" pos="-0.00033231655751 -0.0054085437528 0.014771363882" fullinertia="5.1332471246e-06 5.4104438566e-06 6.4961155275e-06 4.2932599058e-08 1.1946750283e-08 -2.287785097e-08" />
+            <geom name="ft37" type="mesh" mesh="ft37" pos="-0.026000021174 -0.00024997633696 -0.22089550258" rgba="0.95294117647 0.96078431373 0.96470588235 1" group="2" contype="0" conaffinity="0" />
+            <geom name="ft38" type="mesh" mesh="ft38" pos="-0.026000021174 -0.00024997633696 -0.22089550258" rgba="0.18823529412 0.21176470588 0.24705882353 1" group="2" contype="0" conaffinity="0" />
+            <geom name="ft39" type="mesh" mesh="ft39" pos="-0.026000021174 -0.00024997633696 -0.22089550258" rgba="0.7137254902 0.76078431373 0.81176470588 1" group="2" contype="0" conaffinity="0" />
+            <geom name="ft40" type="mesh" mesh="ft40" pos="-0.026000021174 -0.00024997633696 -0.22089550258" rgba="0.7137254902 0.76078431373 0.81176470588 1" group="2" contype="0" conaffinity="0" />
+            <body name="jaw_soft" pos="0.016000005256 -5.8629477828e-09 0.013899993464">
+              <joint name="head_roll" axis="-1 0 0" range="-0.09 0.09" type="hinge" armature=".001781905" damping="0" frictionloss="0" solreffriction="-50000 -200" solimpfriction=".99 .9999 .001 .5 2" solreflimit=".010 1" />
+              <inertial mass="0.1471810221625285" pos="-0.0081574562668 0.0021945780328 6.6001985557e-05" fullinertia="0.00013481311392 0.0001975792969 0.00023612023168 -7.6107117722e-06 4.1376935079e-06 -7.4304112449e-07" />
+              <geom name="ft41" type="mesh" mesh="ft41" pos="-0.042000026431 -0.00024997047401 -0.23479549604" rgba="0.98039215686 0.47450980392 0.10588235294 1" group="2" contype="0" conaffinity="0" />
+              <geom name="ft42" type="mesh" mesh="ft42" pos="-0.042000026431 -0.00024997047401 -0.23479549604" rgba="0.7137254902 0.76078431373 0.81176470588 1" group="2" contype="0" conaffinity="0" />
+              <geom name="ft44" type="mesh" mesh="ft44" pos="-0.042000026431 -0.00024997047401 -0.23479549604" rgba="0.57254901961 0.62352941176 0.66274509804 1" group="2" contype="0" conaffinity="0" />
+              <geom name="ft45" type="mesh" mesh="ft45" pos="-0.042000026431 -0.00024997047401 -0.23479549604" rgba="0.18823529412 0.21176470588 0.24705882353 1" group="2" contype="0" conaffinity="0" />
+              <geom name="ft46" type="mesh" mesh="ft46" pos="-0.042000026431 -0.00024997047401 -0.23479549604" rgba="0.18823529412 0.21176470588 0.24705882353 1" group="2" contype="0" conaffinity="0" />
+              <geom name="ft47" type="mesh" mesh="ft47" pos="-0.042000026431 -0.00024997047401 -0.23479549604" rgba="1 0.74509803922 0.14901960784 1" group="2" contype="0" conaffinity="0" />
+              <geom name="ft48" type="mesh" mesh="ft48" pos="-0.042000026431 -0.00024997047401 -0.23479549604" rgba="0.98039215686 0.47450980392 0.10588235294 1" group="2" contype="0" conaffinity="0" />
+              <geom name="ft50" type="mesh" mesh="ft50" pos="-0.042000026431 -0.00024997047401 -0.23479549604" rgba="0.95294117647 0.96078431373 0.96470588235 1" group="2" contype="0" conaffinity="0" />
+              <geom name="ft51" type="mesh" mesh="ft51" pos="-0.042000026431 -0.00024997047401 -0.23479549604" rgba="1 0.74509803922 0.14901960784 1" group="2" contype="0" conaffinity="0" />
+              <geom name="ft53" type="mesh" mesh="ft53" pos="-0.042000026431 -0.00024997047401 -0.23479549604" rgba="1 0.74509803922 0.14901960784 1" group="2" contype="0" conaffinity="0" />
+              <geom name="ft54" type="mesh" mesh="ft54" pos="-0.042000026431 -0.00024997047401 -0.23479549604" rgba="0.95294117647 0.96078431373 0.96470588235 1" group="2" contype="0" conaffinity="0" />
+              <geom name="ft54_collision" group="3" rgba="0 0 0 0" contype="4" conaffinity="1" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="ft54" pos="-0.042000026431 -0.00024997047401 -0.23479549604" />
+              <geom name="ft41_collision" group="3" rgba="0 0 0 0" contype="4" conaffinity="1" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="ft41" pos="-0.042000026431 -0.00024997047401 -0.23479549604" />
+              <geom name="ft47_collision" group="3" rgba="0 0 0 0" contype="4" conaffinity="1" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="ft47" pos="-0.042000026431 -0.00024997047401 -0.23479549604" />
+              <geom name="ft48_collision" group="3" rgba="0 0 0 0" contype="4" conaffinity="1" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="ft48" pos="-0.042000026431 -0.00024997047401 -0.23479549604" />
+              <geom name="ft44_collision" group="3" rgba="0 0 0 0" contype="4" conaffinity="1" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="ft44" pos="-0.042000026431 -0.00024997047401 -0.23479549604" />
+              <geom name="ft51_collision" group="3" rgba="0 0 0 0" contype="4" conaffinity="1" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="ft51" pos="-0.042000026431 -0.00024997047401 -0.23479549604" />
+              <geom name="ft53_collision" group="3" rgba="0 0 0 0" contype="4" conaffinity="1" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="ft53" pos="-0.042000026431 -0.00024997047401 -0.23479549604" />
+            </body>
+            <geom name="ft38_collision" group="3" rgba="0 0 0 0" contype="0" conaffinity="1" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="box" size="0.010000003815 0.017000003815 0.014" pos="5.5286198446e-09 -0.0075000049472 0.01389999913" />
+          </body>
+          <geom name="ft35_collision" group="3" rgba="0 0 0 0" contype="0" conaffinity="1" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="box" size="0.0090000019073 0.017500003815 0.013849998474" pos="1.7166137695e-08 0.00024998092651 0.0048500032349" />
+        </body>
+        <geom name="ft31_collision" group="3" rgba="0 0 0 0" contype="0" conaffinity="1" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="box" size="0.010000006676 0.014250005722 0.017000015259" pos="1.2397766113e-08 -1.6212463379e-08 0.042500004761" />
+        <geom name="ft32_collision" group="3" rgba="0 0 0 0" contype="0" conaffinity="1" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="box" size="0.010000007629 0.014250005722 0.017000007629" pos="0 0 0.0074999971313" />
+      </body>
+      <body name="bearing_roll" pos="0.006 -0.0175 -0.003">
+        <joint name="right_hip_yaw" axis="0 0 -1" range="-0.5235987755982988 0.4363323129985824" type="hinge" armature=".001781905" damping="0" frictionloss="0" solreffriction="-50000 -200" solimpfriction=".99 .9999 .001 .5 2" solreflimit=".010 1" />
+        <inertial mass="0.02827499208885515" pos="0.0017976513331 4.9994707186e-06 -0.01901239305" fullinertia="4.1858989694e-06 5.5600885688e-06 3.3877861822e-06 -5.281176559e-12 -8.7738143394e-08 -2.347743805e-12" />
+        <geom name="ft55" type="mesh" mesh="ft55" pos="-0.006 0.0175 -0.117" rgba="0.25882352941 0.30588235294 0.3568627451 1" group="2" contype="0" conaffinity="0" />
+        <geom name="ft56" type="mesh" mesh="ft56" pos="-0.006 0.0175 -0.117" rgba="0.18823529412 0.21176470588 0.24705882353 1" group="2" contype="0" conaffinity="0" />
+        <geom name="ft57" type="mesh" mesh="ft57" pos="-0.006 0.0175 -0.117" rgba="0.25882352941 0.30588235294 0.3568627451 1" group="2" contype="0" conaffinity="0" />
+        <geom name="ft58" type="mesh" mesh="ft58" pos="-0.006 0.0175 -0.117" rgba="0.7137254902 0.76078431373 0.81176470588 1" group="2" contype="0" conaffinity="0" />
+        <body name="hip_l_2" pos="0.014703825873 4.9832139391e-06 -0.014250000667">
+          <joint name="right_hip_roll" axis="1 0 0" range="-0.3839724354387525 0.3839724354387525" type="hinge" armature=".001781905" damping="0" frictionloss="0" solreffriction="-50000 -200" solimpfriction=".99 .9999 .001 .5 2" solreflimit=".010 1" />
+          <inertial mass="0.008450890046854297" pos="-0.0098092911212 -0.017036554756 3.1290421649e-06" fullinertia="9.4837746214e-07 1.2770145331e-06 1.6410801107e-06 -2.9225464392e-07 -3.093075283e-12 -2.4807216645e-12" />
+          <geom name="ft59" type="mesh" mesh="ft59" pos="-0.020703825873 0.017495016786 -0.10274999933" rgba="0.25882352941 0.30588235294 0.3568627451 1" group="2" contype="0" conaffinity="0" />
+          <geom name="ft60" type="mesh" mesh="ft60" pos="-0.020703825873 0.017495016786 -0.10274999933" rgba="0.7137254902 0.76078431373 0.81176470588 1" group="2" contype="0" conaffinity="0" />
+          <body name="upper_leg_right" pos="-0.017250002135 -0.023004311097 3.0225364338e-06">
+            <joint name="right_hip_pitch" axis="0 -1 0" range="-1.5707963267949268 1.5707963267948664" type="hinge" armature=".001781905" damping="0" frictionloss="0" solreffriction="-50000 -200" solimpfriction=".99 .9999 .001 .5 2" solreflimit=".010 1" />
+            <inertial mass="0.050887198978144886" pos="-0.023093193599 -0.013327196663 -0.0077583333032" fullinertia="1.1267985301e-05 2.0497416997e-05 1.7838009938e-05 6.1908458037e-07 -4.8730209138e-06 9.5005508191e-07" />
+            <geom name="ft61" type="mesh" mesh="ft61" pos="-0.0034538237381 0.040499327883 -0.10275302187" rgba="0.7137254902 0.76078431373 0.81176470588 1" group="2" contype="0" conaffinity="0" />
+            <geom name="ft62" type="mesh" mesh="ft62" pos="-0.0034538237381 0.040499327883 -0.10275302187" rgba="0.18823529412 0.21176470588 0.24705882353 1" group="2" contype="0" conaffinity="0" />
+            <geom name="ft63" type="mesh" mesh="ft63" pos="-0.0034538237381 0.040499327883 -0.10275302187" rgba="0.18823529412 0.21176470588 0.24705882353 1" group="2" contype="0" conaffinity="0" />
+            <geom name="ft64" type="mesh" mesh="ft64" pos="-0.0034538237381 0.040499327883 -0.10275302187" rgba="0.25882352941 0.30588235294 0.3568627451 1" group="2" contype="0" conaffinity="0" />
+            <geom name="ft65" type="mesh" mesh="ft65" pos="-0.0034538237381 0.040499327883 -0.10275302187" rgba="0.7137254902 0.76078431373 0.81176470588 1" group="2" contype="0" conaffinity="0" />
+            <body name="leg_2" pos="-0.035679713354 0.0012499992455 -0.021940115151">
+              <joint name="right_knee" axis="0 1 0" range="-1.215 1.57079" type="hinge" armature=".001781905" damping="0" frictionloss="0" solreffriction="-50000 -200" solimpfriction=".99 .9999 .001 .5 2" solreflimit=".010 1" />
+              <inertial mass="0.024457531903523545" pos="7.1625555303e-06 -0.0088381083085 -0.031663101325" fullinertia="6.0719217994e-06 4.9558941378e-06 2.7503742642e-06 -4.2741624447e-10 -6.2062446708e-10 -7.8844273741e-07" />
+              <geom name="ft66" type="mesh" mesh="ft66" pos="0.032225889616 0.039249328637 -0.080812906718" rgba="0.18823529412 0.21176470588 0.24705882353 1" group="2" contype="0" conaffinity="0" />
+              <geom name="ft67" type="mesh" mesh="ft67" pos="0.032225889616 0.039249328637 -0.080812906718" rgba="0.25882352941 0.30588235294 0.3568627451 1" group="2" contype="0" conaffinity="0" />
+              <body name="ankle_right" pos="0 0.0058501972713 -0.041939232063">
+                <joint name="right_ankle" axis="0 -1 0" range="-1.203 1.342" type="hinge" armature=".001781905" damping="0" frictionloss="0" solreffriction="-50000 -200" solimpfriction=".99 .9999 .001 .5 2" solreflimit=".010 1" />
+                <inertial mass="0.02736870641906663" pos="0.0065222969812 -0.014862607828 -0.013476841984" fullinertia="5.4019071381e-06 7.3027636302e-06 9.6335833069e-06 1.0004392662e-07 3.623204565e-07 -2.5954821988e-07" />
+                <geom name="ft68" type="mesh" mesh="ft68" pos="0.032225889616 0.033399131366 -0.038873674655" rgba="0.95294117647 0.96078431373 0.96470588235 1" group="2" contype="0" conaffinity="0" />
+                <geom name="ft69" type="mesh" mesh="ft69" pos="0.032225889616 0.033399131366 -0.038873674655" rgba="0.7137254902 0.76078431373 0.81176470588 1" group="2" contype="0" conaffinity="0" />
+                <geom name="ft70" type="mesh" mesh="ft70" pos="0.032225889616 0.033399131366 -0.038873674655" rgba="0.98039215686 0.47450980392 0.10588235294 1" group="2" contype="0" conaffinity="0" />
+                <geom name="ft71" type="mesh" mesh="ft71" pos="0.032225889616 0.033399131366 -0.038873674655" rgba="1 0.74509803922 0.14901960784 1" group="2" contype="0" conaffinity="0" />
+                <geom name="ft68_collision" group="3" rgba="0 0 0 0" contype="16" conaffinity="335" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="ft68" pos="0.032225889616 0.033399131366 -0.038873674655" />
+                <geom name="ft70_collision" group="3" rgba="0 0 0 0" contype="16" conaffinity="335" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="ft70" pos="0.032225889616 0.033399131366 -0.038873674655" />
+                <geom name="right_foot_collision" group="3" rgba="0 0 0 0" contype="16" conaffinity="335" condim="3" friction="1 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="ft71" pos="0.032225889616 0.033399131366 -0.038873674655" />
+                <site name="right_foot" pos="0.0070011404081 -0.016004925183 -0.023773674655" size=".002" rgba="0 0 0 0" />
+              </body>
+              <geom name="ft66_collision" group="3" rgba="0 0 0 0" contype="16" conaffinity="79" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="box" size="0.010012041092 0.014 0.01700676918" pos="5.657605721e-06 -0.010749999976 -0.034439239955" />
+              <geom name="ft67_collision" group="3" rgba="0 0 0 0" contype="16" conaffinity="79" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="box" size="0.010010195732 0.0039750003815 0.028999992371" pos="1.7316274239e-05 0.0027750034571 -0.018960772014" />
+            </body>
+            <geom name="ft64_collision" group="3" rgba="0 0 0 0" contype="272" conaffinity="15" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="ft64" pos="-0.0034538237381 0.040499327883 -0.10275302187" />
+          </body>
+          <geom name="ft59_collision" group="3" rgba="0 0 0 0" contype="80" conaffinity="9" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="ft59" pos="-0.020703825873 0.017495016786 -0.10274999933" />
+        </body>
+        <geom name="ft56_collision" group="3" rgba="0 0 0 0" contype="80" conaffinity="9" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="box" size="0.014000000238 0.0099999997616 0.017" pos="3.8239955902e-06 4.983663559e-06 -0.02175" />
+      </body>
+      <geom name="LeadPlus_collision" group="3" rgba="0 0 0 0" contype="2" conaffinity="4" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="LeadPlus" pos="-0 -0 -0.12" />
+      <geom name="LeadMinus_collision" group="3" rgba="0 0 0 0" contype="2" conaffinity="4" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="LeadMinus" pos="-0 -0 -0.12" />
+      <geom name="Case_collision" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="box" size="0.0075499992371 0.0335 0.025500003815" pos="-0.045550151825 0.00083520889282 0.017848949432" />
+      <geom name="Glass_collision" group="3" rgba="0 0 0 0" contype="2" conaffinity="1" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="box" size="0.00045000076294 0.031619999886 0.023360004425" pos="-0.053550151825 0.00083520793915 0.017848949432" />
+      <geom name="Pack_collision" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="box" size="0.0080000001788 0.034 0.0105" pos="-0.0071000002027 0 0.047199996948" />
+      <geom name="XT60_collision" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="box" size="0.0048499994278 0.0081000003815 0.0088850021362" pos="-0.026449999809 -0.022600000381 0.055314994812" />
+      <geom name="Lretained_collision" group="3" rgba="0 0 0 0" contype="2" conaffinity="1" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="Lretained" pos="-0 -0 -0.12" />
+      <geom name="Rretained_collision" group="3" rgba="0 0 0 0" contype="2" conaffinity="1" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="Rretained" pos="-0 -0 -0.12" />
+      <geom name="FrameC_collision" group="3" rgba="0 0 0 0" contype="2" conaffinity="1" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="mesh" mesh="FrameC" pos="-0 -0 -0.12" />
+      <geom name="DeckC_collision" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="box" size="0.01075 0.03386000061 0.0014000015259" pos="-0.0045 0 0.033299995422" />
+      <geom name="ft04_collision" group="3" rgba="0 0 0 0" contype="2" conaffinity="1" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="box" size="0.016999999523 0.01 0.014" pos="-0.0015000004768 -0.0175 0.011199996948" />
+      <geom name="ft05_collision" group="3" rgba="0 0 0 0" contype="2" conaffinity="1" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="box" size="0.017 0.01 0.014" pos="-0.0015 0.0175 0.011199996948" />
+      <geom name="ft11_collision" group="3" rgba="0 0 0 0" contype="2" conaffinity="1" condim="3" friction=".65 .003 .0001" priority="1" solref=".010 1" solimp=".92 .99 .001" type="box" size="0.018000004768 0.028500002861 0.0015000076294" pos="-0.00099999904633 9.5367431641e-10 0.0005" />
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="left_hip_yaw" joint="left_hip_yaw" forcerange="-0.94005137149 0.94005137149" />
+    <motor name="left_hip_roll" joint="left_hip_roll" forcerange="-0.94005137149 0.94005137149" />
+    <motor name="left_hip_pitch" joint="left_hip_pitch" forcerange="-0.94005137149 0.94005137149" />
+    <motor name="left_knee" joint="left_knee" forcerange="-0.94005137149 0.94005137149" />
+    <motor name="left_ankle" joint="left_ankle" forcerange="-0.94005137149 0.94005137149" />
+    <motor name="neck_pitch" joint="neck_pitch" forcerange="-0.94005137149 0.94005137149" />
+    <motor name="head_pitch" joint="head_pitch" forcerange="-0.94005137149 0.94005137149" />
+    <motor name="head_yaw" joint="head_yaw" forcerange="-0.94005137149 0.94005137149" />
+    <motor name="head_roll" joint="head_roll" forcerange="-0.94005137149 0.94005137149" />
+    <motor name="right_hip_yaw" joint="right_hip_yaw" forcerange="-0.94005137149 0.94005137149" />
+    <motor name="right_hip_roll" joint="right_hip_roll" forcerange="-0.94005137149 0.94005137149" />
+    <motor name="right_hip_pitch" joint="right_hip_pitch" forcerange="-0.94005137149 0.94005137149" />
+    <motor name="right_knee" joint="right_knee" forcerange="-0.94005137149 0.94005137149" />
+    <motor name="right_ankle" joint="right_ankle" forcerange="-0.94005137149 0.94005137149" />
+  </actuator>
+  <sensor>
+    <gyro name="imu_ang_vel" site="imu" />
+    <accelerometer name="imu_lin_acc" site="imu" />
+  </sensor>
+</mujoco>

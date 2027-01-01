@@ -1,0 +1,479 @@
+{
+ "robot": "67c7001617eb3fa78b0bc61ff20d97a1f2045209b7992c18a4e076fef31348fc",
+ "compiled": "f854f8365659c5346f1e2b55079061add7546e0e052127e21fea772164875abc",
+ "hashes": {
+  "robot.xml": "fc6bf7cd8cbcd3f9b22b97206eadfabfa949c3112e952d399b98513bca8a7339",
+  "scene.xml": "c0db8796c67908142fdfcc91d7c6a6cc96e2aa9e88501019f2f27981d04e8e38",
+  "1910_m6.json": "ef2d51adfb1cc0831b9b02ca19aa9176fceecdf725148d084378d7d9a64afceb",
+  "v11r": "73a33304152051797de3b0e75655a661cbf90c01a6948ec3b7cf50d8a5a426bb",
+  "velstand": "8de853b534d7db067472cadf5759a4b2dd60b6a588033cdfe0aeadf25b337984",
+  "relief": "3e3a6ba3cfd01fbaa355c6865d708aba9cd3ca5a6a455584f57c95f87d113f17"
+ },
+ "trials": [
+  {
+   "case": 220883,
+   "terrain_id": 4,
+   "row": 0,
+   "initial_tilt_deg": 0.0,
+   "max_tilt_deg": 5.18549,
+   "last_tilt_deg": 2.15488,
+   "both_loaded_frac": 0.88571,
+   "nonfoot_peak_N": 0.0,
+   "stable_frac": 0.90286,
+   "com_excursion_mm": [
+    13.35356,
+    3.68219,
+    2.39869
+   ],
+   "max_slip_proxy_mps": 0.18246,
+   "foot_height_diff_peak_mm": 11.93459,
+   "final_hold": true,
+   "max_measured_limit_overrun_rad": 0.0,
+   "command_clip_fraction": 0.0,
+   "head_span_rad": [
+    0.54084,
+    0.64936,
+    0.44043,
+    0.1043
+   ],
+   "max_abs_neck_rad": 0.35501,
+   "neck_outside_R23C": false,
+   "head_target_span_rad": [
+    0.49662,
+    0.69814,
+    0.49995,
+    0.11025
+   ],
+   "head_rmse_rad": [
+    0.08418,
+    0.11891,
+    0.05809,
+    0.02491
+   ],
+   "fell": false,
+   "body_ground": false,
+   "head_verified": true,
+   "pushes": [
+    {
+     "at_s": 1.76,
+     "duration_s": 0.1,
+     "impulse_xy_Ns": [
+      0.25361,
+      -0.0156
+     ],
+     "force_N": 2.54089,
+     "ready": true,
+     "recover_s": 0.82,
+     "peak_deg": 4.99357,
+     "passed": true
+    },
+    {
+     "at_s": 4.68,
+     "duration_s": 0.16,
+     "impulse_xy_Ns": [
+      0.00675,
+      0.17215
+     ],
+     "force_N": 1.07679,
+     "ready": true,
+     "recover_s": 0.02,
+     "peak_deg": 5.18549,
+     "passed": true
+    }
+   ],
+   "max_drift_m": 0.14204,
+   "final_drift_m": 0.1248,
+   "passed": false,
+   "pair": "3d0008fcdfe7b9b8cb9d7ee568893d01324f54b62f86aa0329ca1ec22285fdc2",
+   "seed": 1684528093,
+   "draw": {
+    "dynamics": {
+     "pack_g": 53.98510368847738,
+     "head": 1.0117669228979176,
+     "mu": 1.0,
+     "volt": 7.405037236605763,
+     "kp": 5.236973466218341,
+     "delay": 2
+    },
+    "slope_deg": 0.94805401657554,
+    "mu": 0.7088403658818692,
+    "soft": false,
+    "drag": 0.0,
+    "wide": true,
+    "relief": {
+     "mm": 3,
+     "sha": "a9ecc54a9b49df418637bab674392547fb04120be0cae6dd9bee0a4a35db7811"
+    }
+   },
+   "level": 3,
+   "added_max_deg": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "assisted_frames": 0,
+   "head_peak_N": 0.0,
+   "head_contact_s": 0.0,
+   "head_overrun_deg": 0.0,
+   "effort": 0.0,
+   "strict": false,
+   "return": 2.1322831,
+   "span_deg": [
+    31.2832,
+    37.2056,
+    25.2347,
+    5.9761
+   ],
+   "goal_span_deg": [
+    28.4545,
+    40.0005,
+    28.6451,
+    8.9381
+   ],
+   "q_deg": [
+    [
+     -10.943,
+     0.338,
+     -12.576,
+     -2.765
+    ],
+    [
+     20.34,
+     37.544,
+     12.658,
+     3.211
+    ]
+   ],
+   "head_com_span_mm": [
+    43.5778,
+    2.1511,
+    8.817
+   ],
+   "support": {
+    "both_frames": 50,
+    "stable_frames": 50,
+    "min_foot_load_N": 3.12632,
+    "stable_on_both": true
+   },
+   "motion_sha": "8ef0e8617eda8ec948a9704ad773f0240ea80b8e13c747af74c1102e421d553c",
+   "field_bound_m": 0.18665,
+   "max_contact_offset_mm": 2.05421
+  },
+  {
+   "case": 220802,
+   "terrain_id": 4,
+   "row": 0,
+   "initial_tilt_deg": 0.0,
+   "max_tilt_deg": 7.54879,
+   "last_tilt_deg": 5.23433,
+   "both_loaded_frac": 0.92,
+   "nonfoot_peak_N": 0.0,
+   "stable_frac": 0.93429,
+   "com_excursion_mm": [
+    14.47378,
+    1.96191,
+    2.39663
+   ],
+   "max_slip_proxy_mps": 0.10963,
+   "foot_height_diff_peak_mm": 11.402,
+   "final_hold": true,
+   "max_measured_limit_overrun_rad": 0.0,
+   "command_clip_fraction": 0.0,
+   "head_span_rad": [
+    0.50258,
+    0.6669,
+    0.436,
+    0.10129
+   ],
+   "max_abs_neck_rad": 0.36256,
+   "neck_outside_R23C": false,
+   "head_target_span_rad": [
+    0.49216,
+    0.71954,
+    0.49495,
+    0.10949
+   ],
+   "head_rmse_rad": [
+    0.09082,
+    0.10787,
+    0.06,
+    0.01939
+   ],
+   "fell": false,
+   "body_ground": false,
+   "head_verified": true,
+   "pushes": [
+    {
+     "at_s": 1.96,
+     "duration_s": 0.16,
+     "impulse_xy_Ns": [
+      0.01014,
+      -0.22116
+     ],
+     "force_N": 1.3837,
+     "ready": true,
+     "recover_s": 0.02,
+     "peak_deg": 7.50648,
+     "passed": true
+    },
+    {
+     "at_s": 4.48,
+     "duration_s": 0.08,
+     "impulse_xy_Ns": [
+      0.20728,
+      -0.00718
+     ],
+     "force_N": 2.59254,
+     "ready": true,
+     "recover_s": 0.6,
+     "peak_deg": 7.08221,
+     "passed": true
+    }
+   ],
+   "max_drift_m": 0.04991,
+   "final_drift_m": 0.02852,
+   "passed": true,
+   "pair": "c8f13ff56f41029216f4004e1f87ca0f94d99e3a5abb05b7faaf9268cda2a476",
+   "seed": 970106078,
+   "draw": {
+    "dynamics": {
+     "pack_g": 44.632245857881564,
+     "head": 1.0131175115721776,
+     "mu": 1.0,
+     "volt": 7.252198831673782,
+     "kp": 5.298210984185697,
+     "delay": 1
+    },
+    "slope_deg": 3.853521026418547,
+    "mu": 0.4339171528264353,
+    "soft": false,
+    "drag": 0.0,
+    "wide": true,
+    "relief": {
+     "mm": 1,
+     "sha": "ed0bbe0fbf9386e8dce449dd4fba9a8f15cbfd78f929d836006725d862060cf7"
+    }
+   },
+   "level": 3,
+   "added_max_deg": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "assisted_frames": 0,
+   "head_peak_N": 0.0,
+   "head_contact_s": 0.0,
+   "head_overrun_deg": 0.0,
+   "effort": 0.0,
+   "strict": true,
+   "return": 5.9799997,
+   "span_deg": [
+    28.7955,
+    38.2106,
+    24.9808,
+    5.8034
+   ],
+   "goal_span_deg": [
+    28.1987,
+    41.2266,
+    28.3588,
+    8.9381
+   ],
+   "q_deg": [
+    [
+     -8.022,
+     -0.861,
+     -12.504,
+     -2.649
+    ],
+    [
+     20.773,
+     37.35,
+     12.476,
+     3.154
+    ]
+   ],
+   "head_com_span_mm": [
+    48.2705,
+    2.1278,
+    10.1196
+   ],
+   "support": {
+    "both_frames": 50,
+    "stable_frames": 50,
+    "min_foot_load_N": 2.66301,
+    "stable_on_both": true
+   },
+   "motion_sha": "d66fa0d2749ab6d43607b70de5cc1ec467b1d8d2d3ad953156ba0476950464ff",
+   "field_bound_m": 0.10016,
+   "max_contact_offset_mm": 0.59351
+  },
+  {
+   "case": 220883,
+   "terrain_id": 4,
+   "row": 0,
+   "initial_tilt_deg": 0.0,
+   "max_tilt_deg": 5.18549,
+   "last_tilt_deg": 2.15488,
+   "both_loaded_frac": 0.88571,
+   "nonfoot_peak_N": 0.0,
+   "stable_frac": 0.90286,
+   "com_excursion_mm": [
+    13.35356,
+    3.68219,
+    2.39869
+   ],
+   "max_slip_proxy_mps": 0.18246,
+   "foot_height_diff_peak_mm": 11.93459,
+   "final_hold": true,
+   "max_measured_limit_overrun_rad": 0.0,
+   "command_clip_fraction": 0.0,
+   "head_span_rad": [
+    0.54084,
+    0.64936,
+    0.44043,
+    0.1043
+   ],
+   "max_abs_neck_rad": 0.35501,
+   "neck_outside_R23C": false,
+   "head_target_span_rad": [
+    0.49662,
+    0.69814,
+    0.49995,
+    0.11025
+   ],
+   "head_rmse_rad": [
+    0.08418,
+    0.11891,
+    0.05809,
+    0.02491
+   ],
+   "fell": false,
+   "body_ground": false,
+   "head_verified": true,
+   "pushes": [
+    {
+     "at_s": 1.76,
+     "duration_s": 0.1,
+     "impulse_xy_Ns": [
+      0.25361,
+      -0.0156
+     ],
+     "force_N": 2.54089,
+     "ready": true,
+     "recover_s": 0.82,
+     "peak_deg": 4.99357,
+     "passed": true
+    },
+    {
+     "at_s": 4.68,
+     "duration_s": 0.16,
+     "impulse_xy_Ns": [
+      0.00675,
+      0.17215
+     ],
+     "force_N": 1.07679,
+     "ready": true,
+     "recover_s": 0.02,
+     "peak_deg": 5.18549,
+     "passed": true
+    }
+   ],
+   "max_drift_m": 0.14204,
+   "final_drift_m": 0.1248,
+   "passed": false,
+   "pair": "3d0008fcdfe7b9b8cb9d7ee568893d01324f54b62f86aa0329ca1ec22285fdc2",
+   "seed": 1684528093,
+   "draw": {
+    "dynamics": {
+     "pack_g": 53.98510368847738,
+     "head": 1.0117669228979176,
+     "mu": 1.0,
+     "volt": 7.405037236605763,
+     "kp": 5.236973466218341,
+     "delay": 2
+    },
+    "slope_deg": 0.94805401657554,
+    "mu": 0.7088403658818692,
+    "soft": false,
+    "drag": 0.0,
+    "wide": true,
+    "relief": {
+     "mm": 3,
+     "sha": "a9ecc54a9b49df418637bab674392547fb04120be0cae6dd9bee0a4a35db7811"
+    }
+   },
+   "level": 3,
+   "added_max_deg": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "assisted_frames": 0,
+   "head_peak_N": 0.0,
+   "head_contact_s": 0.0,
+   "head_overrun_deg": 0.0,
+   "effort": 0.0,
+   "strict": false,
+   "return": 2.1322831,
+   "span_deg": [
+    31.2832,
+    37.2056,
+    25.2347,
+    5.9761
+   ],
+   "goal_span_deg": [
+    28.4545,
+    40.0005,
+    28.6451,
+    8.9381
+   ],
+   "q_deg": [
+    [
+     -10.943,
+     0.338,
+     -12.576,
+     -2.765
+    ],
+    [
+     20.34,
+     37.544,
+     12.658,
+     3.211
+    ]
+   ],
+   "head_com_span_mm": [
+    43.5778,
+    2.1511,
+    8.817
+   ],
+   "support": {
+    "both_frames": 50,
+    "stable_frames": 50,
+    "min_foot_load_N": 3.12632,
+    "stable_on_both": true
+   },
+   "motion_sha": "8ef0e8617eda8ec948a9704ad773f0240ea80b8e13c747af74c1102e421d553c",
+   "field_bound_m": 0.18665,
+   "max_contact_offset_mm": 2.05421
+  }
+ ],
+ "runtime": {
+  "worlds": 1,
+  "cpu_seconds": 4.34,
+  "elapsed_s": 14.14,
+  "avg_logical_cores": 0.3072,
+  "n_logical": 16,
+  "duty_limit": 0.25,
+  "min_free_mib": 5973,
+  "min_commit_mib": 12469,
+  "peak_working_set_mib": 333.6,
+  "max_sampled_c": 52.375,
+  "paused_s": 0.0,
+  "pauses": {},
+  "seconds_by_reason": {}
+ }
+}

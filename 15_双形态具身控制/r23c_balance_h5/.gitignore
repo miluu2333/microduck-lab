@@ -1,0 +1,18 @@
+# Downloaded, reconstructed or independently produced files are local only.
+/.venv/
+/inputs/
+/runs/
+/logs/
+/STOP
+/PAUSE
+/v12/STOP
+/v12/PAUSE
+/v12/checkpoints/*.pt
+/v12/checkpoints/*.onnx
+/v12/robust/head_v2/onnx/r23c_balance_active.onnx
+/R23C-H5-progress-*.zip
+/.restore-*
+**/__pycache__/
+*.part
+*.pyc
+MUJOCO_LOG.TXT

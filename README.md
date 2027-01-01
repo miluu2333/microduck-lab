@@ -1,5 +1,9 @@
 # MicroDuck 实验室
 
+**[下载 R23C H5 平衡续训包](https://github.com/miluu2333/microduck-lab/releases/download/r23c-h5-balance/R23C-H5-Balance.zip)** · [换机与备份](15_双形态具身控制/r23c_balance_h5/README.md) · [起伏地面复测](15_双形态具身控制/r23c_balance_h5/v12/robust/head_v2/起伏地面复测.md)
+
+H5 保持 3050 双腿网络固定，从 H3 头颈平衡参数开始，初始进度 0 / 128 对。Windows 使用 Python 3.12 x64，解压后运行 `.\R23C.cmd setup`。首次需联网获取 Pollen 底模，按 SHA-256 还原 3050 及 H3 文件。安装完成后由你手动运行 `.\R23C.cmd train`。H4 起身和 H5 平衡使用独立目录和进度包。
+
 **[下载 R23C H4 续训包](https://github.com/miluu2333/microduck-lab/releases/download/r23c-h4-103/R23C-H4-103.zip)** · [换机操作](15_双形态具身控制/r23c_balance/README.md) · [停训记录](15_双形态具身控制/R23C-训练交接-20270101.md)
 
 已保存 103 / 149 个起点，下一项是第 104 个。Windows 解压后执行 `.\R23C.cmd setup` 只做安装和自检。继续训练、导出和恢复进度的命令见换机操作。此包仅覆盖 R23C 头颈辅助起身仿真。

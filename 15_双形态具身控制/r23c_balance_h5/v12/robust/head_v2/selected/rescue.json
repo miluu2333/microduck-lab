@@ -1,0 +1,10 @@
+{
+ "gate": {
+  "min_attempt": 2,
+  "lead_delay": 8,
+  "turn_age": 27,
+  "stalled": true,
+  "retry_turn": false
+ },
+ "sha": "8d698fa063c41e2f02a0cf78acfbde02fc2415b92da175fbfee362d09199581c"
+}

@@ -1,0 +1,43 @@
+{
+ "rise": {
+  "sha256": "423d8768a81954e960b4da6240bcd8fad35bcbd04165cc97d078c181cb2bee36",
+  "policy": "a7f6932b8f4e9d9d7cb74d6def30df80f0fcbc3cefee9f39d1a638232409d5ba",
+  "gains": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "timing_sha": "cc143326a2646c605ea66139d7b440df7cbde18c050f1f8cf4dd30f42cfe7123",
+  "hips": {
+   "when": "lead",
+   "bow": 0.76,
+   "roll": 0.48,
+   "wait": 0
+  },
+  "rescue": {
+   "min_attempt": 2,
+   "lead_delay": 8,
+   "turn_age": 27,
+   "stalled": true,
+   "retry_turn": false
+  },
+  "file": "r23c_rise_active.onnx",
+  "base": "73a33304152051797de3b0e75655a661cbf90c01a6948ec3b7cf50d8a5a426bb",
+  "nodes": 1124
+ },
+ "balance": {
+  "sha256": "9656fa5e6942c7329ea30608a4851181bffaac917f4518372717950992d4befb",
+  "policy": "b5044d3a70242b469a875c720687d1dbdf013217a36e4865d459050e2ed26493",
+  "gains": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "timing_sha": "cc143326a2646c605ea66139d7b440df7cbde18c050f1f8cf4dd30f42cfe7123",
+  "hips": null,
+  "rescue": null,
+  "file": "r23c_balance_active.onnx",
+  "base": "8de853b534d7db067472cadf5759a4b2dd60b6a588033cdfe0aeadf25b337984",
+  "nodes": 113
+ }
+}

@@ -1,0 +1,11 @@
+/runs/
+/.venv*/
+/R23C-progress-*.zip
+/STOP
+/PAUSE
+/v12/STOP
+/v12/PAUSE
+/MUJOCO_LOG.TXT
+__pycache__/
+*.pyc
+*.part

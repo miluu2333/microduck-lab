@@ -1,0 +1,11 @@
+# Preserve exact byte identities used by the model and evidence manifests.
+* -text
+*.stl binary
+*.onnx binary
+*.mp4 binary
+*.jpg binary
+*.png binary
+*.npz binary
+*.pt binary
+*.dll binary
+

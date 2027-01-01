@@ -1,0 +1,5 @@
+# Python 3.12, CPU replay only. Tested with CPython 3.12.10 x64 on Windows.
+numpy==2.5.5
+mujoco==4.0.1
+better-actuator-models==1.0.3
+onnxruntime==1.32.0

@@ -1,5 +1,11 @@
 # MicroDuck 实验室
 
+**[下载 R23C H4 续训包](https://github.com/miluu2333/microduck-lab/releases/download/r23c-h4-103/R23C-H4-103.zip)** · [换机操作](15_双形态具身控制/r23c_balance/README.md) · [停训记录](15_双形态具身控制/R23C-训练交接-20270101.md)
+
+已保存 103 / 149 个起点，下一项是第 104 个。Windows 解压后执行 `.\R23C.cmd setup` 只做安装和自检。继续训练、导出和恢复进度的命令见换机操作。此包仅覆盖 R23C 头颈辅助起身仿真。
+
+## 历史资料
+
 2026-12-20 的工程存档。先看 [个人知识库](https://github.com/miluu2333/engineering-knowledge-base) 里的推导、实验记录和项目边界，再按这里的路径定位源码。各目录的测试日期、仿真条件和硬件版本不同。
 
 | 需要复核的问题 | 入口 |

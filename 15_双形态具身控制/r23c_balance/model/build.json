@@ -1,0 +1,10 @@
+{
+ "pack_g": 55.0,
+ "fk_max_mm": 1.106610075186521e-09,
+ "fk_rotation_max_abs": 5.551115123125783e-16,
+ "total_g": 704.8818583876983,
+ "nv": 20,
+ "nu": 14,
+ "servo": "ef2d51adfb1cc0831b9b02ca19aa9176fceecdf725148d084378d7d9a64afceb",
+ "source": "99b5c30e68257785606ab2dde26aad20325db0245a07adb33c384cde25e3b29f"
+}

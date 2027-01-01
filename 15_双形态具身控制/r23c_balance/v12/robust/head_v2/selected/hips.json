@@ -1,0 +1,10 @@
+{
+ "rule": {
+  "when": "lead",
+  "bow": 0.76,
+  "roll": 0.48,
+  "wait": 0
+ },
+ "sha": "c8c16ca92ae5438e816935e4c152a5c62ff531aea027a358983b41b28fc4afa3",
+ "weights": "a7f6932b8f4e9d9d7cb74d6def30df80f0fcbc3cefee9f39d1a638232409d5ba"
+}
